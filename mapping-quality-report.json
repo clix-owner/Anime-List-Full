@@ -6938,7 +6938,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 11405,
+          "mal_id": 11405
+        }
+      ]
     },
     {
       "anilist_id": 6901,
@@ -7769,7 +7775,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 3500,
+          "mal_id": 3500
+        }
+      ]
     },
     {
       "anilist_id": 9200,
@@ -8518,7 +8530,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 6658,
+          "mal_id": 6658
+        }
+      ]
     },
     {
       "anilist_id": 15897,
@@ -8570,7 +8588,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 10989,
+          "mal_id": 10989
+        }
+      ]
     },
     {
       "anilist_id": 16908,
@@ -9086,7 +9110,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 181825,
+          "mal_id": 25611
+        }
+      ]
     },
     {
       "anilist_id": 181825,
@@ -9096,7 +9126,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 181824,
+          "mal_id": 25609
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 181826,
+          "mal_id": 25615
+        }
+      ]
     },
     {
       "anilist_id": 181826,
@@ -9106,7 +9147,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 181825,
+          "mal_id": 25611
+        }
+      ]
     },
     {
       "anilist_id": 9948,
@@ -9713,7 +9760,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 105049,
+          "mal_id": 23107
+        }
+      ]
     },
     {
       "anilist_id": 21263,
@@ -11418,7 +11471,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 163828,
+          "mal_id": 38070
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188056,
+          "mal_id": 38072
+        }
+      ]
     },
     {
       "anilist_id": 188056,
@@ -11428,7 +11492,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188055,
+          "mal_id": 38071
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188058,
+          "mal_id": 38074
+        }
+      ]
     },
     {
       "anilist_id": 188058,
@@ -11438,7 +11513,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188056,
+          "mal_id": 38072
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188059,
+          "mal_id": 38631
+        }
+      ]
     },
     {
       "anilist_id": 130741,
@@ -11520,7 +11606,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 189721,
+          "mal_id": 36549
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 189723,
+          "mal_id": 36486
+        }
+      ]
     },
     {
       "anilist_id": 99083,
@@ -11699,7 +11796,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 189722,
+          "mal_id": 36551
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 189724,
+          "mal_id": 37472
+        }
+      ]
     },
     {
       "anilist_id": 187052,
@@ -11708,7 +11816,13 @@
         "themoviedb_id",
         "season.tvdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 187053,
+          "mal_id": 38560
+        }
+      ]
     },
     {
       "anilist_id": 100287,
@@ -12497,7 +12611,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 189723,
+          "mal_id": 36486
+        }
+      ]
     },
     {
       "anilist_id": 101425,
@@ -12941,7 +13061,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 187052,
+          "mal_id": 36265
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 187054,
+          "mal_id": 40455
+        }
+      ]
     },
     {
       "anilist_id": 135278,
@@ -12997,7 +13128,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188809,
+          "mal_id": 38612
+        }
+      ]
     },
     {
       "anilist_id": 114338,
@@ -13446,7 +13583,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188808,
+          "mal_id": 38611
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188810,
+          "mal_id": 38614
+        }
+      ]
     },
     {
       "anilist_id": 110201,
@@ -13663,7 +13811,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 187053,
+          "mal_id": 38560
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 187055,
+          "mal_id": 52968
+        }
+      ]
     },
     {
       "anilist_id": 129272,
@@ -15162,7 +15321,18 @@
         "themoviedb_id",
         "season.tvdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 132697,
+          "mal_id": 48486
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 179871,
+          "mal_id": 53514
+        }
+      ]
     },
     {
       "anilist_id": 141063,
@@ -15198,7 +15368,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 187054,
+          "mal_id": 40455
+        }
+      ]
     },
     {
       "anilist_id": 143413,
@@ -15572,7 +15748,18 @@
         "themoviedb_id",
         "season.tvdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 179870,
+          "mal_id": 50799
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 179872,
+          "mal_id": 58630
+        }
+      ]
     },
     {
       "anilist_id": 157553,
@@ -16063,7 +16250,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 195383,
+          "mal_id": 61924
+        }
+      ]
     },
     {
       "anilist_id": 174913,
@@ -16088,7 +16281,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 139518,
+          "mal_id": 49889
+        }
+      ]
     },
     {
       "anilist_id": 177879,
@@ -16097,7 +16296,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 185462,
+          "mal_id": 60425
+        }
+      ]
     },
     {
       "anilist_id": 179068,
@@ -16126,7 +16331,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 20221,
+          "mal_id": 20221
+        }
+      ]
     },
     {
       "anilist_id": 177097,
@@ -16165,7 +16376,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 137908,
+          "mal_id": 49613
+        }
+      ]
     },
     {
       "anilist_id": 179954,
@@ -16185,7 +16402,18 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 176577,
+          "mal_id": 58447
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 185715,
+          "mal_id": 60612
+        }
+      ]
     },
     {
       "anilist_id": 177798,
@@ -16204,7 +16432,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 182877,
+          "mal_id": 60094
+        }
+      ]
     },
     {
       "anilist_id": 181951,
@@ -16214,7 +16448,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 145728,
+          "mal_id": 51122
+        }
+      ]
     },
     {
       "anilist_id": 179292,
@@ -16223,7 +16463,18 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 155526,
+          "mal_id": 52935
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188653,
+          "mal_id": 61290
+        }
+      ]
     },
     {
       "anilist_id": 182157,
@@ -16233,7 +16484,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 170220,
+          "mal_id": 55948
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 198921,
+          "mal_id": 62504
+        }
+      ]
     },
     {
       "anilist_id": 182544,
@@ -16243,7 +16505,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 162780,
+          "mal_id": 54722
+        }
+      ]
     },
     {
       "anilist_id": 182772,
@@ -16263,7 +16531,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 117096,
+          "mal_id": 41558
+        }
+      ]
     },
     {
       "anilist_id": 183960,
@@ -16291,7 +16565,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 155908,
+          "mal_id": 53410
+        }
+      ]
     },
     {
       "anilist_id": 184141,
@@ -16301,7 +16581,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 167927,
+          "mal_id": 56165
+        }
+      ]
     },
     {
       "anilist_id": 184182,
@@ -16310,7 +16596,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 145000,
+          "mal_id": 50995
+        }
+      ]
     },
     {
       "anilist_id": 184376,
@@ -16320,7 +16612,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 97907,
+          "mal_id": 34497
+        }
+      ]
     },
     {
       "anilist_id": 185543,
@@ -16330,7 +16628,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 147642,
+          "mal_id": 51648
+        }
+      ]
     },
     {
       "anilist_id": 185657,
@@ -16340,7 +16644,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 141911,
+          "mal_id": 50416
+        }
+      ]
     },
     {
       "anilist_id": 185697,
@@ -16359,7 +16669,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 185716,
+          "mal_id": 60595
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204349,
+          "mal_id": 63153
+        }
+      ]
     },
     {
       "anilist_id": 185699,
@@ -16369,7 +16690,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 170998,
+          "mal_id": 57325
+        }
+      ]
     },
     {
       "anilist_id": 186057,
@@ -16402,7 +16729,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 177879,
+          "mal_id": 58985
+        }
+      ]
     },
     {
       "anilist_id": 186712,
@@ -16412,7 +16745,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 130003,
+          "mal_id": 47917
+        },
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 171099,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 186743,
@@ -16422,7 +16766,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 104462,
+          "mal_id": 38481
+        }
+      ]
     },
     {
       "anilist_id": 186928,
@@ -16439,7 +16789,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 180923,
+          "mal_id": 59505
+        }
+      ]
     },
     {
       "anilist_id": 187918,
@@ -16459,7 +16815,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 136804,
+          "mal_id": 49458
+        }
+      ]
     },
     {
       "anilist_id": 188138,
@@ -16478,7 +16840,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 171637,
+          "mal_id": 57554
+        }
+      ]
     },
     {
       "anilist_id": 188889,
@@ -16496,7 +16864,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 177552,
+          "mal_id": 58853
+        }
+      ]
     },
     {
       "anilist_id": 159981,
@@ -16515,7 +16889,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 176508,
+          "mal_id": 58572
+        }
+      ]
     },
     {
       "anilist_id": 184289,
@@ -16533,7 +16913,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 7761,
+          "mal_id": 7761
+        }
+      ]
     },
     {
       "anilist_id": 185715,
@@ -16543,7 +16929,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 181835,
+          "mal_id": 59485
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 195173,
+          "mal_id": 61922
+        }
+      ]
     },
     {
       "anilist_id": 189796,
@@ -16553,7 +16950,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 171457,
+          "mal_id": 57524
+        }
+      ]
     },
     {
       "anilist_id": 187998,
@@ -16579,7 +16982,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 173216,
+          "mal_id": 57538
+        }
+      ]
     },
     {
       "anilist_id": 188884,
@@ -16615,7 +17024,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 182920,
+          "mal_id": 54144
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 203296,
+          "mal_id": 62649
+        }
+      ]
     },
     {
       "anilist_id": 194030,
@@ -16648,7 +17068,18 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 179292,
+          "mal_id": 59512
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 216860,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 159454,
@@ -16667,7 +17098,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 151639,
+          "mal_id": 56285
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 194456,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 195210,
@@ -16677,7 +17119,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 180812,
+          "mal_id": 59730
+        }
+      ]
     },
     {
       "anilist_id": 195350,
@@ -16696,7 +17144,18 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 175869,
+          "mal_id": 58351
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 218008,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 195496,
@@ -16706,7 +17165,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 21364,
+          "mal_id": 31637
+        }
+      ]
     },
     {
       "anilist_id": 195486,
@@ -16726,7 +17191,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 172852,
+          "mal_id": 57605
+        }
+      ]
     },
     {
       "anilist_id": 188661,
@@ -16736,7 +17207,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 189736,
+          "mal_id": 61310
+        }
+      ]
     },
     {
       "anilist_id": 198745,
@@ -16755,7 +17232,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 181886,
+          "mal_id": 59914
+        }
+      ]
     },
     {
       "anilist_id": 199009,
@@ -16790,7 +17273,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 177506,
+          "mal_id": 58822
+        }
+      ]
     },
     {
       "anilist_id": 206158,
@@ -16800,7 +17289,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 206159,
+          "mal_id": 57960
+        },
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 151780,
+          "mal_id": 56132
+        }
+      ]
     },
     {
       "anilist_id": 199006,
@@ -16818,7 +17318,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 185660,
+          "mal_id": 60543
+        }
+      ]
     },
     {
       "anilist_id": 198921,
@@ -16828,7 +17334,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 182157,
+          "mal_id": 60052
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 218942,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 199185,
@@ -16838,7 +17355,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 173780,
+          "mal_id": 57907
+        }
+      ]
     },
     {
       "anilist_id": 199217,
@@ -16848,7 +17371,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 169417,
+          "mal_id": 56690
+        }
+      ]
     },
     {
       "anilist_id": 206159,
@@ -16858,7 +17387,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 206158,
+          "mal_id": 56674
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 214888,
+          "mal_id": 60997
+        }
+      ]
     },
     {
       "anilist_id": 199337,
@@ -16868,7 +17408,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 177476,
+          "mal_id": 58812
+        }
+      ]
     },
     {
       "anilist_id": 199342,
@@ -16878,7 +17424,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 177689,
+          "mal_id": 58913
+        }
+      ]
     },
     {
       "anilist_id": 198312,
@@ -16896,7 +17448,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 163146,
+          "mal_id": 54865
+        }
+      ]
     },
     {
       "anilist_id": 199590,
@@ -16931,7 +17489,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 180367,
+          "mal_id": 59597
+        }
+      ]
     },
     {
       "anilist_id": 198926,
@@ -16941,7 +17505,13 @@
         "imdb_id",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 172966,
+          "mal_id": 54197
+        }
+      ]
     },
     {
       "anilist_id": 199794,
@@ -16984,7 +17554,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 171659,
+          "mal_id": 56916
+        }
+      ]
     },
     {
       "anilist_id": 189733,
@@ -17004,7 +17580,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 152802,
+          "mal_id": 52505
+        }
+      ]
     },
     {
       "anilist_id": 202079,
@@ -17022,7 +17604,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 183133,
+          "mal_id": 60140
+        }
+      ]
     },
     {
       "anilist_id": 202252,
@@ -17075,7 +17663,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 156891,
+          "mal_id": 53590
+        }
+      ]
     },
     {
       "anilist_id": 204286,
@@ -17085,7 +17679,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 186621,
+          "mal_id": 60969
+        }
+      ]
     },
     {
       "anilist_id": 204348,
@@ -17095,7 +17695,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204349,
+          "mal_id": 63153
+        }
+      ]
     },
     {
       "anilist_id": 204361,
@@ -17115,7 +17721,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 184237,
+          "mal_id": 60285
+        }
+      ]
     },
     {
       "anilist_id": 204436,
@@ -17125,7 +17737,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 178025,
+          "mal_id": 59062
+        }
+      ]
     },
     {
       "anilist_id": 203296,
@@ -17135,7 +17753,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 191994,
+          "mal_id": 54145
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 214536,
+          "mal_id": 63938
+        }
+      ]
     },
     {
       "anilist_id": 204698,
@@ -17145,7 +17774,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 217282,
+          "mal_id": 65409
+        }
+      ]
     },
     {
       "anilist_id": 194207,
@@ -17164,7 +17799,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 179930,
+          "mal_id": 59435
+        }
+      ]
     },
     {
       "anilist_id": 205130,
@@ -17191,7 +17832,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 175872,
+          "mal_id": 58359
+        }
+      ]
     },
     {
       "anilist_id": 202419,
@@ -17225,7 +17872,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 101302,
+          "mal_id": 36946
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 133898,
+          "mal_id": 48903
+        }
+      ]
     },
     {
       "anilist_id": 199008,
@@ -17268,7 +17926,13 @@
         "tvdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 169295,
+          "mal_id": 56653
+        }
+      ]
     },
     {
       "anilist_id": 208610,
@@ -17307,7 +17971,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 108811,
+          "mal_id": 39457
+        }
+      ]
     },
     {
       "anilist_id": 209116,
@@ -17365,7 +18035,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 185753,
+          "mal_id": 60602
+        }
+      ]
     },
     {
       "anilist_id": 207782,
@@ -17384,7 +18060,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 194167,
+          "mal_id": 61806
+        }
+      ]
     },
     {
       "anilist_id": 210375,
@@ -17403,7 +18085,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 117448,
+          "mal_id": 41623
+        }
+      ]
     },
     {
       "anilist_id": 207675,
@@ -17501,7 +18189,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 173172,
+          "mal_id": 57779
+        }
+      ]
     },
     {
       "anilist_id": 114621,
@@ -17567,7 +18261,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 180745,
+          "mal_id": 59708
+        }
+      ]
     },
     {
       "anilist_id": 213497,
@@ -17615,7 +18315,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 180520,
+          "mal_id": 56677
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 199603,
+          "mal_id": 62654
+        }
+      ]
     },
     {
       "anilist_id": 199603,
@@ -17625,7 +18336,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 182159,
+          "mal_id": 59894
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 218679,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 213655,
@@ -18058,7 +18780,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 21727,
+          "mal_id": 32956
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 217129,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 129655,
@@ -18206,7 +18939,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 166216,
+          "mal_id": 55690
+        },
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 182317,
+          "mal_id": 59985
+        }
+      ]
     },
     {
       "anilist_id": 168555,
@@ -18248,7 +18992,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 156039,
+          "mal_id": 53439
+        }
+      ]
     },
     {
       "anilist_id": 154248,
@@ -18378,7 +19128,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188814,
+          "mal_id": 57118
+        }
+      ]
     },
     {
       "anilist_id": 188814,
@@ -18388,7 +19144,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188813,
+          "mal_id": 35799
+        }
+      ]
     },
     {
       "anilist_id": 213437,
@@ -18517,7 +19279,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 193470,
+          "mal_id": 44020
+        }
+      ]
     },
     {
       "anilist_id": 193470,
@@ -18527,7 +19295,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 187510,
+          "mal_id": 44019
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 193471,
+          "mal_id": 44021
+        }
+      ]
     },
     {
       "anilist_id": 193471,
@@ -18537,7 +19316,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 193470,
+          "mal_id": 44020
+        }
+      ]
     },
     {
       "anilist_id": 181868,
@@ -18557,7 +19342,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 193468,
+          "mal_id": 58933
+        }
+      ]
     },
     {
       "anilist_id": 193468,
@@ -18567,7 +19358,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 193467,
+          "mal_id": 57117
+        }
+      ]
     },
     {
       "anilist_id": 8815,
@@ -18659,7 +19456,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 170732,
+          "mal_id": 57066
+        }
+      ]
     },
     {
       "anilist_id": 129299,
@@ -18763,7 +19566,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 166617,
+          "mal_id": 55830
+        }
+      ]
     },
     {
       "anilist_id": 169890,
@@ -18963,44 +19772,6 @@
       "relations": []
     },
     {
-      "anilist_id": 99714,
-      "mal_id": 35843,
-      "missing": [
-        "imdb_id"
-      ],
-      "relations": [
-        {
-          "relation": "PREQUEL",
-          "anilist_id": 97889,
-          "mal_id": 34096
-        },
-        {
-          "relation": "SEQUEL",
-          "anilist_id": 100784,
-          "mal_id": 36838
-        }
-      ]
-    },
-    {
-      "anilist_id": 100784,
-      "mal_id": 36838,
-      "missing": [
-        "imdb_id"
-      ],
-      "relations": [
-        {
-          "relation": "PREQUEL",
-          "anilist_id": 99714,
-          "mal_id": 35843
-        },
-        {
-          "relation": "SEQUEL",
-          "anilist_id": 101925,
-          "mal_id": 37491
-        }
-      ]
-    },
-    {
       "anilist_id": 98581,
       "mal_id": null,
       "missing": [
@@ -19014,8 +19785,8 @@
       "anilist_id": 17707,
       "mal_id": 17707,
       "missing": [
-        "themoviedb_id",
-        "season.tvdb"
+        "season.tvdb",
+        "season.tmdb"
       ],
       "relations": [
         {
@@ -19305,7 +20076,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204545,
+          "mal_id": 57186
+        }
+      ]
     },
     {
       "anilist_id": 204544,
@@ -19315,7 +20092,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204545,
+          "mal_id": 57186
+        }
+      ]
     },
     {
       "anilist_id": 204545,
@@ -19325,7 +20108,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204544,
+          "mal_id": 57185
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204547,
+          "mal_id": 57436
+        }
+      ]
     },
     {
       "anilist_id": 204530,
@@ -19404,20 +20198,6 @@
       "relations": []
     },
     {
-      "anilist_id": 126885,
-      "mal_id": 31068,
-      "missing": [
-        "imdb_id"
-      ],
-      "relations": [
-        {
-          "relation": "PREQUEL",
-          "anilist_id": 8206,
-          "mal_id": 8206
-        }
-      ]
-    },
-    {
       "anilist_id": 211538,
       "mal_id": 64064,
       "missing": [
@@ -19439,10 +20219,16 @@
       "anilist_id": 198720,
       "mal_id": 62987,
       "missing": [
-        "themoviedb_id",
-        "season.tvdb"
+        "season.tvdb",
+        "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 213506,
+          "mal_id": 64378
+        }
+      ]
     },
     {
       "anilist_id": 8191,
@@ -19480,7 +20266,7 @@
       "missing": [
         "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "season.tmdb"
       ],
       "relations": []
     },
@@ -19490,7 +20276,7 @@
       "missing": [
         "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "season.tmdb"
       ],
       "relations": [
         {
@@ -19524,7 +20310,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 128890,
+          "mal_id": 46654
+        }
+      ]
     },
     {
       "anilist_id": 3270,
@@ -19585,7 +20377,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 170110,
+          "mal_id": 56906
+        }
+      ]
     },
     {
       "anilist_id": 129211,
@@ -19625,7 +20423,7 @@
       "missing": [
         "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "season.tmdb"
       ],
       "relations": []
     },
@@ -19635,7 +20433,7 @@
       "missing": [
         "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "season.tmdb"
       ],
       "relations": []
     },
@@ -19773,7 +20571,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204623,
+          "mal_id": 51656
+        }
+      ]
     },
     {
       "anilist_id": 204623,
@@ -19783,7 +20587,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204622,
+          "mal_id": 51655
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204624,
+          "mal_id": 62055
+        }
+      ]
     },
     {
       "anilist_id": 179408,
@@ -19793,7 +20608,13 @@
         "imdb_id",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188548,
+          "mal_id": 61260
+        }
+      ]
     },
     {
       "anilist_id": 198413,
@@ -19803,7 +20624,13 @@
         "imdb_id",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188548,
+          "mal_id": 61260
+        }
+      ]
     },
     {
       "anilist_id": 186736,
@@ -19812,7 +20639,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 174913,
+          "mal_id": 58137
+        }
+      ]
     },
     {
       "anilist_id": 213363,
@@ -19822,7 +20655,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 190704,
+          "mal_id": 61501
+        }
+      ]
     },
     {
       "anilist_id": 209463,
@@ -19850,7 +20689,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 172258,
+          "mal_id": 57616
+        }
+      ]
     },
     {
       "anilist_id": 131999,
@@ -19870,7 +20715,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 190840,
+          "mal_id": 61517
+        }
+      ]
     },
     {
       "anilist_id": 108625,
@@ -19911,9 +20762,8 @@
       "anilist_id": 4023,
       "mal_id": 4023,
       "missing": [
-        "tvdb_id",
-        "imdb_id",
-        "themoviedb_id"
+        "season.tvdb",
+        "season.tmdb"
       ],
       "relations": []
     },
@@ -19924,7 +20774,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 195209,
+          "mal_id": 59961
+        }
+      ]
     },
     {
       "anilist_id": 188059,
@@ -19934,7 +20790,23 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188058,
+          "mal_id": 38074
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188060,
+          "mal_id": 40495
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188062,
+          "mal_id": 51752
+        }
+      ]
     },
     {
       "anilist_id": 188062,
@@ -19944,7 +20816,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188059,
+          "mal_id": 38631
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188063,
+          "mal_id": 58569
+        }
+      ]
     },
     {
       "anilist_id": 188063,
@@ -19954,7 +20837,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188062,
+          "mal_id": 51752
+        }
+      ]
     },
     {
       "anilist_id": 168560,
@@ -19974,7 +20863,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204617,
+          "mal_id": 62557
+        }
+      ]
     },
     {
       "anilist_id": 204617,
@@ -19984,7 +20879,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204616,
+          "mal_id": 62556
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204618,
+          "mal_id": 62558
+        }
+      ]
     },
     {
       "anilist_id": 204618,
@@ -19994,7 +20900,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204617,
+          "mal_id": 62557
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204619,
+          "mal_id": 62559
+        }
+      ]
     },
     {
       "anilist_id": 204619,
@@ -20004,7 +20921,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204618,
+          "mal_id": 62558
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204620,
+          "mal_id": 62560
+        }
+      ]
     },
     {
       "anilist_id": 204620,
@@ -20014,7 +20942,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204619,
+          "mal_id": 62559
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204621,
+          "mal_id": 62561
+        }
+      ]
     },
     {
       "anilist_id": 204621,
@@ -20024,7 +20963,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204620,
+          "mal_id": 62560
+        }
+      ]
     },
     {
       "anilist_id": 213131,
@@ -20240,7 +21185,18 @@
         "tvdb_id",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 173249,
+          "mal_id": 58463
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 206950,
+          "mal_id": 63383
+        }
+      ]
     },
     {
       "anilist_id": 206950,
@@ -20250,7 +21206,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 178395,
+          "mal_id": 59123
+        }
+      ]
     },
     {
       "anilist_id": 9013,
@@ -20313,8 +21275,8 @@
       "anilist_id": 103297,
       "mal_id": 31534,
       "missing": [
-        "themoviedb_id",
-        "season.tvdb"
+        "season.tvdb",
+        "season.tmdb"
       ],
       "relations": [
         {
@@ -20377,7 +21339,7 @@
       "missing": [
         "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "season.tmdb"
       ],
       "relations": []
     },
@@ -20421,7 +21383,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 184998,
+          "mal_id": 60357
+        }
+      ]
     },
     {
       "anilist_id": 184998,
@@ -20431,7 +21399,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 178421,
+          "mal_id": 59049
+        }
+      ]
     },
     {
       "anilist_id": 188076,
@@ -20491,7 +21465,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 178749,
+          "mal_id": 59176
+        }
+      ]
     },
     {
       "anilist_id": 208204,
@@ -20638,7 +21618,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188805,
+          "mal_id": 59883
+        }
+      ]
     },
     {
       "anilist_id": 188805,
@@ -20648,7 +21634,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188804,
+          "mal_id": 56575
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 204626,
+          "mal_id": 63142
+        }
+      ]
     },
     {
       "anilist_id": 204626,
@@ -20658,7 +21655,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188805,
+          "mal_id": 59883
+        }
+      ]
     },
     {
       "anilist_id": 6907,
@@ -20678,7 +21681,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188817,
+          "mal_id": 57119
+        }
+      ]
     },
     {
       "anilist_id": 188822,
@@ -20688,7 +21697,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188821,
+          "mal_id": 46846
+        }
+      ]
     },
     {
       "anilist_id": 188826,
@@ -20718,7 +21733,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188819,
+          "mal_id": 57120
+        }
+      ]
     },
     {
       "anilist_id": 188821,
@@ -20728,7 +21749,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188822,
+          "mal_id": 57125
+        }
+      ]
     },
     {
       "anilist_id": 186752,
@@ -20768,7 +21795,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 177633,
+          "mal_id": 58908
+        }
+      ]
     },
     {
       "anilist_id": 207351,
@@ -20812,7 +21845,18 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 156061,
+          "mal_id": 52814
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 185669,
+          "mal_id": 59649
+        }
+      ]
     },
     {
       "anilist_id": 185669,
@@ -20821,7 +21865,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 185642,
+          "mal_id": 56105
+        }
+      ]
     },
     {
       "anilist_id": 179212,
@@ -20831,7 +21881,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 189834,
+          "mal_id": 60163
+        }
+      ]
     },
     {
       "anilist_id": 205608,
@@ -20841,7 +21897,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 205615,
+          "mal_id": 32136
+        }
+      ]
     },
     {
       "anilist_id": 205616,
@@ -20851,7 +21913,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 205615,
+          "mal_id": 32136
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 205617,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 205617,
@@ -20861,7 +21934,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 205616,
+          "mal_id": null
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 205618,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 205618,
@@ -20871,7 +21955,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 205617,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 115197,
@@ -20891,7 +21981,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 213463,
+          "mal_id": 50052
+        }
+      ]
     },
     {
       "anilist_id": 213463,
@@ -20901,7 +21997,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 213462,
+          "mal_id": 48790
+        }
+      ]
     },
     {
       "anilist_id": 199486,
@@ -20953,7 +22055,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 214968,
+          "mal_id": 64789
+        }
+      ]
     },
     {
       "anilist_id": 12181,
@@ -20993,7 +22101,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 194453,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 213316,
@@ -21033,7 +22147,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 182469,
+          "mal_id": 60022
+        }
+      ]
     },
     {
       "anilist_id": 204747,
@@ -21043,7 +22163,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 153800,
+          "mal_id": 52807
+        }
+      ]
     },
     {
       "anilist_id": 140377,
@@ -21116,7 +22242,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 170695,
+          "mal_id": 57058
+        }
+      ]
     },
     {
       "anilist_id": 116787,
@@ -21146,7 +22278,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 100790,
+          "mal_id": 35656
+        }
+      ]
     },
     {
       "anilist_id": 100790,
@@ -21196,7 +22334,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 179871,
+          "mal_id": 53514
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 185644,
+          "mal_id": 58630
+        }
+      ]
     },
     {
       "anilist_id": 185644,
@@ -21205,7 +22354,18 @@
         "themoviedb_id",
         "season.tvdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 179872,
+          "mal_id": 58630
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 185645,
+          "mal_id": 58631
+        }
+      ]
     },
     {
       "anilist_id": 194832,
@@ -21215,7 +22375,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 185645,
+          "mal_id": 58631
+        }
+      ]
     },
     {
       "anilist_id": 185645,
@@ -21224,7 +22390,18 @@
         "themoviedb_id",
         "season.tvdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 185644,
+          "mal_id": 58630
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 194832,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 145745,
@@ -21767,7 +22944,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 166046,
+          "mal_id": 55660
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 182159,
+          "mal_id": 59894
+        }
+      ]
     },
     {
       "anilist_id": 129584,
@@ -22160,7 +23348,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 185715,
+          "mal_id": 60612
+        }
+      ]
     },
     {
       "anilist_id": 11501,
@@ -22304,7 +23498,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 130226,
+          "mal_id": 38923
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 177122,
+          "mal_id": 48266
+        }
+      ]
     },
     {
       "anilist_id": 183160,
@@ -22314,7 +23519,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 177122,
+          "mal_id": 48266
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 206853,
+          "mal_id": 55047
+        }
+      ]
     },
     {
       "anilist_id": 206853,
@@ -22324,7 +23540,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 183160,
+          "mal_id": 56290
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 206854,
+          "mal_id": 57006
+        }
+      ]
     },
     {
       "anilist_id": 206854,
@@ -22334,7 +23561,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 206853,
+          "mal_id": 55047
+        }
+      ]
     },
     {
       "anilist_id": 209709,
@@ -22415,7 +23648,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 213459,
+          "mal_id": 61792
+        }
+      ]
     },
     {
       "anilist_id": 213459,
@@ -22425,7 +23664,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 213458,
+          "mal_id": 61289
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 213460,
+          "mal_id": 62915
+        }
+      ]
     },
     {
       "anilist_id": 213460,
@@ -22435,7 +23685,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 213459,
+          "mal_id": 61792
+        }
+      ]
     },
     {
       "anilist_id": 209939,
@@ -22445,7 +23701,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 182255,
+          "mal_id": 59978
+        }
+      ]
     },
     {
       "anilist_id": 136677,
@@ -22662,7 +23924,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 166910,
+          "mal_id": 55911
+        }
+      ]
     },
     {
       "anilist_id": 193472,
@@ -22792,7 +24060,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188067,
+          "mal_id": 51754
+        }
+      ]
     },
     {
       "anilist_id": 188067,
@@ -22802,7 +24076,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188066,
+          "mal_id": 38075
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 188068,
+          "mal_id": 51755
+        }
+      ]
     },
     {
       "anilist_id": 188068,
@@ -22812,7 +24097,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 188067,
+          "mal_id": 51754
+        }
+      ]
     },
     {
       "anilist_id": 121075,
@@ -22838,7 +24129,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 196227,
+          "mal_id": 62083
+        }
+      ]
     },
     {
       "anilist_id": 196229,
@@ -23128,7 +24425,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 196245,
+          "mal_id": 60708
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 196247,
+          "mal_id": 60710
+        }
+      ]
     },
     {
       "anilist_id": 196248,
@@ -23138,7 +24446,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 196247,
+          "mal_id": 60710
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 196249,
+          "mal_id": 60712
+        }
+      ]
     },
     {
       "anilist_id": 131589,
@@ -23169,7 +24488,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 196250,
+          "mal_id": 61954
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 213638,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 196250,
@@ -23179,7 +24509,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 196249,
+          "mal_id": 60712
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 207363,
+          "mal_id": 63428
+        }
+      ]
     },
     {
       "anilist_id": 131765,
@@ -23209,7 +24550,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 196248,
+          "mal_id": 60711
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 196250,
+          "mal_id": 61954
+        }
+      ]
     },
     {
       "anilist_id": 213639,
@@ -23229,7 +24581,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 131783,
+          "mal_id": 49079
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 196245,
+          "mal_id": 60708
+        }
+      ]
     },
     {
       "anilist_id": 196247,
@@ -23239,7 +24602,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 196246,
+          "mal_id": 60709
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 196248,
+          "mal_id": 60711
+        }
+      ]
     },
     {
       "anilist_id": 131781,
@@ -23265,7 +24639,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 196244,
+          "mal_id": 60707
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 196246,
+          "mal_id": 60709
+        }
+      ]
     },
     {
       "anilist_id": 199416,
@@ -23433,7 +24818,13 @@
         "season.tvdb",
         "season.tmdb"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 203939,
+          "mal_id": 63087
+        }
+      ]
     },
     {
       "anilist_id": 109869,
@@ -23514,7 +24905,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 176635,
+          "mal_id": 58602
+        }
+      ]
     },
     {
       "anilist_id": 189716,
@@ -23544,7 +24941,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 187264,
+          "mal_id": 61128
+        }
+      ]
     },
     {
       "anilist_id": 209963,
@@ -23554,7 +24957,13 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 167152,
+          "mal_id": 56009
+        }
+      ]
     },
     {
       "anilist_id": 208369,
@@ -24015,7 +25424,18 @@
         "imdb_id",
         "themoviedb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 205608,
+          "mal_id": 32136
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 205616,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 216346,
