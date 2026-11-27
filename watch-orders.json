@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "franchise_count": 2777,
+  "franchise_count": 2779,
   "by_mal_id": {
     "1": "franchise-1",
     "4037": "franchise-1",
@@ -2906,6 +2906,7 @@
     "39039": "franchise-1685",
     "55395": "franchise-1685",
     "41529": "franchise-1685",
+    "46652": "franchise-1685",
     "51037": "franchise-1685",
     "52460": "franchise-1685",
     "54762": "franchise-1685",
@@ -2914,7 +2915,6 @@
     "59458": "franchise-1685",
     "61119": "franchise-1685",
     "64848": "franchise-1685",
-    "46652": "franchise-1685",
     "1689": "franchise-1689",
     "1692": "franchise-1692",
     "4827": "franchise-1692",
@@ -4771,21 +4771,46 @@
     "14693": "franchise-6148",
     "14949": "franchise-6148",
     "31150": "franchise-31150",
+    "43982": "franchise-31150",
     "6156": "franchise-31150",
     "9973": "franchise-31150",
+    "43983": "franchise-31150",
     "44003": "franchise-31150",
     "18489": "franchise-31150",
+    "43984": "franchise-31150",
+    "43985": "franchise-31150",
     "18491": "franchise-31150",
+    "43986": "franchise-31150",
+    "43987": "franchise-31150",
     "37390": "franchise-31150",
+    "43988": "franchise-31150",
+    "43989": "franchise-31150",
     "37391": "franchise-31150",
+    "43990": "franchise-31150",
+    "43991": "franchise-31150",
     "37392": "franchise-31150",
+    "43992": "franchise-31150",
+    "43993": "franchise-31150",
+    "43994": "franchise-31150",
+    "43995": "franchise-31150",
     "44007": "franchise-31150",
     "44008": "franchise-31150",
+    "44004": "franchise-31150",
+    "43996": "franchise-31150",
     "44006": "franchise-31150",
+    "43997": "franchise-31150",
     "44009": "franchise-31150",
     "44010": "franchise-31150",
+    "43998": "franchise-31150",
     "44011": "franchise-31150",
     "44012": "franchise-31150",
+    "43999": "franchise-31150",
+    "44000": "franchise-31150",
+    "44001": "franchise-31150",
+    "44002": "franchise-31150",
+    "44013": "franchise-31150",
+    "49078": "franchise-31150",
+    "49079": "franchise-31150",
     "51880": "franchise-31150",
     "60707": "franchise-31150",
     "60708": "franchise-31150",
@@ -4797,31 +4822,6 @@
     "61954": "franchise-31150",
     "61949": "franchise-31150",
     "63428": "franchise-31150",
-    "43982": "franchise-31150",
-    "43983": "franchise-31150",
-    "43984": "franchise-31150",
-    "43985": "franchise-31150",
-    "43986": "franchise-31150",
-    "43987": "franchise-31150",
-    "43988": "franchise-31150",
-    "43989": "franchise-31150",
-    "43990": "franchise-31150",
-    "43991": "franchise-31150",
-    "43992": "franchise-31150",
-    "43993": "franchise-31150",
-    "43994": "franchise-31150",
-    "43995": "franchise-31150",
-    "43996": "franchise-31150",
-    "43997": "franchise-31150",
-    "43998": "franchise-31150",
-    "43999": "franchise-31150",
-    "44000": "franchise-31150",
-    "44001": "franchise-31150",
-    "44002": "franchise-31150",
-    "49078": "franchise-31150",
-    "44004": "franchise-31150",
-    "44013": "franchise-31150",
-    "49079": "franchise-31150",
     "6166": "franchise-6166",
     "9618": "franchise-6166",
     "6201": "franchise-6201",
@@ -6286,10 +6286,10 @@
     "15771": "franchise-15775",
     "15795": "franchise-15795",
     "15809": "franchise-15809",
+    "48413": "franchise-15809",
     "52970": "franchise-15809",
     "57453": "franchise-15809",
     "53200": "franchise-15809",
-    "48413": "franchise-15809",
     "15813": "franchise-15813",
     "25113": "franchise-15813",
     "15863": "franchise-15863",
@@ -6346,8 +6346,8 @@
     "42091": "franchise-16498",
     "40028": "attack-on-titan",
     "49627": "franchise-16498",
-    "51535": "attack-on-titan",
     "48583": "attack-on-titan",
+    "51535": "attack-on-titan",
     "16518": "franchise-16518",
     "19447": "franchise-16518",
     "16524": "franchise-16524",
@@ -6599,9 +6599,9 @@
     "39277": "franchise-19157",
     "39529": "franchise-19157",
     "40714": "franchise-19157",
+    "48365": "franchise-19157",
     "50191": "franchise-19157",
     "53634": "franchise-19157",
-    "48365": "franchise-19157",
     "19169": "franchise-19169",
     "23857": "franchise-19169",
     "19305": "franchise-19305",
@@ -7068,9 +7068,9 @@
     "40453": "franchise-28121",
     "40454": "franchise-28121",
     "44983": "franchise-28121",
+    "47164": "danmachi",
     "53111": "franchise-28121",
     "57066": "danmachi",
-    "47164": "danmachi",
     "63442": "franchise-28121",
     "28171": "franchise-28171",
     "31327": "franchise-28171",
@@ -7150,10 +7150,10 @@
     "33099": "franchise-22503",
     "35295": "franchise-22503",
     "37630": "franchise-22503",
-    "48539": "franchise-22503",
-    "52023": "franchise-22503",
     "39528": "franchise-22503",
     "41522": "franchise-22503",
+    "48539": "franchise-22503",
+    "52023": "franchise-22503",
     "30015": "franchise-30015",
     "35466": "franchise-30015",
     "37921": "franchise-30015",
@@ -8258,11 +8258,11 @@
     "63212": "franchise-37999",
     "38000": "franchise-38000",
     "40456": "franchise-38000",
+    "49926": "franchise-38000",
     "47778": "franchise-38000",
     "51019": "franchise-38000",
     "55701": "franchise-38000",
     "59192": "franchise-38000",
-    "49926": "franchise-38000",
     "62546": "franchise-38000",
     "62547": "franchise-38000",
     "37293": "franchise-37293",
@@ -8650,11 +8650,11 @@
     "38691": "franchise-38691",
     "40852": "franchise-38691",
     "50612": "franchise-38691",
+    "48549": "franchise-38691",
     "55644": "franchise-38691",
     "57592": "franchise-38691",
     "61322": "franchise-38691",
     "62568": "franchise-38691",
-    "48549": "franchise-38691",
     "65161": "franchise-38691",
     "38491": "franchise-38491",
     "41528": "franchise-38491",
@@ -8871,6 +8871,8 @@
     "35542": "franchise-35541",
     "35543": "franchise-35541",
     "37750": "franchise-35541",
+    "39978": "franchise-39978",
+    "40487": "franchise-39978",
     "49478": "franchise-49478",
     "39833": "franchise-49478",
     "56640": "franchise-49478",
@@ -9469,8 +9471,8 @@
     "38016": "franchise-38016",
     "39430": "franchise-38016",
     "44026": "franchise-38016",
-    "49843": "franchise-38016",
     "52052": "franchise-38016",
+    "49843": "franchise-38016",
     "35611": "franchise-35611",
     "30342": "franchise-35611",
     "34488": "franchise-34488",
@@ -9527,11 +9529,11 @@
     "30343": "franchise-30343",
     "30349": "franchise-30343",
     "44165": "franchise-30343",
-    "42740": "franchise-42740",
-    "42760": "franchise-42740",
-    "42761": "franchise-42740",
-    "42765": "franchise-42740",
-    "42766": "franchise-42740",
+    "42765": "franchise-42765",
+    "42766": "franchise-42765",
+    "42740": "franchise-42765",
+    "42760": "franchise-42765",
+    "42761": "franchise-42765",
     "47044": "franchise-47044",
     "51941": "franchise-47044",
     "41416": "franchise-41416",
@@ -9560,48 +9562,48 @@
     "61921": "franchise-51861",
     "50644": "franchise-50644",
     "51746": "franchise-50644",
-    "44691": "franchise-44691",
-    "44689": "franchise-44691",
-    "44692": "franchise-44691",
-    "49858": "franchise-49858",
-    "56738": "franchise-49858",
-    "47257": "franchise-49858",
+    "44689": "franchise-44689",
+    "44691": "franchise-44689",
+    "44692": "franchise-44689",
+    "47257": "franchise-47257",
+    "49858": "franchise-47257",
+    "56738": "franchise-47257",
     "45177": "franchise-45177",
     "45178": "franchise-45177",
     "45179": "franchise-45177",
-    "44862": "franchise-44862",
-    "44860": "franchise-44862",
-    "44861": "franchise-44862",
-    "44814": "franchise-44814",
-    "44815": "franchise-44814",
-    "44810": "franchise-44814",
-    "44811": "franchise-44814",
-    "44812": "franchise-44814",
-    "44813": "franchise-44814",
-    "44673": "franchise-44673",
-    "45355": "franchise-44673",
-    "45356": "franchise-44673",
-    "45357": "franchise-44673",
-    "45358": "franchise-44673",
-    "45359": "franchise-44673",
-    "45361": "franchise-44673",
-    "45362": "franchise-44673",
-    "45363": "franchise-44673",
-    "44017": "franchise-44017",
-    "44015": "franchise-44017",
-    "44016": "franchise-44017",
+    "44860": "franchise-44860",
+    "44861": "franchise-44860",
+    "44862": "franchise-44860",
+    "44810": "franchise-44810",
+    "44811": "franchise-44810",
+    "44814": "franchise-44810",
+    "44812": "franchise-44810",
+    "44815": "franchise-44810",
+    "44813": "franchise-44810",
+    "45355": "franchise-45355",
+    "45356": "franchise-45355",
+    "44673": "franchise-45355",
+    "45357": "franchise-45355",
+    "45359": "franchise-45355",
+    "45358": "franchise-45355",
+    "45361": "franchise-45355",
+    "45362": "franchise-45355",
+    "45363": "franchise-45355",
+    "44015": "franchise-44015",
+    "44017": "franchise-44015",
+    "44016": "franchise-44015",
     "43252": "franchise-43252",
-    "31691": "franchise-43252",
     "43253": "franchise-43252",
-    "52705": "franchise-52705",
-    "44700": "franchise-52705",
+    "31691": "franchise-43252",
+    "44700": "franchise-44700",
+    "52705": "franchise-44700",
     "45347": "franchise-129474",
-    "44286": "franchise-44286",
-    "44280": "franchise-44286",
-    "44279": "franchise-44286",
-    "44282": "franchise-44286",
-    "44283": "franchise-44286",
-    "44285": "franchise-44286",
+    "44280": "franchise-44280",
+    "44282": "franchise-44280",
+    "44279": "franchise-44280",
+    "44283": "franchise-44280",
+    "44286": "franchise-44280",
+    "44285": "franchise-44280",
     "44168": "franchise-44168",
     "44169": "franchise-44168",
     "47889": "franchise-47889",
@@ -9629,75 +9631,75 @@
     "48852": "franchise-48852",
     "42513": "franchise-48852",
     "48851": "franchise-48852",
-    "45052": "franchise-45052",
-    "45049": "franchise-45052",
-    "45050": "franchise-45052",
-    "45051": "franchise-45052",
+    "45049": "franchise-45049",
+    "45050": "franchise-45049",
+    "45051": "franchise-45049",
+    "45052": "franchise-45049",
     "54035": "franchise-129676",
     "58079": "franchise-129676",
-    "48610": "franchise-48610",
-    "47639": "franchise-48610",
+    "47639": "franchise-47639",
+    "48610": "franchise-47639",
     "48759": "franchise-48759",
     "49985": "franchise-48759",
     "48914": "franchise-48759",
     "57468": "franchise-48759",
     "62444": "franchise-48759",
-    "56732": "franchise-56732",
-    "47790": "franchise-56732",
-    "55357": "franchise-55357",
-    "65302": "franchise-55357",
-    "47917": "franchise-55357",
-    "61006": "franchise-55357",
+    "47790": "franchise-47790",
+    "56732": "franchise-47790",
+    "47917": "franchise-47917",
+    "55357": "franchise-47917",
+    "65302": "franchise-47917",
+    "61006": "franchise-47917",
     "48177": "franchise-48177",
     "48171": "franchise-48177",
-    "40090": "franchise-40090",
-    "48270": "franchise-40090",
-    "48271": "franchise-40090",
-    "48266": "franchise-40090",
-    "56290": "franchise-40090",
-    "56291": "franchise-40090",
-    "55047": "franchise-40090",
-    "56296": "franchise-40090",
-    "56293": "franchise-40090",
-    "57006": "franchise-40090",
-    "63317": "franchise-40090",
-    "38923": "franchise-40090",
+    "38923": "franchise-38923",
+    "40090": "franchise-38923",
+    "48270": "franchise-38923",
+    "48271": "franchise-38923",
+    "48266": "franchise-38923",
+    "56290": "franchise-38923",
+    "56291": "franchise-38923",
+    "55047": "franchise-38923",
+    "56296": "franchise-38923",
+    "56293": "franchise-38923",
+    "57006": "franchise-38923",
+    "63317": "franchise-38923",
     "55214": "franchise-55214",
     "55216": "franchise-55214",
     "47537": "franchise-47537",
-    "53406": "franchise-53406",
-    "54595": "franchise-53406",
-    "56842": "franchise-53406",
-    "57584": "franchise-53406",
-    "48316": "franchise-53406",
-    "49392": "franchise-49392",
-    "51299": "franchise-49392",
-    "48252": "franchise-49392",
-    "51132": "franchise-51132",
-    "48495": "franchise-51132",
-    "51839": "franchise-51839",
-    "44848": "franchise-51839",
-    "50748": "franchise-50748",
-    "45618": "franchise-50748",
+    "48316": "franchise-48316",
+    "53406": "franchise-48316",
+    "54595": "franchise-48316",
+    "56842": "franchise-48316",
+    "57584": "franchise-48316",
+    "48252": "franchise-48252",
+    "49392": "franchise-48252",
+    "51299": "franchise-48252",
+    "48495": "franchise-48495",
+    "51132": "franchise-48495",
+    "44848": "franchise-44848",
+    "51839": "franchise-44848",
+    "45618": "franchise-45618",
+    "50748": "franchise-45618",
     "48414": "franchise-48414",
     "56008": "franchise-48414",
     "44543": "franchise-44543",
     "44544": "franchise-44543",
     "44545": "franchise-44543",
-    "49434": "franchise-49434",
-    "35372": "franchise-49434",
+    "35372": "franchise-35372",
+    "49434": "franchise-35372",
     "48751": "franchise-48751",
     "48749": "franchise-48751",
     "48750": "franchise-48751",
     "46447": "franchise-46447",
     "47275": "franchise-46447",
     "52735": "franchise-46447",
-    "53320": "franchise-53320",
-    "56504": "franchise-53320",
-    "47623": "franchise-53320",
-    "50678": "franchise-50678",
-    "54495": "franchise-50678",
-    "48466": "franchise-50678",
+    "47623": "franchise-47623",
+    "53320": "franchise-47623",
+    "56504": "franchise-47623",
+    "48466": "franchise-48466",
+    "50678": "franchise-48466",
+    "54495": "franchise-48466",
     "49841": "franchise-131008",
     "47814": "franchise-47814",
     "47815": "franchise-47814",
@@ -9726,8 +9728,8 @@
     "51288": "franchise-51288",
     "60415": "franchise-51288",
     "62338": "franchise-51288",
-    "49114": "franchise-49114",
-    "48580": "franchise-49114",
+    "48580": "franchise-48580",
+    "49114": "franchise-48580",
     "48899": "franchise-48899",
     "50292": "franchise-48899",
     "47861": "franchise-47861",
@@ -23340,10 +23342,10 @@
         {
           "anilist_id": 131264,
           "mal_id": 48505,
-          "title": "AniList-131264",
+          "title": "Yashahime: Princess Half-Demon - The Second Act",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 24,
+          "start_date": "2021-10-02",
           "essential": true
         }
       ],
@@ -23387,10 +23389,10 @@
         {
           "anilist_id": 131264,
           "mal_id": 48505,
-          "title": "AniList-131264",
+          "title": "Yashahime: Princess Half-Demon - The Second Act",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 24,
+          "start_date": "2021-10-02",
           "essential": true
         }
       ]
@@ -34977,10 +34979,10 @@
         {
           "anilist_id": 129608,
           "mal_id": null,
-          "title": "AniList-129608",
+          "title": "The Big O II",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 13,
+          "start_date": "2003-01-02",
           "essential": true
         }
       ],
@@ -34997,10 +34999,10 @@
         {
           "anilist_id": 129608,
           "mal_id": null,
-          "title": "AniList-129608",
+          "title": "The Big O II",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 13,
+          "start_date": "2003-01-02",
           "essential": true
         }
       ]
@@ -37024,7 +37026,7 @@
           "type": "OVA",
           "episodes": 3,
           "start_date": "2003-11-21",
-          "essential": true
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -37035,15 +37037,6 @@
           "type": "OVA",
           "episodes": 4,
           "start_date": "2001-08-10",
-          "essential": true
-        },
-        {
-          "anilist_id": 1113,
-          "mal_id": 1113,
-          "title": "ONE: Kagayaku Kisetsu e - True Stories",
-          "type": "OVA",
-          "episodes": 3,
-          "start_date": "2003-11-21",
           "essential": true
         }
       ]
@@ -40872,10 +40865,10 @@
         {
           "anilist_id": 131149,
           "mal_id": 48488,
-          "title": "AniList-131149",
+          "title": "Higurashi: When They Cry - SOTSU",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 15,
+          "start_date": "2021-07-01",
           "essential": true
         },
         {
@@ -40928,10 +40921,10 @@
         {
           "anilist_id": 131149,
           "mal_id": 48488,
-          "title": "AniList-131149",
+          "title": "Higurashi: When They Cry - SOTSU",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 15,
+          "start_date": "2021-07-01",
           "essential": true
         }
       ]
@@ -51481,6 +51474,15 @@
           "essential": true
         },
         {
+          "anilist_id": 130584,
+          "mal_id": 46652,
+          "title": "DUEL MASTERS King!",
+          "type": "TV",
+          "episodes": 43,
+          "start_date": "2021-04-04",
+          "essential": true
+        },
+        {
           "anilist_id": 146865,
           "mal_id": 51037,
           "title": "Duel Masters King MAX",
@@ -51550,15 +51552,6 @@
           "type": "ONA",
           "episodes": 4,
           "start_date": "2026-10-09",
-          "essential": true
-        },
-        {
-          "anilist_id": 130584,
-          "mal_id": 46652,
-          "title": "AniList-130584",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
@@ -51708,6 +51701,15 @@
           "essential": true
         },
         {
+          "anilist_id": 130584,
+          "mal_id": 46652,
+          "title": "DUEL MASTERS King!",
+          "type": "TV",
+          "episodes": 43,
+          "start_date": "2021-04-04",
+          "essential": true
+        },
+        {
           "anilist_id": 146865,
           "mal_id": 51037,
           "title": "Duel Masters King MAX",
@@ -51768,15 +51770,6 @@
           "type": "ONA",
           "episodes": 4,
           "start_date": "2026-10-09",
-          "essential": true
-        },
-        {
-          "anilist_id": 130584,
-          "mal_id": 46652,
-          "title": "AniList-130584",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
@@ -53859,10 +53852,10 @@
         {
           "anilist_id": 129610,
           "mal_id": null,
-          "title": "AniList-129610",
+          "title": "Sonic X: The Metarex Saga",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2005-09-10",
           "essential": false
         }
       ],
@@ -81883,6 +81876,15 @@
           "essential": true
         },
         {
+          "anilist_id": 131567,
+          "mal_id": 43982,
+          "title": "Pleasant Goat Sports Game",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2008-08-23",
+          "essential": true
+        },
+        {
           "anilist_id": 6156,
           "mal_id": 6156,
           "title": "Pleasant Goat and Big Big Wolf: The Super Snail Adventure",
@@ -81899,6 +81901,15 @@
           "episodes": 1,
           "start_date": "2010-01-29",
           "essential": false
+        },
+        {
+          "anilist_id": 131569,
+          "mal_id": 43983,
+          "title": "Pleasant Goat and Big Big Wolf: Joys of Seasons",
+          "type": "TV",
+          "episodes": 100,
+          "start_date": "2010-05-01",
+          "essential": true
         },
         {
           "anilist_id": 131570,
@@ -81919,6 +81930,24 @@
           "essential": false
         },
         {
+          "anilist_id": 131574,
+          "mal_id": 43984,
+          "title": "Pleasant Goat and Big Big Wolf: Smart Dodging",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2011-07-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 131589,
+          "mal_id": 43985,
+          "title": "Pleasant Goat and Big Big Wolf: Happy, Happy, Bang! Bang!",
+          "type": "TV",
+          "episodes": 100,
+          "start_date": "2011-10-15",
+          "essential": true
+        },
+        {
           "anilist_id": 18491,
           "mal_id": 18491,
           "title": "Pleasant Goat and Big Big Wolf: Mission Incredible - Adventures on the Dragon's Trail",
@@ -81926,6 +81955,24 @@
           "episodes": 1,
           "start_date": "2012-01-12",
           "essential": false
+        },
+        {
+          "anilist_id": 131590,
+          "mal_id": 43986,
+          "title": "Pleasant Goat and Big Big Wolf: The Athletic Carousel",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2012-06-30",
+          "essential": true
+        },
+        {
+          "anilist_id": 131591,
+          "mal_id": 43987,
+          "title": "Pleasant Goat and Big Big Wolf: The Happy Diary",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2012-12-08",
+          "essential": true
         },
         {
           "anilist_id": 131563,
@@ -81937,6 +81984,24 @@
           "essential": false
         },
         {
+          "anilist_id": 131592,
+          "mal_id": 43988,
+          "title": "Pleasant Goat and Big Big Wolf: Happy Formula",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2013-07-26",
+          "essential": true
+        },
+        {
+          "anilist_id": 131593,
+          "mal_id": 43989,
+          "title": "Pleasant Goat and Big Big Wolf: Paddi the Amazing Chef",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2013-12-20",
+          "essential": true
+        },
+        {
           "anilist_id": 131564,
           "mal_id": 37391,
           "title": "Pleasant Goat and Big Big Wolf: Meet The Pegasus",
@@ -81946,6 +82011,24 @@
           "essential": false
         },
         {
+          "anilist_id": 131594,
+          "mal_id": 43990,
+          "title": "Pleasant Goat and Big Big Wolf: Dear Little Wish",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2014-07-30",
+          "essential": true
+        },
+        {
+          "anilist_id": 131595,
+          "mal_id": 43991,
+          "title": "Pleasant Goat and Big Big Wolf: The Tailor's Closet",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2014-09-04",
+          "essential": true
+        },
+        {
           "anilist_id": 131566,
           "mal_id": 37392,
           "title": "Pleasant Goat and Big Big Wolf: Amazing Pleasant Goat",
@@ -81953,6 +82036,42 @@
           "episodes": 1,
           "start_date": "2015-01-31",
           "essential": false
+        },
+        {
+          "anilist_id": 131597,
+          "mal_id": 43992,
+          "title": "Pleasant Goat and Big Big Wolf: Love You Babe",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2015-02-12",
+          "essential": true
+        },
+        {
+          "anilist_id": 131599,
+          "mal_id": 43993,
+          "title": "Pleasant Goat and Big Big Wolf: Adventures in the Primitive World",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2015-08-17",
+          "essential": true
+        },
+        {
+          "anilist_id": 131604,
+          "mal_id": 43994,
+          "title": "Pleasant Goat and Big Big Wolf: Marching to the New Wonderland",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2016-01-15",
+          "essential": true
+        },
+        {
+          "anilist_id": 131721,
+          "mal_id": 43995,
+          "title": "Pleasant Goat and Big Big Wolf: The Little Detective",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2016-07-09",
+          "essential": true
         },
         {
           "anilist_id": 131753,
@@ -81973,6 +82092,24 @@
           "essential": false
         },
         {
+          "anilist_id": 131765,
+          "mal_id": 44004,
+          "title": "Xi Yangyang Yu Hui Tailang: Man Jing Tou",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2016-11-24",
+          "essential": false
+        },
+        {
+          "anilist_id": 131722,
+          "mal_id": 43996,
+          "title": "Pleasant Goat and Big Big Wolf: Adventures in the Sea",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2017-01-09",
+          "essential": true
+        },
+        {
           "anilist_id": 131766,
           "mal_id": 44006,
           "title": "Mr. Wolffy, Mr. Right!",
@@ -81980,6 +82117,15 @@
           "episodes": 24,
           "start_date": "2017-02-14",
           "essential": false
+        },
+        {
+          "anilist_id": 131725,
+          "mal_id": 43997,
+          "title": "Pleasant Goat and Big Big Wolf: War of Invention",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2017-07-12",
+          "essential": true
         },
         {
           "anilist_id": 131776,
@@ -82000,6 +82146,15 @@
           "essential": false
         },
         {
+          "anilist_id": 131726,
+          "mal_id": 43998,
+          "title": "Pleasant Goat and Big Big Wolf: Flying Island: The Sky Adventure",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2018-01-27",
+          "essential": true
+        },
+        {
           "anilist_id": 131778,
           "mal_id": 44011,
           "title": "Pleasant Goat Fun Class: Idiom World",
@@ -82016,6 +82171,69 @@
           "episodes": 26,
           "start_date": "2018-02-22",
           "essential": false
+        },
+        {
+          "anilist_id": 131727,
+          "mal_id": 43999,
+          "title": "Pleasant Goat and Big Big Wolf: Mighty Little Defenders",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2019-01-18",
+          "essential": true
+        },
+        {
+          "anilist_id": 131728,
+          "mal_id": 44000,
+          "title": "Pleasant Goat and Big Big Wolf: Rescue Across Time",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2019-07-12",
+          "essential": true
+        },
+        {
+          "anilist_id": 131729,
+          "mal_id": 44001,
+          "title": "Pleasant Goat and Big Big Wolf: The Intriguing Alien Guests",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2020-01-10",
+          "essential": true
+        },
+        {
+          "anilist_id": 131731,
+          "mal_id": 44002,
+          "title": "Pleasant Goat and Big Big Wolf: Against the Dark Force",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2020-07-17",
+          "essential": true
+        },
+        {
+          "anilist_id": 131781,
+          "mal_id": 44013,
+          "title": "Pleasant Goat Fun Class: Mighty Goat Squad",
+          "type": "TV",
+          "episodes": 26,
+          "start_date": "2020-08-01",
+          "essential": false
+        },
+        {
+          "anilist_id": 131732,
+          "mal_id": 49078,
+          "title": "Pleasant Goat and Big Big Wolf: Dunk for Victories",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2021-01-21",
+          "essential": true
+        },
+        {
+          "anilist_id": 131783,
+          "mal_id": 49079,
+          "title": "Pleasant Goat and Big Big Wolf: Decisive Battle Times",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2021-07-09",
+          "essential": true
         },
         {
           "anilist_id": 139669,
@@ -82126,231 +82344,6 @@
           "essential": true
         },
         {
-          "anilist_id": 131567,
-          "mal_id": 43982,
-          "title": "AniList-131567",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131569,
-          "mal_id": 43983,
-          "title": "AniList-131569",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131574,
-          "mal_id": 43984,
-          "title": "AniList-131574",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131589,
-          "mal_id": 43985,
-          "title": "AniList-131589",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131590,
-          "mal_id": 43986,
-          "title": "AniList-131590",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131591,
-          "mal_id": 43987,
-          "title": "AniList-131591",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131592,
-          "mal_id": 43988,
-          "title": "AniList-131592",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131593,
-          "mal_id": 43989,
-          "title": "AniList-131593",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131594,
-          "mal_id": 43990,
-          "title": "AniList-131594",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131595,
-          "mal_id": 43991,
-          "title": "AniList-131595",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131597,
-          "mal_id": 43992,
-          "title": "AniList-131597",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131599,
-          "mal_id": 43993,
-          "title": "AniList-131599",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131604,
-          "mal_id": 43994,
-          "title": "AniList-131604",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131721,
-          "mal_id": 43995,
-          "title": "AniList-131721",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131722,
-          "mal_id": 43996,
-          "title": "AniList-131722",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131725,
-          "mal_id": 43997,
-          "title": "AniList-131725",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131726,
-          "mal_id": 43998,
-          "title": "AniList-131726",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131727,
-          "mal_id": 43999,
-          "title": "AniList-131727",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131728,
-          "mal_id": 44000,
-          "title": "AniList-131728",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131729,
-          "mal_id": 44001,
-          "title": "AniList-131729",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131731,
-          "mal_id": 44002,
-          "title": "AniList-131731",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131732,
-          "mal_id": 49078,
-          "title": "AniList-131732",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131765,
-          "mal_id": 44004,
-          "title": "AniList-131765",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        },
-        {
-          "anilist_id": 131781,
-          "mal_id": 44013,
-          "title": "AniList-131781",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        },
-        {
-          "anilist_id": 131783,
-          "mal_id": 49079,
-          "title": "AniList-131783",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
           "anilist_id": 213639,
           "mal_id": null,
           "title": "Xi Yangyang Yu Hui Tailang: Qi Xia da Yingjiu Zhi Feng Juan Weicheng",
@@ -82368,6 +82361,213 @@
           "type": "TV",
           "episodes": 530,
           "start_date": "2005-08-03",
+          "essential": true
+        },
+        {
+          "anilist_id": 131567,
+          "mal_id": 43982,
+          "title": "Pleasant Goat Sports Game",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2008-08-23",
+          "essential": true
+        },
+        {
+          "anilist_id": 131569,
+          "mal_id": 43983,
+          "title": "Pleasant Goat and Big Big Wolf: Joys of Seasons",
+          "type": "TV",
+          "episodes": 100,
+          "start_date": "2010-05-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 131574,
+          "mal_id": 43984,
+          "title": "Pleasant Goat and Big Big Wolf: Smart Dodging",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2011-07-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 131589,
+          "mal_id": 43985,
+          "title": "Pleasant Goat and Big Big Wolf: Happy, Happy, Bang! Bang!",
+          "type": "TV",
+          "episodes": 100,
+          "start_date": "2011-10-15",
+          "essential": true
+        },
+        {
+          "anilist_id": 131590,
+          "mal_id": 43986,
+          "title": "Pleasant Goat and Big Big Wolf: The Athletic Carousel",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2012-06-30",
+          "essential": true
+        },
+        {
+          "anilist_id": 131591,
+          "mal_id": 43987,
+          "title": "Pleasant Goat and Big Big Wolf: The Happy Diary",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2012-12-08",
+          "essential": true
+        },
+        {
+          "anilist_id": 131592,
+          "mal_id": 43988,
+          "title": "Pleasant Goat and Big Big Wolf: Happy Formula",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2013-07-26",
+          "essential": true
+        },
+        {
+          "anilist_id": 131593,
+          "mal_id": 43989,
+          "title": "Pleasant Goat and Big Big Wolf: Paddi the Amazing Chef",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2013-12-20",
+          "essential": true
+        },
+        {
+          "anilist_id": 131594,
+          "mal_id": 43990,
+          "title": "Pleasant Goat and Big Big Wolf: Dear Little Wish",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2014-07-30",
+          "essential": true
+        },
+        {
+          "anilist_id": 131595,
+          "mal_id": 43991,
+          "title": "Pleasant Goat and Big Big Wolf: The Tailor's Closet",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2014-09-04",
+          "essential": true
+        },
+        {
+          "anilist_id": 131597,
+          "mal_id": 43992,
+          "title": "Pleasant Goat and Big Big Wolf: Love You Babe",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2015-02-12",
+          "essential": true
+        },
+        {
+          "anilist_id": 131599,
+          "mal_id": 43993,
+          "title": "Pleasant Goat and Big Big Wolf: Adventures in the Primitive World",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2015-08-17",
+          "essential": true
+        },
+        {
+          "anilist_id": 131604,
+          "mal_id": 43994,
+          "title": "Pleasant Goat and Big Big Wolf: Marching to the New Wonderland",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2016-01-15",
+          "essential": true
+        },
+        {
+          "anilist_id": 131721,
+          "mal_id": 43995,
+          "title": "Pleasant Goat and Big Big Wolf: The Little Detective",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2016-07-09",
+          "essential": true
+        },
+        {
+          "anilist_id": 131722,
+          "mal_id": 43996,
+          "title": "Pleasant Goat and Big Big Wolf: Adventures in the Sea",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2017-01-09",
+          "essential": true
+        },
+        {
+          "anilist_id": 131725,
+          "mal_id": 43997,
+          "title": "Pleasant Goat and Big Big Wolf: War of Invention",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2017-07-12",
+          "essential": true
+        },
+        {
+          "anilist_id": 131726,
+          "mal_id": 43998,
+          "title": "Pleasant Goat and Big Big Wolf: Flying Island: The Sky Adventure",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2018-01-27",
+          "essential": true
+        },
+        {
+          "anilist_id": 131727,
+          "mal_id": 43999,
+          "title": "Pleasant Goat and Big Big Wolf: Mighty Little Defenders",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2019-01-18",
+          "essential": true
+        },
+        {
+          "anilist_id": 131728,
+          "mal_id": 44000,
+          "title": "Pleasant Goat and Big Big Wolf: Rescue Across Time",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2019-07-12",
+          "essential": true
+        },
+        {
+          "anilist_id": 131729,
+          "mal_id": 44001,
+          "title": "Pleasant Goat and Big Big Wolf: The Intriguing Alien Guests",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2020-01-10",
+          "essential": true
+        },
+        {
+          "anilist_id": 131731,
+          "mal_id": 44002,
+          "title": "Pleasant Goat and Big Big Wolf: Against the Dark Force",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2020-07-17",
+          "essential": true
+        },
+        {
+          "anilist_id": 131732,
+          "mal_id": 49078,
+          "title": "Pleasant Goat and Big Big Wolf: Dunk for Victories",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2021-01-21",
+          "essential": true
+        },
+        {
+          "anilist_id": 131783,
+          "mal_id": 49079,
+          "title": "Pleasant Goat and Big Big Wolf: Decisive Battle Times",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2021-07-09",
           "essential": true
         },
         {
@@ -82449,213 +82649,6 @@
           "type": "TV",
           "episodes": 60,
           "start_date": "2026-07-10",
-          "essential": true
-        },
-        {
-          "anilist_id": 131567,
-          "mal_id": 43982,
-          "title": "AniList-131567",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131569,
-          "mal_id": 43983,
-          "title": "AniList-131569",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131574,
-          "mal_id": 43984,
-          "title": "AniList-131574",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131589,
-          "mal_id": 43985,
-          "title": "AniList-131589",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131590,
-          "mal_id": 43986,
-          "title": "AniList-131590",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131591,
-          "mal_id": 43987,
-          "title": "AniList-131591",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131592,
-          "mal_id": 43988,
-          "title": "AniList-131592",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131593,
-          "mal_id": 43989,
-          "title": "AniList-131593",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131594,
-          "mal_id": 43990,
-          "title": "AniList-131594",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131595,
-          "mal_id": 43991,
-          "title": "AniList-131595",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131597,
-          "mal_id": 43992,
-          "title": "AniList-131597",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131599,
-          "mal_id": 43993,
-          "title": "AniList-131599",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131604,
-          "mal_id": 43994,
-          "title": "AniList-131604",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131721,
-          "mal_id": 43995,
-          "title": "AniList-131721",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131722,
-          "mal_id": 43996,
-          "title": "AniList-131722",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131725,
-          "mal_id": 43997,
-          "title": "AniList-131725",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131726,
-          "mal_id": 43998,
-          "title": "AniList-131726",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131727,
-          "mal_id": 43999,
-          "title": "AniList-131727",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131728,
-          "mal_id": 44000,
-          "title": "AniList-131728",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131729,
-          "mal_id": 44001,
-          "title": "AniList-131729",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131731,
-          "mal_id": 44002,
-          "title": "AniList-131731",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131732,
-          "mal_id": 49078,
-          "title": "AniList-131732",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131783,
-          "mal_id": 49079,
-          "title": "AniList-131783",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         },
         {
@@ -104898,10 +104891,10 @@
         {
           "anilist_id": 131182,
           "mal_id": 48491,
-          "title": "AniList-131182",
+          "title": "Encouragement of Climb: Next Summit",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2022-10-05",
           "essential": true
         }
       ],
@@ -104945,10 +104938,10 @@
         {
           "anilist_id": 131182,
           "mal_id": 48491,
-          "title": "AniList-131182",
+          "title": "Encouragement of Climb: Next Summit",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2022-10-05",
           "essential": true
         }
       ]
@@ -107038,6 +107031,15 @@
           "essential": true
         },
         {
+          "anilist_id": 130592,
+          "mal_id": 48413,
+          "title": "The Devil is a Part-Timer! Season 2",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2022-07-14",
+          "essential": true
+        },
+        {
           "anilist_id": 154539,
           "mal_id": 52970,
           "title": "Chiichai! Maou-sama!!",
@@ -107063,15 +107065,6 @@
           "episodes": 12,
           "start_date": "2023-07-13",
           "essential": true
-        },
-        {
-          "anilist_id": 130592,
-          "mal_id": 48413,
-          "title": "AniList-130592",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ],
       "chronological_order": [
@@ -107085,21 +107078,21 @@
           "essential": true
         },
         {
+          "anilist_id": 130592,
+          "mal_id": 48413,
+          "title": "The Devil is a Part-Timer! Season 2",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2022-07-14",
+          "essential": true
+        },
+        {
           "anilist_id": 155168,
           "mal_id": 53200,
           "title": "The Devil is a Part-Timer! Season 2 Part 2",
           "type": "TV",
           "episodes": 12,
           "start_date": "2023-07-13",
-          "essential": true
-        },
-        {
-          "anilist_id": 130592,
-          "mal_id": 48413,
-          "title": "AniList-130592",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
@@ -108001,6 +107994,15 @@
           "essential": false
         },
         {
+          "anilist_id": 131681,
+          "mal_id": 48583,
+          "title": "Attack on Titan Final Season Part 2",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2022-01-10",
+          "essential": true
+        },
+        {
           "anilist_id": 146984,
           "mal_id": 51535,
           "title": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
@@ -108016,15 +108018,6 @@
           "type": "SPECIAL",
           "episodes": 1,
           "start_date": "2023-11-05",
-          "essential": true
-        },
-        {
-          "anilist_id": 131681,
-          "mal_id": 48583,
-          "title": "AniList-131681",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
@@ -108084,6 +108077,15 @@
           "essential": true
         },
         {
+          "anilist_id": 131681,
+          "mal_id": 48583,
+          "title": "Attack on Titan Final Season Part 2",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2022-01-10",
+          "essential": true
+        },
+        {
           "anilist_id": 146984,
           "mal_id": 51535,
           "title": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
@@ -108099,15 +108101,6 @@
           "type": "SPECIAL",
           "episodes": 1,
           "start_date": "2023-11-05",
-          "essential": true
-        },
-        {
-          "anilist_id": 131681,
-          "mal_id": 48583,
-          "title": "AniList-131681",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
@@ -112375,6 +112368,15 @@
           "essential": false
         },
         {
+          "anilist_id": 130445,
+          "mal_id": 48365,
+          "title": "Youkai Watch ♪",
+          "type": "TV",
+          "episodes": 98,
+          "start_date": "2021-04-09",
+          "essential": true
+        },
+        {
           "anilist_id": 145958,
           "mal_id": 50191,
           "title": "Youkai Watch ♪: Keita to Orecchi no Deai Hen da Nyan ♪ Wa, Watakushi mo ♪♪",
@@ -112400,15 +112402,6 @@
           "episodes": 1,
           "start_date": "2023-01-13",
           "essential": false
-        },
-        {
-          "anilist_id": 130445,
-          "mal_id": 48365,
-          "title": "AniList-130445",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ],
       "chronological_order": [
@@ -112460,10 +112453,10 @@
         {
           "anilist_id": 130445,
           "mal_id": 48365,
-          "title": "AniList-130445",
+          "title": "Youkai Watch ♪",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 98,
+          "start_date": "2021-04-09",
           "essential": true
         }
       ]
@@ -120412,6 +120405,15 @@
           "essential": false
         },
         {
+          "anilist_id": 129196,
+          "mal_id": 47164,
+          "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV",
+          "type": "TV",
+          "episodes": 11,
+          "start_date": "2022-07-21",
+          "essential": true
+        },
+        {
           "anilist_id": 155211,
           "mal_id": 53111,
           "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV Part 2",
@@ -120427,15 +120429,6 @@
           "type": "TV",
           "episodes": 15,
           "start_date": "2024-10-03",
-          "essential": true
-        },
-        {
-          "anilist_id": 129196,
-          "mal_id": 47164,
-          "title": "AniList-129196",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         },
         {
@@ -120477,6 +120470,15 @@
           "essential": true
         },
         {
+          "anilist_id": 129196,
+          "mal_id": 47164,
+          "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV",
+          "type": "TV",
+          "episodes": 11,
+          "start_date": "2022-07-21",
+          "essential": true
+        },
+        {
           "anilist_id": 155211,
           "mal_id": 53111,
           "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV Part 2",
@@ -120492,15 +120494,6 @@
           "type": "TV",
           "episodes": 15,
           "start_date": "2024-10-03",
-          "essential": true
-        },
-        {
-          "anilist_id": 129196,
-          "mal_id": 47164,
-          "title": "AniList-129196",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         },
         {
@@ -121870,6 +121863,24 @@
           "essential": true
         },
         {
+          "anilist_id": 131458,
+          "mal_id": 39528,
+          "title": "wasimo 7",
+          "type": "TV",
+          "episodes": 40,
+          "start_date": "2019-04-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 131459,
+          "mal_id": 41522,
+          "title": "wasimo 8",
+          "type": "TV",
+          "episodes": 40,
+          "start_date": "2020-03-30",
+          "essential": true
+        },
+        {
           "anilist_id": 131927,
           "mal_id": 48539,
           "title": "wasimo 9",
@@ -121886,24 +121897,6 @@
           "episodes": 1,
           "start_date": "2022-03-21",
           "essential": false
-        },
-        {
-          "anilist_id": 131458,
-          "mal_id": 39528,
-          "title": "AniList-131458",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131459,
-          "mal_id": 41522,
-          "title": "AniList-131459",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ],
       "chronological_order": [
@@ -121962,30 +121955,30 @@
           "essential": true
         },
         {
+          "anilist_id": 131458,
+          "mal_id": 39528,
+          "title": "wasimo 7",
+          "type": "TV",
+          "episodes": 40,
+          "start_date": "2019-04-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 131459,
+          "mal_id": 41522,
+          "title": "wasimo 8",
+          "type": "TV",
+          "episodes": 40,
+          "start_date": "2020-03-30",
+          "essential": true
+        },
+        {
           "anilist_id": 131927,
           "mal_id": 48539,
           "title": "wasimo 9",
           "type": "TV",
           "episodes": 40,
           "start_date": "2021-03-30",
-          "essential": true
-        },
-        {
-          "anilist_id": 131458,
-          "mal_id": 39528,
-          "title": "AniList-131458",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131459,
-          "mal_id": 41522,
-          "title": "AniList-131459",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
@@ -142057,6 +142050,15 @@
           "essential": true
         },
         {
+          "anilist_id": 129874,
+          "mal_id": 49926,
+          "title": "Demon Slayer: Kimetsu no Yaiba Mugen Train Arc",
+          "type": "TV",
+          "episodes": 7,
+          "start_date": "2021-10-10",
+          "essential": true
+        },
+        {
           "anilist_id": 142329,
           "mal_id": 47778,
           "title": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
@@ -142090,15 +142092,6 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2025-07-18",
-          "essential": true
-        },
-        {
-          "anilist_id": 129874,
-          "mal_id": 49926,
-          "title": "AniList-129874",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         },
         {
@@ -142140,6 +142133,15 @@
           "essential": true
         },
         {
+          "anilist_id": 129874,
+          "mal_id": 49926,
+          "title": "Demon Slayer: Kimetsu no Yaiba Mugen Train Arc",
+          "type": "TV",
+          "episodes": 7,
+          "start_date": "2021-10-10",
+          "essential": true
+        },
+        {
           "anilist_id": 142329,
           "mal_id": 47778,
           "title": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
@@ -142173,15 +142175,6 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2025-07-18",
-          "essential": true
-        },
-        {
-          "anilist_id": 129874,
-          "mal_id": 49926,
-          "title": "AniList-129874",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         },
         {
@@ -144624,10 +144617,10 @@
         {
           "anilist_id": 129271,
           "mal_id": null,
-          "title": "AniList-129271",
+          "title": "Xi Jou Ji (2010)",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2010-01-01",
           "essential": false
         }
       ],
@@ -149203,6 +149196,15 @@
           "essential": true
         },
         {
+          "anilist_id": 131518,
+          "mal_id": 48549,
+          "title": "Dr. STONE New World",
+          "type": "TV",
+          "episodes": 11,
+          "start_date": "2023-04-06",
+          "essential": true
+        },
+        {
           "anilist_id": 162670,
           "mal_id": 55644,
           "title": "Dr. STONE New World Part 2",
@@ -149236,15 +149238,6 @@
           "type": "TV",
           "episodes": 13,
           "start_date": "2026-04-02",
-          "essential": true
-        },
-        {
-          "anilist_id": 131518,
-          "mal_id": 48549,
-          "title": "AniList-131518",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         },
         {
@@ -149286,6 +149279,15 @@
           "essential": true
         },
         {
+          "anilist_id": 131518,
+          "mal_id": 48549,
+          "title": "Dr. STONE New World",
+          "type": "TV",
+          "episodes": 11,
+          "start_date": "2023-04-06",
+          "essential": true
+        },
+        {
           "anilist_id": 162670,
           "mal_id": 55644,
           "title": "Dr. STONE New World Part 2",
@@ -149319,15 +149321,6 @@
           "type": "TV",
           "episodes": 13,
           "start_date": "2026-04-02",
-          "essential": true
-        },
-        {
-          "anilist_id": 131518,
-          "mal_id": 48549,
-          "title": "AniList-131518",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         },
         {
@@ -153463,6 +153456,42 @@
         }
       ]
     },
+    "franchise-39978": {
+      "franchise_id": "franchise-39978",
+      "franchise_name": "Waresho! Warera! Shoudoubutsu Aigo Iinkai",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 110201,
+          "mal_id": 39978,
+          "title": "Waresho! Warera! Shoudoubutsu Aigo Iinkai",
+          "type": "TV",
+          "episodes": 5,
+          "start_date": "2019-07-02",
+          "essential": true
+        },
+        {
+          "anilist_id": 131741,
+          "mal_id": 40487,
+          "title": "Eily wa Ou-sama!",
+          "type": "TV",
+          "episodes": 10,
+          "start_date": "2019-10-08",
+          "essential": false
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 110201,
+          "mal_id": 39978,
+          "title": "Waresho! Warera! Shoudoubutsu Aigo Iinkai",
+          "type": "TV",
+          "episodes": 5,
+          "start_date": "2019-07-02",
+          "essential": true
+        }
+      ]
+    },
     "franchise-49478": {
       "franchise_id": "franchise-49478",
       "franchise_name": "JUNK HEAD 1",
@@ -154749,10 +154778,10 @@
         {
           "anilist_id": 130402,
           "mal_id": 46118,
-          "title": "AniList-130402",
+          "title": "WAVE!! -Let's go surfing!!- (TV)",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2021-01-12",
           "essential": false
         }
       ],
@@ -154785,10 +154814,10 @@
         {
           "anilist_id": 130777,
           "mal_id": 44273,
-          "title": "AniList-130777",
+          "title": "Mewkledreamy Mix!",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 50,
+          "start_date": "2021-04-11",
           "essential": true
         }
       ],
@@ -154805,10 +154834,10 @@
         {
           "anilist_id": 130777,
           "mal_id": 44273,
-          "title": "AniList-130777",
+          "title": "Mewkledreamy Mix!",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 50,
+          "start_date": "2021-04-11",
           "essential": true
         }
       ]
@@ -155613,19 +155642,19 @@
         {
           "anilist_id": 130588,
           "mal_id": 48417,
-          "title": "AniList-130588",
+          "title": "The Misfit of Demon King Academy Ⅱ: History's Strongest Demon King Reincarnates and Goes to School with His Descendants",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2023-01-08",
           "essential": true
         },
         {
           "anilist_id": 130590,
           "mal_id": 48418,
-          "title": "AniList-130590",
+          "title": "The Misfit of Demon King Academy II (Cour 2)",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2024-04-12",
           "essential": true
         }
       ],
@@ -155642,19 +155671,19 @@
         {
           "anilist_id": 130588,
           "mal_id": 48417,
-          "title": "AniList-130588",
+          "title": "The Misfit of Demon King Academy Ⅱ: History's Strongest Demon King Reincarnates and Goes to School with His Descendants",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2023-01-08",
           "essential": true
         },
         {
           "anilist_id": 130590,
           "mal_id": 48418,
-          "title": "AniList-130590",
+          "title": "The Misfit of Demon King Academy II (Cour 2)",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2024-04-12",
           "essential": true
         }
       ]
@@ -159006,10 +159035,10 @@
         {
           "anilist_id": 131586,
           "mal_id": 48569,
-          "title": "AniList-131586",
+          "title": "86 EIGHTY-SIX Part 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2021-10-03",
           "essential": true
         }
       ],
@@ -159026,10 +159055,10 @@
         {
           "anilist_id": 131586,
           "mal_id": 48569,
-          "title": "AniList-131586",
+          "title": "86 EIGHTY-SIX Part 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2021-10-03",
           "essential": true
         }
       ]
@@ -165682,21 +165711,21 @@
           "essential": true
         },
         {
+          "anilist_id": 130439,
+          "mal_id": 52052,
+          "title": "Zannen na Ikimono Jiten (2021)",
+          "type": "TV",
+          "episodes": 5,
+          "start_date": "2021-01-31",
+          "essential": true
+        },
+        {
           "anilist_id": 132804,
           "mal_id": 49843,
           "title": "Zannen na Ikimono Jiten The Movie",
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2022-07-08",
-          "essential": true
-        },
-        {
-          "anilist_id": 130439,
-          "mal_id": 52052,
-          "title": "AniList-130439",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
@@ -165729,21 +165758,21 @@
           "essential": true
         },
         {
+          "anilist_id": 130439,
+          "mal_id": 52052,
+          "title": "Zannen na Ikimono Jiten (2021)",
+          "type": "TV",
+          "episodes": 5,
+          "start_date": "2021-01-31",
+          "essential": true
+        },
+        {
           "anilist_id": 132804,
           "mal_id": 49843,
           "title": "Zannen na Ikimono Jiten The Movie",
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2022-07-08",
-          "essential": true
-        },
-        {
-          "anilist_id": 130439,
-          "mal_id": 52052,
-          "title": "AniList-130439",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
@@ -165801,10 +165830,10 @@
         {
           "anilist_id": 129844,
           "mal_id": 37244,
-          "title": "AniList-129844",
+          "title": "Gan Gan Ganko-chan 2nd Season",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 8,
+          "start_date": "2018-02-04",
           "essential": true
         }
       ],
@@ -165821,10 +165850,10 @@
         {
           "anilist_id": 129844,
           "mal_id": 37244,
-          "title": "AniList-129844",
+          "title": "Gan Gan Ganko-chan 2nd Season",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 8,
+          "start_date": "2018-02-04",
           "essential": true
         }
       ]
@@ -166846,11 +166875,29 @@
         }
       ]
     },
-    "franchise-42740": {
-      "franchise_id": "franchise-42740",
-      "franchise_name": "Jijia Shou Shen: Baolie Feiche",
+    "franchise-42765": {
+      "franchise_id": "franchise-42765",
+      "franchise_name": "Jijia Shou Shen",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129211,
+          "mal_id": 42765,
+          "title": "Jijia Shou Shen",
+          "type": "TV",
+          "episodes": 26,
+          "start_date": "2010-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129212,
+          "mal_id": 42766,
+          "title": "Jijia Shou Shen 2",
+          "type": "TV",
+          "episodes": 26,
+          "start_date": "2011-01-01",
+          "essential": true
+        },
         {
           "anilist_id": 129175,
           "mal_id": 42740,
@@ -166858,7 +166905,7 @@
           "type": "TV",
           "episodes": 40,
           "start_date": "2016-03-14",
-          "essential": true
+          "essential": false
         },
         {
           "anilist_id": 129177,
@@ -166867,7 +166914,7 @@
           "type": "ONA",
           "episodes": 26,
           "start_date": "2017-03-02",
-          "essential": true
+          "essential": false
         },
         {
           "anilist_id": 129178,
@@ -166876,53 +166923,26 @@
           "type": "ONA",
           "episodes": 52,
           "start_date": "2018-03-12",
-          "essential": true
-        },
-        {
-          "anilist_id": 129211,
-          "mal_id": 42765,
-          "title": "AniList-129211",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        },
-        {
-          "anilist_id": 129212,
-          "mal_id": 42766,
-          "title": "AniList-129212",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": false
         }
       ],
       "chronological_order": [
         {
-          "anilist_id": 129175,
-          "mal_id": 42740,
-          "title": "Jijia Shou Shen: Baolie Feiche",
+          "anilist_id": 129211,
+          "mal_id": 42765,
+          "title": "Jijia Shou Shen",
           "type": "TV",
-          "episodes": 40,
-          "start_date": "2016-03-14",
-          "essential": true
-        },
-        {
-          "anilist_id": 129177,
-          "mal_id": 42760,
-          "title": "Baolie Feiche Ⅱ: Xing Neng Juexing",
-          "type": "ONA",
           "episodes": 26,
-          "start_date": "2017-03-02",
+          "start_date": "2010-01-01",
           "essential": true
         },
         {
-          "anilist_id": 129178,
-          "mal_id": 42761,
-          "title": "Baolie Feiche 3: Shou Shen Heti",
-          "type": "ONA",
-          "episodes": 52,
-          "start_date": "2018-03-12",
+          "anilist_id": 129212,
+          "mal_id": 42766,
+          "title": "Jijia Shou Shen 2",
+          "type": "TV",
+          "episodes": 26,
+          "start_date": "2011-01-01",
           "essential": true
         }
       ]
@@ -166974,43 +166994,43 @@
     },
     "franchise-41416": {
       "franchise_id": "franchise-41416",
-      "franchise_name": "AniList-129214",
+      "franchise_name": "Konglong Baobei: Longshen Yongshi",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 129214,
           "mal_id": 41416,
-          "title": "AniList-129214",
+          "title": "Konglong Baobei: Longshen Yongshi",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2009-10-01",
           "essential": true
         },
         {
           "anilist_id": 129215,
           "mal_id": 42263,
-          "title": "AniList-129215",
+          "title": "Konglong Baobei: Longshen Yongshi 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2011-10-18",
           "essential": true
         },
         {
           "anilist_id": 129216,
           "mal_id": 42264,
-          "title": "AniList-129216",
+          "title": "Konglong Baobei: Longshen Yongshi 3",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2012-01-01",
           "essential": true
         },
         {
           "anilist_id": 129217,
           "mal_id": 44403,
-          "title": "AniList-129217",
+          "title": "Konglong Baobei: Shiluo de Wenming",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2014-01-01",
           "essential": true
         }
       ],
@@ -167018,37 +167038,37 @@
         {
           "anilist_id": 129214,
           "mal_id": 41416,
-          "title": "AniList-129214",
+          "title": "Konglong Baobei: Longshen Yongshi",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2009-10-01",
           "essential": true
         },
         {
           "anilist_id": 129215,
           "mal_id": 42263,
-          "title": "AniList-129215",
+          "title": "Konglong Baobei: Longshen Yongshi 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2011-10-18",
           "essential": true
         },
         {
           "anilist_id": 129216,
           "mal_id": 42264,
-          "title": "AniList-129216",
+          "title": "Konglong Baobei: Longshen Yongshi 3",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2012-01-01",
           "essential": true
         },
         {
           "anilist_id": 129217,
           "mal_id": 44403,
-          "title": "AniList-129217",
+          "title": "Konglong Baobei: Shiluo de Wenming",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2014-01-01",
           "essential": true
         }
       ]
@@ -167593,11 +167613,20 @@
         }
       ]
     },
-    "franchise-44691": {
-      "franchise_id": "franchise-44691",
-      "franchise_name": "Shenbing Xiaojiang (Movie)",
+    "franchise-44689": {
+      "franchise_id": "franchise-44689",
+      "franchise_name": "Shenbing Xiaojiang",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129272,
+          "mal_id": 44689,
+          "title": "Shenbing Xiaojiang",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2007-10-04",
+          "essential": true
+        },
         {
           "anilist_id": 129273,
           "mal_id": 44691,
@@ -167605,44 +167634,53 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2009-10-01",
-          "essential": true
-        },
-        {
-          "anilist_id": 129272,
-          "mal_id": 44689,
-          "title": "AniList-129272",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": false
         },
         {
           "anilist_id": 129274,
           "mal_id": 44692,
-          "title": "AniList-129274",
+          "title": "Shenbing Xiaojiang 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
+          "episodes": 52,
+          "start_date": "2018-01-20",
+          "essential": true
         }
       ],
       "chronological_order": [
         {
-          "anilist_id": 129273,
-          "mal_id": 44691,
-          "title": "Shenbing Xiaojiang (Movie)",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2009-10-01",
+          "anilist_id": 129272,
+          "mal_id": 44689,
+          "title": "Shenbing Xiaojiang",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2007-10-04",
+          "essential": true
+        },
+        {
+          "anilist_id": 129274,
+          "mal_id": 44692,
+          "title": "Shenbing Xiaojiang 2",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2018-01-20",
           "essential": true
         }
       ]
     },
-    "franchise-49858": {
-      "franchise_id": "franchise-49858",
-      "franchise_name": "The Duke of Death and His Maid Season 2",
+    "franchise-47257": {
+      "franchise_id": "franchise-47257",
+      "franchise_name": "The Duke of Death and His Maid",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129277,
+          "mal_id": 47257,
+          "title": "The Duke of Death and His Maid",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2021-07-04",
+          "essential": true
+        },
         {
           "anilist_id": 139435,
           "mal_id": 49858,
@@ -167659,20 +167697,20 @@
           "type": "TV",
           "episodes": 12,
           "start_date": "2024-04-07",
-          "essential": true
-        },
-        {
-          "anilist_id": 129277,
-          "mal_id": 47257,
-          "title": "AniList-129277",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
       "chronological_order": [
         {
+          "anilist_id": 129277,
+          "mal_id": 47257,
+          "title": "The Duke of Death and His Maid",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2021-07-04",
+          "essential": true
+        },
+        {
           "anilist_id": 139435,
           "mal_id": 49858,
           "title": "The Duke of Death and His Maid Season 2",
@@ -167688,49 +167726,40 @@
           "type": "TV",
           "episodes": 12,
           "start_date": "2024-04-07",
-          "essential": true
-        },
-        {
-          "anilist_id": 129277,
-          "mal_id": 47257,
-          "title": "AniList-129277",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
     },
     "franchise-45177": {
       "franchise_id": "franchise-45177",
-      "franchise_name": "AniList-129290",
+      "franchise_name": "Fu Wu Shu: 36 Ji",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 129290,
           "mal_id": 45177,
-          "title": "AniList-129290",
+          "title": "Fu Wu Shu: 36 Ji",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 36,
+          "start_date": "2008-08-20",
           "essential": true
         },
         {
           "anilist_id": 129292,
           "mal_id": 45178,
-          "title": "AniList-129292",
+          "title": "Fu Wu Shu: Sunzi Bingfa",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2009-11-01",
           "essential": true
         },
         {
           "anilist_id": 129293,
           "mal_id": 45179,
-          "title": "AniList-129293",
+          "title": "Fu Wu Shu: Zhanguo Fengyun",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2012-09-01",
           "essential": true
         }
       ],
@@ -167738,37 +167767,55 @@
         {
           "anilist_id": 129290,
           "mal_id": 45177,
-          "title": "AniList-129290",
+          "title": "Fu Wu Shu: 36 Ji",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 36,
+          "start_date": "2008-08-20",
           "essential": true
         },
         {
           "anilist_id": 129292,
           "mal_id": 45178,
-          "title": "AniList-129292",
+          "title": "Fu Wu Shu: Sunzi Bingfa",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2009-11-01",
           "essential": true
         },
         {
           "anilist_id": 129293,
           "mal_id": 45179,
-          "title": "AniList-129293",
+          "title": "Fu Wu Shu: Zhanguo Fengyun",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2012-09-01",
           "essential": true
         }
       ]
     },
-    "franchise-44862": {
-      "franchise_id": "franchise-44862",
-      "franchise_name": "Q-ban Sanguo: San Xiao Qiang (Movie)",
+    "franchise-44860": {
+      "franchise_id": "franchise-44860",
+      "franchise_name": "Q-ban Sanguo",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129295,
+          "mal_id": 44860,
+          "title": "Q-ban Sanguo",
+          "type": "TV",
+          "episodes": 39,
+          "start_date": "2003-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129296,
+          "mal_id": 44861,
+          "title": "Q-ban Sanguo: San Xiao Qiang",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2012-01-01",
+          "essential": true
+        },
         {
           "anilist_id": 129297,
           "mal_id": 44862,
@@ -167777,27 +167824,27 @@
           "episodes": 1,
           "start_date": "2014-04-04",
           "essential": true
-        },
+        }
+      ],
+      "chronological_order": [
         {
           "anilist_id": 129295,
           "mal_id": 44860,
-          "title": "AniList-129295",
+          "title": "Q-ban Sanguo",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 39,
+          "start_date": "2003-01-01",
           "essential": true
         },
         {
           "anilist_id": 129296,
           "mal_id": 44861,
-          "title": "AniList-129296",
+          "title": "Q-ban Sanguo: San Xiao Qiang",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2012-01-01",
           "essential": true
-        }
-      ],
-      "chronological_order": [
+        },
         {
           "anilist_id": 129297,
           "mal_id": 44862,
@@ -167806,32 +167853,32 @@
           "episodes": 1,
           "start_date": "2014-04-04",
           "essential": true
-        },
-        {
-          "anilist_id": 129295,
-          "mal_id": 44860,
-          "title": "AniList-129295",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129296,
-          "mal_id": 44861,
-          "title": "AniList-129296",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ]
     },
-    "franchise-44814": {
-      "franchise_id": "franchise-44814",
-      "franchise_name": "Duo Bao Xing Yun Xing Da Dian Ying: Jin Gu Bang Chuan Qi",
+    "franchise-44810": {
+      "franchise_id": "franchise-44810",
+      "franchise_name": "Duo Bao Xingyun Xing",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129299,
+          "mal_id": 44810,
+          "title": "Duo Bao Xingyun Xing",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2005-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129300,
+          "mal_id": 44811,
+          "title": "Duo Bao Xingyun Xing 2",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2009-01-01",
+          "essential": true
+        },
         {
           "anilist_id": 186753,
           "mal_id": 44814,
@@ -167839,62 +167886,15 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2012-12-29",
-          "essential": true
-        },
-        {
-          "anilist_id": 186754,
-          "mal_id": 44815,
-          "title": "Duo Bao Xing Yun Xing Da Dian Ying: Jin Gu Bang Chuan Qi 2 - Sha Seng De Ni Xi",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2015-05-29",
-          "essential": true
-        },
-        {
-          "anilist_id": 129299,
-          "mal_id": 44810,
-          "title": "AniList-129299",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        },
-        {
-          "anilist_id": 129300,
-          "mal_id": 44811,
-          "title": "AniList-129300",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": false
         },
         {
           "anilist_id": 129301,
           "mal_id": 44812,
-          "title": "AniList-129301",
+          "title": "Duo Bao Xingyun Xing 3",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        },
-        {
-          "anilist_id": 129302,
-          "mal_id": 44813,
-          "title": "AniList-129302",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        }
-      ],
-      "chronological_order": [
-        {
-          "anilist_id": 186753,
-          "mal_id": 44814,
-          "title": "Duo Bao Xing Yun Xing Da Dian Ying: Jin Gu Bang Chuan Qi",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2012-12-29",
+          "episodes": 52,
+          "start_date": "2013-04-09",
           "essential": true
         },
         {
@@ -167904,15 +167904,80 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2015-05-29",
+          "essential": false
+        },
+        {
+          "anilist_id": 129302,
+          "mal_id": 44813,
+          "title": "Duo Bao Xingyun Xing 4",
+          "type": "TV",
+          "episodes": 104,
+          "start_date": "2015-01-01",
+          "essential": true
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 129299,
+          "mal_id": 44810,
+          "title": "Duo Bao Xingyun Xing",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2005-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129300,
+          "mal_id": 44811,
+          "title": "Duo Bao Xingyun Xing 2",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2009-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129301,
+          "mal_id": 44812,
+          "title": "Duo Bao Xingyun Xing 3",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2013-04-09",
+          "essential": true
+        },
+        {
+          "anilist_id": 129302,
+          "mal_id": 44813,
+          "title": "Duo Bao Xingyun Xing 4",
+          "type": "TV",
+          "episodes": 104,
+          "start_date": "2015-01-01",
           "essential": true
         }
       ]
     },
-    "franchise-44673": {
-      "franchise_id": "franchise-44673",
-      "franchise_name": "Zhen Gongfu: Aoyun Zai Wo Jia",
+    "franchise-45355": {
+      "franchise_id": "franchise-45355",
+      "franchise_name": "Kuaile Dongxi",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129357,
+          "mal_id": 45355,
+          "title": "Kuaile Dongxi",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2003-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129358,
+          "mal_id": 45356,
+          "title": "Kuaile Dongxi 2",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2006-01-01",
+          "essential": true
+        },
         {
           "anilist_id": 129365,
           "mal_id": 44673,
@@ -167920,98 +167985,152 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2008-10-10",
-          "essential": true
-        },
-        {
-          "anilist_id": 129357,
-          "mal_id": 45355,
-          "title": "AniList-129357",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        },
-        {
-          "anilist_id": 129358,
-          "mal_id": 45356,
-          "title": "AniList-129358",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": false
         },
         {
           "anilist_id": 129359,
           "mal_id": 45357,
-          "title": "AniList-129359",
+          "title": "Kuaile Dongxi 3",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        },
-        {
-          "anilist_id": 129360,
-          "mal_id": 45358,
-          "title": "AniList-129360",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
+          "episodes": 60,
+          "start_date": "2009-01-01",
+          "essential": true
         },
         {
           "anilist_id": 129361,
           "mal_id": 45359,
-          "title": "AniList-129361",
+          "title": "Kuaile Xiao Dongxi",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
+          "episodes": 60,
+          "start_date": "2010-04-08",
+          "essential": true
+        },
+        {
+          "anilist_id": 129360,
+          "mal_id": 45358,
+          "title": "Kuaile Dongxi 4",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2010-01-01",
+          "essential": true
         },
         {
           "anilist_id": 129362,
           "mal_id": 45361,
-          "title": "AniList-129362",
+          "title": "Kuaile Jia Nianhua",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
+          "episodes": 60,
+          "start_date": "2014-01-01",
+          "essential": true
         },
         {
           "anilist_id": 129363,
           "mal_id": 45362,
-          "title": "AniList-129363",
+          "title": "Kuaile Xiangqian Chong",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
+          "episodes": 60,
+          "start_date": "2015-01-01",
+          "essential": true
         },
         {
           "anilist_id": 129364,
           "mal_id": 45363,
-          "title": "AniList-129364",
+          "title": "Kuaile Jieji Hao",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
+          "episodes": 58,
+          "start_date": "2017-01-01",
+          "essential": true
         }
       ],
       "chronological_order": [
         {
-          "anilist_id": 129365,
-          "mal_id": 44673,
-          "title": "Zhen Gongfu: Aoyun Zai Wo Jia",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2008-10-10",
+          "anilist_id": 129357,
+          "mal_id": 45355,
+          "title": "Kuaile Dongxi",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2003-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129358,
+          "mal_id": 45356,
+          "title": "Kuaile Dongxi 2",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2006-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129359,
+          "mal_id": 45357,
+          "title": "Kuaile Dongxi 3",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2009-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129361,
+          "mal_id": 45359,
+          "title": "Kuaile Xiao Dongxi",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2010-04-08",
+          "essential": true
+        },
+        {
+          "anilist_id": 129360,
+          "mal_id": 45358,
+          "title": "Kuaile Dongxi 4",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2010-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129362,
+          "mal_id": 45361,
+          "title": "Kuaile Jia Nianhua",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2014-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129363,
+          "mal_id": 45362,
+          "title": "Kuaile Xiangqian Chong",
+          "type": "TV",
+          "episodes": 60,
+          "start_date": "2015-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129364,
+          "mal_id": 45363,
+          "title": "Kuaile Jieji Hao",
+          "type": "TV",
+          "episodes": 58,
+          "start_date": "2017-01-01",
           "essential": true
         }
       ]
     },
-    "franchise-44017": {
-      "franchise_id": "franchise-44017",
-      "franchise_name": "Baobei Nüer Hao Mama: Chi Jiyi de Da Xueqiu",
+    "franchise-44015": {
+      "franchise_id": "franchise-44015",
+      "franchise_name": "Baobei Nüer Hao Mama",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129381,
+          "mal_id": 44015,
+          "title": "Baobei Nüer Hao Mama",
+          "type": "TV",
+          "episodes": 40,
+          "start_date": "2004-06-12",
+          "essential": true
+        },
         {
           "anilist_id": 129383,
           "mal_id": 44017,
@@ -168019,35 +168138,35 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2012-09-30",
-          "essential": true
-        },
-        {
-          "anilist_id": 129381,
-          "mal_id": 44015,
-          "title": "AniList-129381",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": false
         },
         {
           "anilist_id": 129382,
           "mal_id": 44016,
-          "title": "AniList-129382",
+          "title": "Baobei Nüer Hao Mama: Kuaile de Jiating",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
+          "episodes": 100,
+          "start_date": "2012-11-12",
+          "essential": true
         }
       ],
       "chronological_order": [
         {
-          "anilist_id": 129383,
-          "mal_id": 44017,
-          "title": "Baobei Nüer Hao Mama: Chi Jiyi de Da Xueqiu",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2012-09-30",
+          "anilist_id": 129381,
+          "mal_id": 44015,
+          "title": "Baobei Nüer Hao Mama",
+          "type": "TV",
+          "episodes": 40,
+          "start_date": "2004-06-12",
+          "essential": true
+        },
+        {
+          "anilist_id": 129382,
+          "mal_id": 44016,
+          "title": "Baobei Nüer Hao Mama: Kuaile de Jiating",
+          "type": "TV",
+          "episodes": 100,
+          "start_date": "2012-11-12",
           "essential": true
         }
       ]
@@ -168067,21 +168186,21 @@
           "essential": true
         },
         {
-          "anilist_id": 129461,
-          "mal_id": 31691,
-          "title": "AniList-129461",
+          "anilist_id": 129464,
+          "mal_id": 43253,
+          "title": "Sanmao Liulang Ji",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 4,
+          "start_date": "1984-01-01",
           "essential": false
         },
         {
-          "anilist_id": 129464,
-          "mal_id": 43253,
-          "title": "AniList-129464",
+          "anilist_id": 129461,
+          "mal_id": 31691,
+          "title": "Sanmao Liulang Ji",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2006-01-01",
           "essential": false
         }
       ],
@@ -168097,11 +168216,20 @@
         }
       ]
     },
-    "franchise-52705": {
-      "franchise_id": "franchise-52705",
+    "franchise-44700": {
+      "franchise_id": "franchise-44700",
       "franchise_name": "Taoqi Bao Ma Xiaotiao",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129472,
+          "mal_id": 44700,
+          "title": "Taoqi Bao Ma Xiaotiao",
+          "type": "TV",
+          "episodes": 104,
+          "start_date": "2008-05-01",
+          "essential": true
+        },
         {
           "anilist_id": 129473,
           "mal_id": 52705,
@@ -168109,78 +168237,69 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2009-01-20",
-          "essential": true
-        },
-        {
-          "anilist_id": 129472,
-          "mal_id": 44700,
-          "title": "AniList-129472",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": false
         }
       ],
       "chronological_order": [
         {
-          "anilist_id": 129473,
-          "mal_id": 52705,
+          "anilist_id": 129472,
+          "mal_id": 44700,
           "title": "Taoqi Bao Ma Xiaotiao",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2009-01-20",
+          "type": "TV",
+          "episodes": 104,
+          "start_date": "2008-05-01",
           "essential": true
         }
       ]
     },
     "franchise-129474": {
       "franchise_id": "franchise-129474",
-      "franchise_name": "AniList-129474",
+      "franchise_name": "Hapi Fu Zi",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 129474,
           "mal_id": null,
-          "title": "AniList-129474",
+          "title": "Hapi Fu Zi",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2007-08-01",
           "essential": true
         },
         {
           "anilist_id": 129475,
           "mal_id": null,
-          "title": "AniList-129475",
+          "title": "Hapi Fu Zi 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2008-01-28",
           "essential": true
         },
         {
           "anilist_id": 129476,
           "mal_id": 45347,
-          "title": "AniList-129476",
+          "title": "Hapi Fa Zi: Yi Shui Jingang",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2009-11-01",
           "essential": true
         },
         {
           "anilist_id": 129478,
           "mal_id": null,
-          "title": "AniList-129478",
+          "title": "Hapi Fa Zi: Chao Neng Pao Dan",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2010-04-01",
           "essential": true
         },
         {
           "anilist_id": 129479,
           "mal_id": null,
-          "title": "AniList-129479",
+          "title": "Hapi Fa Zi: Chao Neng Pao Dan 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2010-09-20",
           "essential": true
         }
       ],
@@ -168188,55 +168307,91 @@
         {
           "anilist_id": 129474,
           "mal_id": null,
-          "title": "AniList-129474",
+          "title": "Hapi Fu Zi",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2007-08-01",
           "essential": true
         },
         {
           "anilist_id": 129475,
           "mal_id": null,
-          "title": "AniList-129475",
+          "title": "Hapi Fu Zi 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2008-01-28",
           "essential": true
         },
         {
           "anilist_id": 129476,
           "mal_id": 45347,
-          "title": "AniList-129476",
+          "title": "Hapi Fa Zi: Yi Shui Jingang",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2009-11-01",
           "essential": true
         },
         {
           "anilist_id": 129478,
           "mal_id": null,
-          "title": "AniList-129478",
+          "title": "Hapi Fa Zi: Chao Neng Pao Dan",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2010-04-01",
           "essential": true
         },
         {
           "anilist_id": 129479,
           "mal_id": null,
-          "title": "AniList-129479",
+          "title": "Hapi Fa Zi: Chao Neng Pao Dan 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 26,
+          "start_date": "2010-09-20",
           "essential": true
         }
       ]
     },
-    "franchise-44286": {
-      "franchise_id": "franchise-44286",
-      "franchise_name": "Guobao Te Gong: Shuigou Da Taowang",
+    "franchise-44280": {
+      "franchise_id": "franchise-44280",
+      "franchise_name": "Guobao Te Gong",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129480,
+          "mal_id": 44280,
+          "title": "Guobao Te Gong",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2010-04-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129489,
+          "mal_id": 44282,
+          "title": "Guobao Te Gong 2",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2012-01-30",
+          "essential": true
+        },
+        {
+          "anilist_id": 129481,
+          "mal_id": 44279,
+          "title": "Guodong San Jianke",
+          "type": "TV",
+          "episodes": 20,
+          "start_date": "2013-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129490,
+          "mal_id": 44283,
+          "title": "Guobao Te Gong 3",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2014-03-21",
+          "essential": true
+        },
         {
           "anilist_id": 129492,
           "mal_id": 44286,
@@ -168247,53 +168402,53 @@
           "essential": true
         },
         {
-          "anilist_id": 129480,
-          "mal_id": 44280,
-          "title": "AniList-129480",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129481,
-          "mal_id": 44279,
-          "title": "AniList-129481",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129489,
-          "mal_id": 44282,
-          "title": "AniList-129489",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129490,
-          "mal_id": 44283,
-          "title": "AniList-129490",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
           "anilist_id": 129491,
           "mal_id": 44285,
-          "title": "AniList-129491",
+          "title": "Guobao Te Gong 4",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2017-09-12",
           "essential": true
         }
       ],
       "chronological_order": [
         {
+          "anilist_id": 129480,
+          "mal_id": 44280,
+          "title": "Guobao Te Gong",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2010-04-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129489,
+          "mal_id": 44282,
+          "title": "Guobao Te Gong 2",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2012-01-30",
+          "essential": true
+        },
+        {
+          "anilist_id": 129481,
+          "mal_id": 44279,
+          "title": "Guodong San Jianke",
+          "type": "TV",
+          "episodes": 20,
+          "start_date": "2013-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129490,
+          "mal_id": 44283,
+          "title": "Guobao Te Gong 3",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2014-03-21",
+          "essential": true
+        },
+        {
           "anilist_id": 129492,
           "mal_id": 44286,
           "title": "Guobao Te Gong: Shuigou Da Taowang",
@@ -168303,73 +168458,37 @@
           "essential": true
         },
         {
-          "anilist_id": 129480,
-          "mal_id": 44280,
-          "title": "AniList-129480",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129481,
-          "mal_id": 44279,
-          "title": "AniList-129481",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129489,
-          "mal_id": 44282,
-          "title": "AniList-129489",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129490,
-          "mal_id": 44283,
-          "title": "AniList-129490",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
           "anilist_id": 129491,
           "mal_id": 44285,
-          "title": "AniList-129491",
+          "title": "Guobao Te Gong 4",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2017-09-12",
           "essential": true
         }
       ]
     },
     "franchise-44168": {
       "franchise_id": "franchise-44168",
-      "franchise_name": "AniList-129494",
+      "franchise_name": "Dongfang Shenwa",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 129494,
           "mal_id": 44168,
-          "title": "AniList-129494",
+          "title": "Dongfang Shenwa",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2005-12-30",
           "essential": true
         },
         {
           "anilist_id": 129495,
           "mal_id": 44169,
-          "title": "AniList-129495",
+          "title": "Dongfang Shenwa Part 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2009-01-17",
           "essential": true
         }
       ],
@@ -168377,19 +168496,19 @@
         {
           "anilist_id": 129494,
           "mal_id": 44168,
-          "title": "AniList-129494",
+          "title": "Dongfang Shenwa",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2005-12-30",
           "essential": true
         },
         {
           "anilist_id": 129495,
           "mal_id": 44169,
-          "title": "AniList-129495",
+          "title": "Dongfang Shenwa Part 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2009-01-17",
           "essential": true
         }
       ]
@@ -168576,106 +168695,106 @@
     },
     "franchise-47800": {
       "franchise_id": "franchise-47800",
-      "franchise_name": "AniList-129584",
+      "franchise_name": "Sai Er Hao",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 129584,
           "mal_id": 47800,
-          "title": "AniList-129584",
+          "title": "Sai Er Hao",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2012-01-10",
           "essential": true
         },
         {
           "anilist_id": 129586,
           "mal_id": 44144,
-          "title": "AniList-129586",
+          "title": "Sai Er Hao 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 40,
+          "start_date": "2013-02-01",
           "essential": true
         },
         {
           "anilist_id": 129587,
           "mal_id": 44145,
-          "title": "AniList-129587",
+          "title": "Sai Er Hao 3",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2014-05-16",
           "essential": true
         },
         {
           "anilist_id": 129592,
           "mal_id": 44146,
-          "title": "AniList-129592",
+          "title": "Sai Er Hao 4",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2015-01-16",
           "essential": true
         },
         {
           "anilist_id": 129593,
           "mal_id": 44147,
-          "title": "AniList-129593",
+          "title": "Sai Er Hao 5",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2015-05-01",
           "essential": true
         },
         {
           "anilist_id": 129594,
           "mal_id": 44148,
-          "title": "AniList-129594",
+          "title": "Sai Er Hao 6",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2016-01-01",
           "essential": true
         },
         {
           "anilist_id": 129596,
           "mal_id": 44149,
-          "title": "AniList-129596",
+          "title": "Sai Er Hao 7",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2016-06-03",
           "essential": true
         },
         {
           "anilist_id": 129597,
           "mal_id": 44151,
-          "title": "AniList-129597",
+          "title": "Sai Er Hao 8",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2017-01-20",
           "essential": true
         },
         {
           "anilist_id": 129598,
           "mal_id": 44152,
-          "title": "AniList-129598",
+          "title": "Sai Er Hao 9",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2018-06-08",
           "essential": true
         },
         {
           "anilist_id": 129599,
           "mal_id": 44153,
-          "title": "AniList-129599",
+          "title": "Sai Er Hao 10",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2019-08-23",
           "essential": true
         },
         {
           "anilist_id": 129600,
           "mal_id": 49920,
-          "title": "AniList-129600",
+          "title": "Sai Er Hao 11",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2021-01-08",
           "essential": true
         }
       ],
@@ -168683,100 +168802,100 @@
         {
           "anilist_id": 129584,
           "mal_id": 47800,
-          "title": "AniList-129584",
+          "title": "Sai Er Hao",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 52,
+          "start_date": "2012-01-10",
           "essential": true
         },
         {
           "anilist_id": 129586,
           "mal_id": 44144,
-          "title": "AniList-129586",
+          "title": "Sai Er Hao 2",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 40,
+          "start_date": "2013-02-01",
           "essential": true
         },
         {
           "anilist_id": 129587,
           "mal_id": 44145,
-          "title": "AniList-129587",
+          "title": "Sai Er Hao 3",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2014-05-16",
           "essential": true
         },
         {
           "anilist_id": 129592,
           "mal_id": 44146,
-          "title": "AniList-129592",
+          "title": "Sai Er Hao 4",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2015-01-16",
           "essential": true
         },
         {
           "anilist_id": 129593,
           "mal_id": 44147,
-          "title": "AniList-129593",
+          "title": "Sai Er Hao 5",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2015-05-01",
           "essential": true
         },
         {
           "anilist_id": 129594,
           "mal_id": 44148,
-          "title": "AniList-129594",
+          "title": "Sai Er Hao 6",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2016-01-01",
           "essential": true
         },
         {
           "anilist_id": 129596,
           "mal_id": 44149,
-          "title": "AniList-129596",
+          "title": "Sai Er Hao 7",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2016-06-03",
           "essential": true
         },
         {
           "anilist_id": 129597,
           "mal_id": 44151,
-          "title": "AniList-129597",
+          "title": "Sai Er Hao 8",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2017-01-20",
           "essential": true
         },
         {
           "anilist_id": 129598,
           "mal_id": 44152,
-          "title": "AniList-129598",
+          "title": "Sai Er Hao 9",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2018-06-08",
           "essential": true
         },
         {
           "anilist_id": 129599,
           "mal_id": 44153,
-          "title": "AniList-129599",
+          "title": "Sai Er Hao 10",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2019-08-23",
           "essential": true
         },
         {
           "anilist_id": 129600,
           "mal_id": 49920,
-          "title": "AniList-129600",
+          "title": "Sai Er Hao 11",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 30,
+          "start_date": "2021-01-08",
           "essential": true
         }
       ]
@@ -168880,11 +168999,74 @@
         }
       ]
     },
-    "franchise-45052": {
-      "franchise_id": "franchise-45052",
-      "franchise_name": "Meishi Da Maoxian: Yingxiong Hui",
+    "franchise-129655": {
+      "franchise_id": "franchise-129655",
+      "franchise_name": "Ba Xian Guo Hai",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129655,
+          "mal_id": null,
+          "title": "Ba Xian Guo Hai",
+          "type": "TV",
+          "episodes": 13,
+          "start_date": "1997-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 129654,
+          "mal_id": null,
+          "title": "Ba Xian Guo Hai",
+          "type": "TV",
+          "episodes": 10,
+          "start_date": "2019-01-01",
+          "essential": false
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 129655,
+          "mal_id": null,
+          "title": "Ba Xian Guo Hai",
+          "type": "TV",
+          "episodes": 13,
+          "start_date": "1997-01-01",
+          "essential": true
+        }
+      ]
+    },
+    "franchise-45049": {
+      "franchise_id": "franchise-45049",
+      "franchise_name": "Meishi Da Maoxian",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 129656,
+          "mal_id": 45049,
+          "title": "Meishi Da Maoxian",
+          "type": "TV",
+          "episodes": 58,
+          "start_date": "2014-02-05",
+          "essential": true
+        },
+        {
+          "anilist_id": 129657,
+          "mal_id": 45050,
+          "title": "Meishi Da Maoxian 2",
+          "type": "TV",
+          "episodes": 55,
+          "start_date": "2015-01-17",
+          "essential": true
+        },
+        {
+          "anilist_id": 129658,
+          "mal_id": 45051,
+          "title": "Meishi Da Maoxian 3",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2017-01-03",
+          "essential": true
+        },
         {
           "anilist_id": 129659,
           "mal_id": 45052,
@@ -168892,71 +169074,44 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2018-08-17",
-          "essential": true
-        },
-        {
-          "anilist_id": 129656,
-          "mal_id": 45049,
-          "title": "AniList-129656",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129657,
-          "mal_id": 45050,
-          "title": "AniList-129657",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129658,
-          "mal_id": 45051,
-          "title": "AniList-129658",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
       "chronological_order": [
         {
+          "anilist_id": 129656,
+          "mal_id": 45049,
+          "title": "Meishi Da Maoxian",
+          "type": "TV",
+          "episodes": 58,
+          "start_date": "2014-02-05",
+          "essential": true
+        },
+        {
+          "anilist_id": 129657,
+          "mal_id": 45050,
+          "title": "Meishi Da Maoxian 2",
+          "type": "TV",
+          "episodes": 55,
+          "start_date": "2015-01-17",
+          "essential": true
+        },
+        {
+          "anilist_id": 129658,
+          "mal_id": 45051,
+          "title": "Meishi Da Maoxian 3",
+          "type": "TV",
+          "episodes": 52,
+          "start_date": "2017-01-03",
+          "essential": true
+        },
+        {
           "anilist_id": 129659,
           "mal_id": 45052,
           "title": "Meishi Da Maoxian: Yingxiong Hui",
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2018-08-17",
-          "essential": true
-        },
-        {
-          "anilist_id": 129656,
-          "mal_id": 45049,
-          "title": "AniList-129656",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129657,
-          "mal_id": 45050,
-          "title": "AniList-129657",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 129658,
-          "mal_id": 45051,
-          "title": "AniList-129658",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
@@ -169024,11 +169179,20 @@
         }
       ]
     },
-    "franchise-48610": {
-      "franchise_id": "franchise-48610",
-      "franchise_name": "Blue Reflection Ray!",
+    "franchise-47639": {
+      "franchise_id": "franchise-47639",
+      "franchise_name": "Blue Reflection Ray",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129814,
+          "mal_id": 47639,
+          "title": "Blue Reflection Ray",
+          "type": "TV",
+          "episodes": 24,
+          "start_date": "2021-04-10",
+          "essential": true
+        },
         {
           "anilist_id": 135381,
           "mal_id": 48610,
@@ -169036,26 +169200,17 @@
           "type": "ONA",
           "episodes": 24,
           "start_date": "2021-04-14",
-          "essential": true
-        },
-        {
-          "anilist_id": 129814,
-          "mal_id": 47639,
-          "title": "AniList-129814",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": false
         }
       ],
       "chronological_order": [
         {
-          "anilist_id": 135381,
-          "mal_id": 48610,
-          "title": "Blue Reflection Ray!",
-          "type": "ONA",
+          "anilist_id": 129814,
+          "mal_id": 47639,
+          "title": "Blue Reflection Ray",
+          "type": "TV",
           "episodes": 24,
-          "start_date": "2021-04-14",
+          "start_date": "2021-04-10",
           "essential": true
         }
       ]
@@ -169141,11 +169296,20 @@
         }
       ]
     },
-    "franchise-56732": {
-      "franchise_id": "franchise-56732",
-      "franchise_name": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+    "franchise-47790": {
+      "franchise_id": "franchise-47790",
+      "franchise_name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 129898,
+          "mal_id": 47790,
+          "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2021-10-06",
+          "essential": true
+        },
         {
           "anilist_id": 169579,
           "mal_id": 56732,
@@ -169153,20 +169317,20 @@
           "type": "TV",
           "episodes": null,
           "start_date": "2027-01-01",
-          "essential": true
-        },
-        {
-          "anilist_id": 129898,
-          "mal_id": 47790,
-          "title": "AniList-129898",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
       "chronological_order": [
         {
+          "anilist_id": 129898,
+          "mal_id": 47790,
+          "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2021-10-06",
+          "essential": true
+        },
+        {
           "anilist_id": 169579,
           "mal_id": 56732,
           "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
@@ -169174,23 +169338,23 @@
           "episodes": null,
           "start_date": "2027-01-01",
           "essential": true
-        },
-        {
-          "anilist_id": 129898,
-          "mal_id": 47790,
-          "title": "AniList-129898",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ]
     },
-    "franchise-55357": {
-      "franchise_id": "franchise-55357",
-      "franchise_name": "BOCCHI THE ROCK! Recap Part 1",
+    "franchise-47917": {
+      "franchise_id": "franchise-47917",
+      "franchise_name": "BOCCHI THE ROCK!",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 130003,
+          "mal_id": 47917,
+          "title": "BOCCHI THE ROCK!",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2022-10-09",
+          "essential": true
+        },
         {
           "anilist_id": 165253,
           "mal_id": 55357,
@@ -169216,15 +169380,6 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2027-01-01",
-          "essential": true
-        },
-        {
-          "anilist_id": 130003,
-          "mal_id": 47917,
-          "title": "AniList-130003",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         },
         {
@@ -169239,6 +169394,15 @@
       ],
       "chronological_order": [
         {
+          "anilist_id": 130003,
+          "mal_id": 47917,
+          "title": "BOCCHI THE ROCK!",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2022-10-09",
+          "essential": true
+        },
+        {
           "anilist_id": 165253,
           "mal_id": 55357,
           "title": "BOCCHI THE ROCK! Recap Part 1",
@@ -169263,15 +169427,6 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2027-01-01",
-          "essential": true
-        },
-        {
-          "anilist_id": 130003,
-          "mal_id": 47917,
-          "title": "AniList-130003",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         },
         {
@@ -169321,11 +169476,20 @@
         }
       ]
     },
-    "franchise-40090": {
-      "franchise_id": "franchise-40090",
-      "franchise_name": "Sinbi Apateu: Ghost Ball X-ui Tansaeng",
+    "franchise-38923": {
+      "franchise_id": "franchise-38923",
+      "franchise_name": "The Haunted House: The Secret of the Ghost Ball",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 130226,
+          "mal_id": 38923,
+          "title": "The Haunted House: The Secret of the Ghost Ball",
+          "type": "TV",
+          "episodes": 24,
+          "start_date": "2016-07-20",
+          "essential": true
+        },
         {
           "anilist_id": 183159,
           "mal_id": 40090,
@@ -169424,18 +169588,18 @@
           "episodes": 1,
           "start_date": "2026-01-14",
           "essential": false
-        },
-        {
-          "anilist_id": 130226,
-          "mal_id": 38923,
-          "title": "AniList-130226",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ],
       "chronological_order": [
+        {
+          "anilist_id": 130226,
+          "mal_id": 38923,
+          "title": "The Haunted House: The Secret of the Ghost Ball",
+          "type": "TV",
+          "episodes": 24,
+          "start_date": "2016-07-20",
+          "essential": true
+        },
         {
           "anilist_id": 183159,
           "mal_id": 40090,
@@ -169479,15 +169643,6 @@
           "type": "TV",
           "episodes": 15,
           "start_date": "2023-11-30",
-          "essential": true
-        },
-        {
-          "anilist_id": 130226,
-          "mal_id": 38923,
-          "title": "AniList-130226",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
@@ -169582,11 +169737,20 @@
         }
       ]
     },
-    "franchise-53406": {
-      "franchise_id": "franchise-53406",
-      "franchise_name": "Em-Shade! Shorts",
+    "franchise-48316": {
+      "franchise_id": "franchise-48316",
+      "franchise_name": "The Eminence in Shadow",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 130298,
+          "mal_id": 48316,
+          "title": "The Eminence in Shadow",
+          "type": "TV",
+          "episodes": 20,
+          "start_date": "2022-10-05",
+          "essential": true
+        },
         {
           "anilist_id": 156001,
           "mal_id": 53406,
@@ -169594,6 +169758,44 @@
           "type": "ONA",
           "episodes": 17,
           "start_date": "2022-10-26",
+          "essential": false
+        },
+        {
+          "anilist_id": 161964,
+          "mal_id": 54595,
+          "title": "The Eminence in Shadow Season 2",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2023-10-04",
+          "essential": true
+        },
+        {
+          "anilist_id": 169929,
+          "mal_id": 56842,
+          "title": "Em-Shade! Shorts Season 2",
+          "type": "ONA",
+          "episodes": 12,
+          "start_date": "2023-10-05",
+          "essential": false
+        },
+        {
+          "anilist_id": 171952,
+          "mal_id": 57584,
+          "title": "Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen",
+          "type": "MOVIE",
+          "episodes": 1,
+          "start_date": "2027-01-01",
+          "essential": true
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 130298,
+          "mal_id": 48316,
+          "title": "The Eminence in Shadow",
+          "type": "TV",
+          "episodes": 20,
+          "start_date": "2022-10-05",
           "essential": true
         },
         {
@@ -169603,15 +169805,6 @@
           "type": "TV",
           "episodes": 12,
           "start_date": "2023-10-04",
-          "essential": false
-        },
-        {
-          "anilist_id": 169929,
-          "mal_id": 56842,
-          "title": "Em-Shade! Shorts Season 2",
-          "type": "ONA",
-          "episodes": 12,
-          "start_date": "2023-10-05",
           "essential": true
         },
         {
@@ -169621,44 +169814,24 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2027-01-01",
-          "essential": false
-        },
-        {
-          "anilist_id": 130298,
-          "mal_id": 48316,
-          "title": "AniList-130298",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        }
-      ],
-      "chronological_order": [
-        {
-          "anilist_id": 156001,
-          "mal_id": 53406,
-          "title": "Em-Shade! Shorts",
-          "type": "ONA",
-          "episodes": 17,
-          "start_date": "2022-10-26",
-          "essential": true
-        },
-        {
-          "anilist_id": 169929,
-          "mal_id": 56842,
-          "title": "Em-Shade! Shorts Season 2",
-          "type": "ONA",
-          "episodes": 12,
-          "start_date": "2023-10-05",
           "essential": true
         }
       ]
     },
-    "franchise-49392": {
-      "franchise_id": "franchise-49392",
-      "franchise_name": "I, Tsushima (ONA)",
+    "franchise-48252": {
+      "franchise_id": "franchise-48252",
+      "franchise_name": "I, Tsushima",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 130392,
+          "mal_id": 48252,
+          "title": "I, Tsushima",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2021-07-03",
+          "essential": true
+        },
         {
           "anilist_id": 136512,
           "mal_id": 49392,
@@ -169666,7 +169839,7 @@
           "type": "ONA",
           "episodes": 93,
           "start_date": "2021-07-04",
-          "essential": true
+          "essential": false
         },
         {
           "anilist_id": 145852,
@@ -169676,34 +169849,34 @@
           "episodes": 2,
           "start_date": "2022-02-01",
           "essential": false
-        },
+        }
+      ],
+      "chronological_order": [
         {
           "anilist_id": 130392,
           "mal_id": 48252,
-          "title": "AniList-130392",
+          "title": "I, Tsushima",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        }
-      ],
-      "chronological_order": [
-        {
-          "anilist_id": 136512,
-          "mal_id": 49392,
-          "title": "I, Tsushima (ONA)",
-          "type": "ONA",
-          "episodes": 93,
-          "start_date": "2021-07-04",
+          "episodes": 12,
+          "start_date": "2021-07-03",
           "essential": true
         }
       ]
     },
-    "franchise-51132": {
-      "franchise_id": "franchise-51132",
-      "franchise_name": "Aka-chan Honbuchou 2nd Season",
+    "franchise-48495": {
+      "franchise_id": "franchise-48495",
+      "franchise_name": "Aka-chan Honbuchou",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 130513,
+          "mal_id": 48495,
+          "title": "Aka-chan Honbuchou",
+          "type": "TV",
+          "episodes": 8,
+          "start_date": "2021-03-29",
+          "essential": true
+        },
         {
           "anilist_id": 144852,
           "mal_id": 51132,
@@ -169712,18 +169885,18 @@
           "episodes": 8,
           "start_date": "2022-01-09",
           "essential": true
-        },
-        {
-          "anilist_id": 130513,
-          "mal_id": 48495,
-          "title": "AniList-130513",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ],
       "chronological_order": [
+        {
+          "anilist_id": 130513,
+          "mal_id": 48495,
+          "title": "Aka-chan Honbuchou",
+          "type": "TV",
+          "episodes": 8,
+          "start_date": "2021-03-29",
+          "essential": true
+        },
         {
           "anilist_id": 144852,
           "mal_id": 51132,
@@ -169732,23 +169905,23 @@
           "episodes": 8,
           "start_date": "2022-01-09",
           "essential": true
-        },
-        {
-          "anilist_id": 130513,
-          "mal_id": 48495,
-          "title": "AniList-130513",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ]
     },
-    "franchise-51839": {
-      "franchise_id": "franchise-51839",
-      "franchise_name": "iii icecrin Double",
+    "franchise-44848": {
+      "franchise_id": "franchise-44848",
+      "franchise_name": "iii icecrin",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 130514,
+          "mal_id": 44848,
+          "title": "iii icecrin",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2021-04-06",
+          "essential": true
+        },
         {
           "anilist_id": 151128,
           "mal_id": 51839,
@@ -169756,20 +169929,20 @@
           "type": "TV",
           "episodes": 12,
           "start_date": "2022-07-02",
-          "essential": true
-        },
-        {
-          "anilist_id": 130514,
-          "mal_id": 44848,
-          "title": "AniList-130514",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
       "chronological_order": [
         {
+          "anilist_id": 130514,
+          "mal_id": 44848,
+          "title": "iii icecrin",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2021-04-06",
+          "essential": true
+        },
+        {
           "anilist_id": 151128,
           "mal_id": 51839,
           "title": "iii icecrin Double",
@@ -169777,43 +169950,23 @@
           "episodes": 12,
           "start_date": "2022-07-02",
           "essential": true
-        },
-        {
-          "anilist_id": 130514,
-          "mal_id": 44848,
-          "title": "AniList-130514",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ]
     },
-    "franchise-50748": {
-      "franchise_id": "franchise-50748",
-      "franchise_name": "Let's Love",
+    "franchise-45618": {
+      "franchise_id": "franchise-45618",
+      "franchise_name": "Dinosaur Biyori",
       "curated": false,
       "release_order": [
-        {
-          "anilist_id": 143553,
-          "mal_id": 50748,
-          "title": "Let's Love",
-          "type": "SPECIAL",
-          "episodes": 1,
-          "start_date": "2021-04-14",
-          "essential": true
-        },
         {
           "anilist_id": 130515,
           "mal_id": 45618,
-          "title": "AniList-130515",
+          "title": "Dinosaur Biyori",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        }
-      ],
-      "chronological_order": [
+          "episodes": 26,
+          "start_date": "2021-04-04",
+          "essential": true
+        },
         {
           "anilist_id": 143553,
           "mal_id": 50748,
@@ -169821,6 +169974,17 @@
           "type": "SPECIAL",
           "episodes": 1,
           "start_date": "2021-04-14",
+          "essential": false
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 130515,
+          "mal_id": 45618,
+          "title": "Dinosaur Biyori",
+          "type": "TV",
+          "episodes": 26,
+          "start_date": "2021-04-04",
           "essential": true
         }
       ]
@@ -169872,16 +170036,16 @@
     },
     "franchise-48414": {
       "franchise_id": "franchise-48414",
-      "franchise_name": "AniList-130591",
+      "franchise_name": "Sabikui Bisco",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 130591,
           "mal_id": 48414,
-          "title": "AniList-130591",
+          "title": "Sabikui Bisco",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2022-01-11",
           "essential": true
         },
         {
@@ -169898,10 +170062,10 @@
         {
           "anilist_id": 130591,
           "mal_id": 48414,
-          "title": "AniList-130591",
+          "title": "Sabikui Bisco",
           "type": "TV",
-          "episodes": null,
-          "start_date": null,
+          "episodes": 12,
+          "start_date": "2022-01-11",
           "essential": true
         },
         {
@@ -169978,11 +170142,20 @@
         }
       ]
     },
-    "franchise-49434": {
-      "franchise_id": "franchise-49434",
-      "franchise_name": "Otoppe: Papa Don't Cry",
+    "franchise-35372": {
+      "franchise_id": "franchise-35372",
+      "franchise_name": "Otoppe",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 130741,
+          "mal_id": 35372,
+          "title": "Otoppe",
+          "type": "TV",
+          "episodes": 265,
+          "start_date": "2017-04-03",
+          "essential": true
+        },
         {
           "anilist_id": 132300,
           "mal_id": 49434,
@@ -169990,26 +170163,17 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2021-10-15",
-          "essential": true
-        },
-        {
-          "anilist_id": 130741,
-          "mal_id": 35372,
-          "title": "AniList-130741",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": false
         }
       ],
       "chronological_order": [
         {
-          "anilist_id": 132300,
-          "mal_id": 49434,
-          "title": "Otoppe: Papa Don't Cry",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2021-10-15",
+          "anilist_id": 130741,
+          "mal_id": 35372,
+          "title": "Otoppe",
+          "type": "TV",
+          "episodes": 265,
+          "start_date": "2017-04-03",
           "essential": true
         }
       ]
@@ -170158,11 +170322,20 @@
         }
       ]
     },
-    "franchise-53320": {
-      "franchise_id": "franchise-53320",
-      "franchise_name": "Chickip Dancers 2nd Season",
+    "franchise-47623": {
+      "franchise_id": "franchise-47623",
+      "franchise_name": "Chickip Dancers",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 130962,
+          "mal_id": 47623,
+          "title": "Chickip Dancers",
+          "type": "TV",
+          "episodes": 26,
+          "start_date": "2021-10-05",
+          "essential": true
+        },
         {
           "anilist_id": 170659,
           "mal_id": 53320,
@@ -170179,20 +170352,20 @@
           "type": "TV",
           "episodes": null,
           "start_date": "2023-09-25",
-          "essential": true
-        },
-        {
-          "anilist_id": 130962,
-          "mal_id": 47623,
-          "title": "AniList-130962",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
       "chronological_order": [
         {
+          "anilist_id": 130962,
+          "mal_id": 47623,
+          "title": "Chickip Dancers",
+          "type": "TV",
+          "episodes": 26,
+          "start_date": "2021-10-05",
+          "essential": true
+        },
+        {
           "anilist_id": 170659,
           "mal_id": 53320,
           "title": "Chickip Dancers 2nd Season",
@@ -170209,23 +170382,23 @@
           "episodes": null,
           "start_date": "2023-09-25",
           "essential": true
-        },
-        {
-          "anilist_id": 130962,
-          "mal_id": 47623,
-          "title": "AniList-130962",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ]
     },
-    "franchise-50678": {
-      "franchise_id": "franchise-50678",
-      "franchise_name": "AMAIM Warrior at the Borderline Part 2",
+    "franchise-48466": {
+      "franchise_id": "franchise-48466",
+      "franchise_name": "AMAIM Warrior at the Borderline",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 131005,
+          "mal_id": 48466,
+          "title": "AMAIM Warrior at the Borderline",
+          "type": "TV",
+          "episodes": 13,
+          "start_date": "2021-10-05",
+          "essential": true
+        },
         {
           "anilist_id": 143203,
           "mal_id": 50678,
@@ -170243,18 +170416,18 @@
           "episodes": 6,
           "start_date": "2023-08-10",
           "essential": false
-        },
-        {
-          "anilist_id": 131005,
-          "mal_id": 48466,
-          "title": "AniList-131005",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
         }
       ],
       "chronological_order": [
+        {
+          "anilist_id": 131005,
+          "mal_id": 48466,
+          "title": "AMAIM Warrior at the Borderline",
+          "type": "TV",
+          "episodes": 13,
+          "start_date": "2021-10-05",
+          "essential": true
+        },
         {
           "anilist_id": 143203,
           "mal_id": 50678,
@@ -170262,15 +170435,6 @@
           "type": "TV",
           "episodes": 12,
           "start_date": "2022-04-12",
-          "essential": true
-        },
-        {
-          "anilist_id": 131005,
-          "mal_id": 48466,
-          "title": "AniList-131005",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
@@ -170860,11 +171024,20 @@
         }
       ]
     },
-    "franchise-49114": {
-      "franchise_id": "franchise-49114",
-      "franchise_name": "The Case Study of Vanitas Part 2",
+    "franchise-48580": {
+      "franchise_id": "franchise-48580",
+      "franchise_name": "The Case Study of Vanitas",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 131646,
+          "mal_id": 48580,
+          "title": "The Case Study of Vanitas",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2021-07-03",
+          "essential": true
+        },
         {
           "anilist_id": 135136,
           "mal_id": 49114,
@@ -170872,35 +171045,26 @@
           "type": "TV",
           "episodes": 12,
           "start_date": "2022-01-15",
-          "essential": true
-        },
-        {
-          "anilist_id": 131646,
-          "mal_id": 48580,
-          "title": "AniList-131646",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
       "chronological_order": [
         {
+          "anilist_id": 131646,
+          "mal_id": 48580,
+          "title": "The Case Study of Vanitas",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2021-07-03",
+          "essential": true
+        },
+        {
           "anilist_id": 135136,
           "mal_id": 49114,
           "title": "The Case Study of Vanitas Part 2",
           "type": "TV",
           "episodes": 12,
           "start_date": "2022-01-15",
-          "essential": true
-        },
-        {
-          "anilist_id": 131646,
-          "mal_id": 48580,
-          "title": "AniList-131646",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]
@@ -171040,11 +171204,74 @@
         }
       ]
     },
-    "franchise-131860": {
-      "franchise_id": "franchise-131860",
-      "franchise_name": "Jin Guang Yu Jiu Jie: Mo Xie Lu",
+    "franchise-131851": {
+      "franchise_id": "franchise-131851",
+      "franchise_name": "Heibai Long Lang Zhuan",
       "curated": false,
       "release_order": [
+        {
+          "anilist_id": 131851,
+          "mal_id": null,
+          "title": "Heibai Long Lang Zhuan",
+          "type": "TV",
+          "episodes": 27,
+          "start_date": "2009-08-08",
+          "essential": true
+        },
+        {
+          "anilist_id": 131852,
+          "mal_id": null,
+          "title": "Tiandi Fengyun Lu: Juezhan Shike",
+          "type": "TV",
+          "episodes": 20,
+          "start_date": "2012-06-27",
+          "essential": true
+        },
+        {
+          "anilist_id": 131853,
+          "mal_id": null,
+          "title": "Tiandi Fengyun Lu: Jiulong Bian",
+          "type": "TV",
+          "episodes": 36,
+          "start_date": "2012-12-15",
+          "essential": true
+        },
+        {
+          "anilist_id": 131854,
+          "mal_id": null,
+          "title": "Tiandi Fengyun Lu: Jian Xing Mo Zong",
+          "type": "TV",
+          "episodes": 20,
+          "start_date": "2013-08-28",
+          "essential": true
+        },
+        {
+          "anilist_id": 131855,
+          "mal_id": null,
+          "title": "Tiandi Fengyun Lu: Mo Lu Xuezhan",
+          "type": "TV",
+          "episodes": 34,
+          "start_date": "2014-01-15",
+          "essential": true
+        },
+        {
+          "anilist_id": 131857,
+          "mal_id": null,
+          "title": "Jin Guang Yu Jiu Jie: Mo Wuxia Feng",
+          "type": "TV",
+          "episodes": 32,
+          "start_date": "2014-09-03",
+          "essential": true
+        },
+        {
+          "anilist_id": 131859,
+          "mal_id": null,
+          "title": "Jin Guang Yu Jiu Jie: Mo Shi Fu Jie",
+          "type": "TV",
+          "episodes": 32,
+          "start_date": "2015-04-22",
+          "essential": true
+        },
         {
           "anilist_id": 131860,
           "mal_id": null,
@@ -171106,74 +171333,74 @@
           "type": "ONA",
           "episodes": 32,
           "start_date": "2021-01-07",
-          "essential": true
-        },
-        {
-          "anilist_id": 131851,
-          "mal_id": null,
-          "title": "AniList-131851",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131852,
-          "mal_id": null,
-          "title": "AniList-131852",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131853,
-          "mal_id": null,
-          "title": "AniList-131853",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131854,
-          "mal_id": null,
-          "title": "AniList-131854",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131855,
-          "mal_id": null,
-          "title": "AniList-131855",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131857,
-          "mal_id": null,
-          "title": "AniList-131857",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131859,
-          "mal_id": null,
-          "title": "AniList-131859",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ],
       "chronological_order": [
         {
+          "anilist_id": 131851,
+          "mal_id": null,
+          "title": "Heibai Long Lang Zhuan",
+          "type": "TV",
+          "episodes": 27,
+          "start_date": "2009-08-08",
+          "essential": true
+        },
+        {
+          "anilist_id": 131852,
+          "mal_id": null,
+          "title": "Tiandi Fengyun Lu: Juezhan Shike",
+          "type": "TV",
+          "episodes": 20,
+          "start_date": "2012-06-27",
+          "essential": true
+        },
+        {
+          "anilist_id": 131853,
+          "mal_id": null,
+          "title": "Tiandi Fengyun Lu: Jiulong Bian",
+          "type": "TV",
+          "episodes": 36,
+          "start_date": "2012-12-15",
+          "essential": true
+        },
+        {
+          "anilist_id": 131854,
+          "mal_id": null,
+          "title": "Tiandi Fengyun Lu: Jian Xing Mo Zong",
+          "type": "TV",
+          "episodes": 20,
+          "start_date": "2013-08-28",
+          "essential": true
+        },
+        {
+          "anilist_id": 131855,
+          "mal_id": null,
+          "title": "Tiandi Fengyun Lu: Mo Lu Xuezhan",
+          "type": "TV",
+          "episodes": 34,
+          "start_date": "2014-01-15",
+          "essential": true
+        },
+        {
+          "anilist_id": 131857,
+          "mal_id": null,
+          "title": "Jin Guang Yu Jiu Jie: Mo Wuxia Feng",
+          "type": "TV",
+          "episodes": 32,
+          "start_date": "2014-09-03",
+          "essential": true
+        },
+        {
+          "anilist_id": 131859,
+          "mal_id": null,
+          "title": "Jin Guang Yu Jiu Jie: Mo Shi Fu Jie",
+          "type": "TV",
+          "episodes": 32,
+          "start_date": "2015-04-22",
+          "essential": true
+        },
+        {
           "anilist_id": 131860,
           "mal_id": null,
           "title": "Jin Guang Yu Jiu Jie: Mo Xie Lu",
@@ -171234,69 +171461,6 @@
           "type": "ONA",
           "episodes": 32,
           "start_date": "2021-01-07",
-          "essential": true
-        },
-        {
-          "anilist_id": 131851,
-          "mal_id": null,
-          "title": "AniList-131851",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131852,
-          "mal_id": null,
-          "title": "AniList-131852",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131853,
-          "mal_id": null,
-          "title": "AniList-131853",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131854,
-          "mal_id": null,
-          "title": "AniList-131854",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131855,
-          "mal_id": null,
-          "title": "AniList-131855",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131857,
-          "mal_id": null,
-          "title": "AniList-131857",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": true
-        },
-        {
-          "anilist_id": 131859,
-          "mal_id": null,
-          "title": "AniList-131859",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
           "essential": true
         }
       ]

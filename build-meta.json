@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T11:25:46Z",
+  "generated_at": "2026-11-27T11:18:42Z",
   "builder_version": "v12.0-conservative-season-mappings",
   "build_mode": "incremental",
   "effective_full_reconciliation": false,
@@ -12,7 +12,7 @@
     "anidb_titles": true,
     "scudlee": false
   },
-  "final_file_sha256": "488f112573435db83e941ef40ab91cc4b106e57ca85c0c8ce622d3933166bd23",
+  "final_file_sha256": "8aefdea8f3467e97c0c36c101399f5cfc177612da78b88aa891f3e717a15c85b",
   "fribb_baseline": {
     "records": 39846,
     "with_mal_id": 31030,
@@ -21,8 +21,8 @@
     "preservation_check": "not-required-in-incremental"
   },
   "anilist_official_verification": {
-    "targets": 11077,
-    "resolved": 1051,
+    "targets": 10900,
+    "resolved": 877,
     "rolling_daily_batch": 1000
   },
   "sources": [
@@ -36,7 +36,7 @@
     "TMDB API"
   ],
   "counts": {
-    "records": 35007,
+    "records": 35008,
     "with_mal_id": 31221,
     "with_anilist_id": 22663,
     "with_anidb_id": 16398,
@@ -47,22 +47,22 @@
     "with_livechart_id": 12408,
     "with_simkl_id": 14878,
     "with_animecountdown_id": 14878,
-    "with_tvdb_id": 8858,
-    "with_imdb_id": 10025,
-    "with_themoviedb_id": 10880,
-    "with_season": 8137,
+    "with_tvdb_id": 8861,
+    "with_imdb_id": 10032,
+    "with_themoviedb_id": 10901,
+    "with_season": 8138,
     "with_episode_offset": 739,
-    "records_above_fribb_baseline": -4839,
+    "records_above_fribb_baseline": -4838,
     "new_records_appended_this_run": 0,
     "fribb_rows_enriched": 0,
     "fribb_updates_merged_into_previous": 406,
-    "fribb_new_records_merged_into_previous": 5552,
+    "fribb_new_records_merged_into_previous": 5553,
     "new_mal_ids_detected": 0,
-    "records_updated": 1700,
-    "records_unchanged_after_recheck": 25567,
-    "anilist_verified": 1051,
+    "records_updated": 1695,
+    "records_unchanged_after_recheck": 25642,
+    "anilist_verified": 877,
     "anilist_conflicts_preserved_from_fribb": 0,
     "fallback_title_matches": 1914,
-    "mal_without_anidb_mapping": 12534
+    "mal_without_anidb_mapping": 12531
   }
 }
