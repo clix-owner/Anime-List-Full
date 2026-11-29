@@ -108953,7 +108953,7 @@
           "title": "Mecha Robot Corps 3",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "1985-01-01",
+          "start_date": "1985-10-19",
           "essential": false
         }
       ],
@@ -111131,7 +111131,7 @@
           "title": "Meoteoldosa",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "1989-01-01",
+          "start_date": "1989-05-05",
           "essential": true
         },
         {
@@ -111160,7 +111160,7 @@
           "title": "Meoteoldosa",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "1989-01-01",
+          "start_date": "1989-05-05",
           "essential": true
         },
         {
@@ -136709,13 +136709,13 @@
     },
     "franchise-32613": {
       "franchise_id": "franchise-32613",
-      "franchise_name": "Elsword: El-e Yeoin",
+      "franchise_name": "Elsword El-ui Yeoin",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 99662,
           "mal_id": 32613,
-          "title": "Elsword: El-e Yeoin",
+          "title": "Elsword El-ui Yeoin",
           "type": "ONA",
           "episodes": 12,
           "start_date": "2016-12-10",
@@ -136724,7 +136724,7 @@
         {
           "anilist_id": 99663,
           "mal_id": 34766,
-          "title": "Elsword: Ain-e Gieok Animation",
+          "title": "[Elsword] Ain-ui Gieok Animation",
           "type": "ONA",
           "episodes": 1,
           "start_date": "2016-12-12",
@@ -136735,7 +136735,7 @@
         {
           "anilist_id": 99662,
           "mal_id": 32613,
-          "title": "Elsword: El-e Yeoin",
+          "title": "Elsword El-ui Yeoin",
           "type": "ONA",
           "episodes": 12,
           "start_date": "2016-12-10",
@@ -141110,7 +141110,7 @@
           "title": "Tales of Demon and God",
           "type": "ONA",
           "episodes": 40,
-          "start_date": "2017-03-09",
+          "start_date": "2017-05-09",
           "essential": true
         },
         {
@@ -141202,7 +141202,7 @@
           "title": "Tales of Demon and God",
           "type": "ONA",
           "episodes": 40,
-          "start_date": "2017-03-09",
+          "start_date": "2017-05-09",
           "essential": true
         },
         {
@@ -143423,7 +143423,7 @@
           "title": "A Jewish Girl in Shanghai",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "2010-01-01",
+          "start_date": "2010-05-28",
           "essential": true
         },
         {
@@ -143443,7 +143443,7 @@
           "title": "A Jewish Girl in Shanghai",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "2010-01-01",
+          "start_date": "2010-05-28",
           "essential": true
         },
         {
