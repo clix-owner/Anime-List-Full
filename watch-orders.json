@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "franchise_count": 2779,
+  "franchise_count": 2778,
   "by_mal_id": {
     "1": "franchise-1",
     "4037": "franchise-1",
@@ -614,9 +614,8 @@
     "281": "franchise-147",
     "1856": "franchise-147",
     "3318": "franchise-147",
-    "18643": "franchise-18643",
-    "148": "franchise-18643",
-    "7571": "franchise-18643",
+    "148": "franchise-148",
+    "7571": "franchise-148",
     "149": "franchise-149",
     "3057": "franchise-149",
     "405": "franchise-405",
@@ -7671,6 +7670,9 @@
     "37870": "franchise-33573",
     "40677": "franchise-33573",
     "40854": "franchise-33573",
+    "41780": "franchise-33573",
+    "41781": "franchise-33573",
+    "49669": "franchise-33573",
     "41462": "franchise-33573",
     "49123": "franchise-33573",
     "49471": "franchise-33573",
@@ -9188,9 +9190,6 @@
     "46587": "franchise-41762",
     "41794": "franchise-41794",
     "58563": "franchise-41794",
-    "41780": "franchise-41780",
-    "41781": "franchise-41780",
-    "49669": "franchise-41780",
     "34292": "franchise-34292",
     "35007": "franchise-34292",
     "36016": "franchise-36016",
@@ -18501,20 +18500,11 @@
         }
       ]
     },
-    "franchise-18643": {
-      "franchise_id": "franchise-18643",
-      "franchise_name": "Kita e.: PURE SESSION",
+    "franchise-148": {
+      "franchise_id": "franchise-148",
+      "franchise_name": "Diamond Daydreams",
       "curated": false,
       "release_order": [
-        {
-          "anilist_id": 119946,
-          "mal_id": 18643,
-          "title": "Kita e.: PURE SESSION",
-          "type": "SPECIAL",
-          "episodes": 1,
-          "start_date": "2000-05-31",
-          "essential": true
-        },
         {
           "anilist_id": 148,
           "mal_id": 148,
@@ -18522,7 +18512,7 @@
           "type": "TV",
           "episodes": 12,
           "start_date": "2004-01-20",
-          "essential": false
+          "essential": true
         },
         {
           "anilist_id": 7571,
@@ -18536,12 +18526,12 @@
       ],
       "chronological_order": [
         {
-          "anilist_id": 119946,
-          "mal_id": 18643,
-          "title": "Kita e.: PURE SESSION",
-          "type": "SPECIAL",
-          "episodes": 1,
-          "start_date": "2000-05-31",
+          "anilist_id": 148,
+          "mal_id": 148,
+          "title": "Diamond Daydreams",
+          "type": "TV",
+          "episodes": 12,
+          "start_date": "2004-01-20",
           "essential": true
         }
       ]
@@ -130926,6 +130916,33 @@
           "essential": false
         },
         {
+          "anilist_id": 117763,
+          "mal_id": 41780,
+          "title": "BanG Dream! Episode of Roselia I: Promise",
+          "type": "MOVIE",
+          "episodes": 1,
+          "start_date": "2021-04-23",
+          "essential": false
+        },
+        {
+          "anilist_id": 117764,
+          "mal_id": 41781,
+          "title": "BanG Dream! Episode of Roselia II: Song I am",
+          "type": "MOVIE",
+          "episodes": 1,
+          "start_date": "2021-06-25",
+          "essential": false
+        },
+        {
+          "anilist_id": 142963,
+          "mal_id": 49669,
+          "title": "Sprechchor",
+          "type": "SPECIAL",
+          "episodes": 1,
+          "start_date": "2021-07-21",
+          "essential": false
+        },
+        {
           "anilist_id": 116610,
           "mal_id": 41462,
           "title": "BanG Dream! FILM LIVE 2nd Stage",
@@ -145772,7 +145789,7 @@
           "title": "Yong Zhe Da Maoxian",
           "type": "ONA",
           "episodes": 26,
-          "start_date": "2015-03-01",
+          "start_date": "2015-03-31",
           "essential": true
         },
         {
@@ -145792,7 +145809,7 @@
           "title": "Yong Zhe Da Maoxian",
           "type": "ONA",
           "episodes": 26,
-          "start_date": "2015-03-01",
+          "start_date": "2015-03-31",
           "essential": true
         },
         {
@@ -159815,60 +159832,6 @@
           "type": "OVA",
           "episodes": 2,
           "start_date": "2024-06-28",
-          "essential": true
-        }
-      ]
-    },
-    "franchise-41780": {
-      "franchise_id": "franchise-41780",
-      "franchise_name": "BanG Dream! Episode of Roselia I: Promise",
-      "curated": false,
-      "release_order": [
-        {
-          "anilist_id": 117763,
-          "mal_id": 41780,
-          "title": "BanG Dream! Episode of Roselia I: Promise",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2021-04-23",
-          "essential": true
-        },
-        {
-          "anilist_id": 117764,
-          "mal_id": 41781,
-          "title": "BanG Dream! Episode of Roselia II: Song I am",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2021-06-25",
-          "essential": true
-        },
-        {
-          "anilist_id": 142963,
-          "mal_id": 49669,
-          "title": "Sprechchor",
-          "type": "SPECIAL",
-          "episodes": 1,
-          "start_date": "2021-07-21",
-          "essential": false
-        }
-      ],
-      "chronological_order": [
-        {
-          "anilist_id": 117763,
-          "mal_id": 41780,
-          "title": "BanG Dream! Episode of Roselia I: Promise",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2021-04-23",
-          "essential": true
-        },
-        {
-          "anilist_id": 117764,
-          "mal_id": 41781,
-          "title": "BanG Dream! Episode of Roselia II: Song I am",
-          "type": "MOVIE",
-          "episodes": 1,
-          "start_date": "2021-06-25",
           "essential": true
         }
       ]

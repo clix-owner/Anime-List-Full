@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:53:43Z",
+  "generated_at": "2026-11-30T12:08:53Z",
   "builder_version": "v12.0-conservative-season-mappings",
   "build_mode": "incremental",
   "effective_full_reconciliation": false,
@@ -12,7 +12,7 @@
     "anidb_titles": true,
     "scudlee": false
   },
-  "final_file_sha256": "965118d2bf29a320eee45af40b3c3014ef00f81bfabdfe4d98f01f86b3561cdc",
+  "final_file_sha256": "ca92404504adc9658531499fae92a7b1b0425677f9476feea0e9130a566960c0",
   "fribb_baseline": {
     "records": 39846,
     "with_mal_id": 31030,
@@ -21,8 +21,8 @@
     "preservation_check": "not-required-in-incremental"
   },
   "anilist_official_verification": {
-    "targets": 11013,
-    "resolved": 990,
+    "targets": 10902,
+    "resolved": 877,
     "rolling_daily_batch": 1000
   },
   "sources": [
@@ -36,7 +36,7 @@
     "TMDB API"
   ],
   "counts": {
-    "records": 35010,
+    "records": 35011,
     "with_mal_id": 31221,
     "with_anilist_id": 22663,
     "with_anidb_id": 16398,
@@ -47,22 +47,22 @@
     "with_livechart_id": 12408,
     "with_simkl_id": 14878,
     "with_animecountdown_id": 14878,
-    "with_tvdb_id": 8863,
-    "with_imdb_id": 10034,
-    "with_themoviedb_id": 10903,
-    "with_season": 8140,
+    "with_tvdb_id": 8864,
+    "with_imdb_id": 10035,
+    "with_themoviedb_id": 10904,
+    "with_season": 8141,
     "with_episode_offset": 739,
-    "records_above_fribb_baseline": -4836,
+    "records_above_fribb_baseline": -4835,
     "new_records_appended_this_run": 0,
     "fribb_rows_enriched": 0,
     "fribb_updates_merged_into_previous": 406,
     "fribb_new_records_merged_into_previous": 5553,
     "new_mal_ids_detected": 0,
     "records_updated": 1695,
-    "records_unchanged_after_recheck": 25553,
-    "anilist_verified": 990,
+    "records_unchanged_after_recheck": 25593,
+    "anilist_verified": 877,
     "anilist_conflicts_preserved_from_fribb": 0,
     "fallback_title_matches": 1914,
-    "mal_without_anidb_mapping": 12504
+    "mal_without_anidb_mapping": 12523
   }
 }
