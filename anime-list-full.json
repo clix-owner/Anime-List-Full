@@ -244448,7 +244448,7 @@
     "themoviedb_id": {
       "tv": 232865
     },
-    "tvdb_id": 444823,
+    "tvdb_id": 458472,
     "season": {
       "tvdb": 2,
       "tmdb": 1
@@ -276750,7 +276750,10 @@
       "tmdb": 1
     },
     "animenewsnetwork_id": 37889,
-    "anilist_id": 199597
+    "anilist_id": 199597,
+    "imdb_id": [
+      "tt42656759"
+    ]
   },
   {
     "type": "TV",
@@ -277960,7 +277963,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt48278179"
+    ]
   },
   {
     "type": "ONA",
@@ -281718,7 +281724,10 @@
     },
     "simkl_id": 3147900,
     "animecountdown_id": 3147900,
-    "anime-planet_id": "dengeki-daisy"
+    "anime-planet_id": "dengeki-daisy",
+    "imdb_id": [
+      "tt48272557"
+    ]
   },
   {
     "type": "TV",
@@ -368192,6 +368201,12 @@
     "tvdb_id": 471495,
     "season": {
       "tvdb": 1
+    },
+    "imdb_id": [
+      "tt48883549"
+    ],
+    "themoviedb_id": {
+      "tv": 340401
     }
   },
   {
