@@ -1,9 +1,9 @@
 {
   "source_hashes": {
     "fribb_baseline": "31a0b8ec1eae438258dd212d03da294d343b0aac557c8c6645a19f838138d6fc",
-    "base_mapping": "ca898e4dcdef4b80cc5c5ae45d8099c5cc3b065d23b6f143bdd34cb7da6599bc",
+    "base_mapping": "aba5020fdd924b9476863b28ca69131587ea3c0118f0fdacc7affbb73d717b90",
     "animeapi": "266ec261f38d99f3df0faa3dcd3e18fe1b94907d46b14f804c5c953cf51c8322",
-    "anidb_titles": "0a6a78fc5bf0f3fa79fe96e5ec60554a7ad5c9da73e26f1b6e89e3dd37dae78b",
+    "anidb_titles": "7221e19ad52f89d56eab45093add44b4488897c11377ac1567ce7b1223529a2c",
     "scudlee": "0d8efc2f586f4105d94858c53b8dd5ee4d0e7a9df7684c841d6b1b8d7156dd50"
   },
   "record_hashes": {
@@ -31230,7 +31230,7 @@
     "65510": "2322eb506d156fcd705a2f4a58429358be31f358fd927897b94e58bbb54397f1"
   },
   "final_file_hash": "023c9089f9f521434937547c67a8ac6d2c16a06b445b386614b17b4b441f871d",
-  "last_generated_at": "2026-12-01T19:49:17Z",
-  "anilist_cursor": 14098,
+  "last_generated_at": "2026-12-03T00:56:51Z",
+  "anilist_cursor": 15098,
   "fribb_baseline_hash": "31a0b8ec1eae438258dd212d03da294d343b0aac557c8c6645a19f838138d6fc"
 }

@@ -12535,7 +12535,7 @@
           "title": "THE ONE PIECE",
           "type": "ONA",
           "episodes": 7,
-          "start_date": "2027-02-01",
+          "start_date": "2027-02-04",
           "essential": false
         },
         {
@@ -32577,7 +32577,7 @@
           "mal_id": 53876,
           "title": "Pokémon Horizons: The Series",
           "type": "TV",
-          "episodes": null,
+          "episodes": 162,
           "start_date": "2023-04-14",
           "essential": false
         },
@@ -157083,7 +157083,7 @@
           "mal_id": 60598,
           "title": "White Cat Legend 3",
           "type": "ONA",
-          "episodes": null,
+          "episodes": 16,
           "start_date": "2026-10-15",
           "essential": true
         }
@@ -157112,7 +157112,7 @@
           "mal_id": 60598,
           "title": "White Cat Legend 3",
           "type": "ONA",
-          "episodes": null,
+          "episodes": 16,
           "start_date": "2026-10-15",
           "essential": true
         }
@@ -169279,7 +169279,7 @@
           "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-06",
           "essential": true
         }
       ],
@@ -169299,7 +169299,7 @@
           "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-06",
           "essential": true
         }
       ]
@@ -169744,10 +169744,10 @@
         {
           "anilist_id": 171952,
           "mal_id": 57584,
-          "title": "Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen",
+          "title": "The Eminence in Shadow: Lost Echoes",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "2027-01-01",
+          "start_date": "2027-05-01",
           "essential": true
         }
       ],
@@ -169773,10 +169773,10 @@
         {
           "anilist_id": 171952,
           "mal_id": 57584,
-          "title": "Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen",
+          "title": "The Eminence in Shadow: Lost Echoes",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "2027-01-01",
+          "start_date": "2027-05-01",
           "essential": true
         }
       ]
@@ -178576,7 +178576,7 @@
           "title": "Xiong Chumo: Huanqiu Da Maoxian",
           "type": "TV",
           "episodes": 104,
-          "start_date": "2012-01-01",
+          "start_date": "2012-06-01",
           "essential": true
         },
         {
@@ -178659,7 +178659,7 @@
           "title": "Xiong Chumo: Huanqiu Da Maoxian",
           "type": "TV",
           "episodes": 104,
-          "start_date": "2012-01-01",
+          "start_date": "2012-06-01",
           "essential": true
         },
         {
