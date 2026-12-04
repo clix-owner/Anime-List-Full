@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:56:51Z",
+  "generated_at": "2026-12-04T03:32:22Z",
   "builder_version": "v12.0-conservative-season-mappings",
   "build_mode": "incremental",
   "effective_full_reconciliation": false,
@@ -12,7 +12,7 @@
     "anidb_titles": true,
     "scudlee": false
   },
-  "final_file_sha256": "023c9089f9f521434937547c67a8ac6d2c16a06b445b386614b17b4b441f871d",
+  "final_file_sha256": "cd9681312c40b9b3c1ee4740fd79e8f8602abc9eadad2a5403a43c56f9c516d0",
   "fribb_baseline": {
     "records": 39845,
     "with_mal_id": 31030,
@@ -21,8 +21,8 @@
     "preservation_check": "not-required-in-incremental"
   },
   "anilist_official_verification": {
-    "targets": 10958,
-    "resolved": 932,
+    "targets": 10916,
+    "resolved": 888,
     "rolling_daily_batch": 1000
   },
   "sources": [
@@ -45,10 +45,10 @@
     "with_anime-planet_id": 24790,
     "with_anisearch_id": 20083,
     "with_livechart_id": 12408,
-    "with_simkl_id": 14878,
-    "with_animecountdown_id": 14878,
-    "with_tvdb_id": 8864,
-    "with_imdb_id": 10039,
+    "with_simkl_id": 14879,
+    "with_animecountdown_id": 14879,
+    "with_tvdb_id": 8940,
+    "with_imdb_id": 10043,
     "with_themoviedb_id": 10905,
     "with_season": 8141,
     "with_episode_offset": 739,
@@ -58,11 +58,11 @@
     "fribb_updates_merged_into_previous": 406,
     "fribb_new_records_merged_into_previous": 5552,
     "new_mal_ids_detected": 0,
-    "records_updated": 1695,
-    "records_unchanged_after_recheck": 25556,
-    "anilist_verified": 932,
+    "records_updated": 1696,
+    "records_unchanged_after_recheck": 25561,
+    "anilist_verified": 888,
     "anilist_conflicts_preserved_from_fribb": 0,
-    "fallback_title_matches": 1913,
-    "mal_without_anidb_mapping": 12522
+    "fallback_title_matches": 1910,
+    "mal_without_anidb_mapping": 12529
   }
 }

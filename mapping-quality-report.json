@@ -1012,8 +1012,8 @@
       "anilist_id": 3878,
       "mal_id": 3878,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": [
         {
@@ -1164,7 +1164,7 @@
       "anilist_id": 13769,
       "mal_id": 13769,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -1429,8 +1429,8 @@
       "anilist_id": 4468,
       "mal_id": 4468,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -1659,8 +1659,8 @@
       "anilist_id": 10965,
       "mal_id": 10965,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -1702,8 +1702,8 @@
       "anilist_id": 5200,
       "mal_id": 5200,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -2003,7 +2003,7 @@
       "anilist_id": 1667,
       "mal_id": 1667,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -2129,7 +2129,7 @@
       "anilist_id": 6868,
       "mal_id": 6868,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -2351,7 +2351,7 @@
       "anilist_id": 11275,
       "mal_id": 11275,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -2497,7 +2497,7 @@
       "anilist_id": 8786,
       "mal_id": 8786,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -2944,8 +2944,8 @@
       "anilist_id": 8812,
       "mal_id": 8812,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -2979,8 +2979,8 @@
       "anilist_id": 2757,
       "mal_id": 2757,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -3054,7 +3054,7 @@
       "anilist_id": 3765,
       "mal_id": 3765,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -3096,8 +3096,8 @@
       "anilist_id": 3808,
       "mal_id": 3808,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -3350,8 +3350,8 @@
       "anilist_id": 6277,
       "mal_id": 6277,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": [
         {
@@ -3393,8 +3393,8 @@
       "anilist_id": 8182,
       "mal_id": 8182,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -3554,8 +3554,8 @@
       "anilist_id": 5217,
       "mal_id": 5217,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -3572,8 +3572,8 @@
       "anilist_id": 7845,
       "mal_id": 7845,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -3708,9 +3708,9 @@
       "anilist_id": 2749,
       "mal_id": 2749,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -3927,8 +3927,8 @@
       "anilist_id": 3869,
       "mal_id": 3869,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -3970,8 +3970,8 @@
       "anilist_id": 4101,
       "mal_id": 4101,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -3980,8 +3980,8 @@
       "anilist_id": 4563,
       "mal_id": 4563,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -4213,9 +4213,9 @@
       "anilist_id": 6077,
       "mal_id": 6077,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -4257,7 +4257,7 @@
       "anilist_id": 9916,
       "mal_id": 9916,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -4537,9 +4537,9 @@
       "anilist_id": 4782,
       "mal_id": 4782,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -4691,7 +4691,7 @@
       "anilist_id": 1684,
       "mal_id": 1684,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -4741,9 +4741,9 @@
       "anilist_id": 5088,
       "mal_id": 5088,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -4942,8 +4942,8 @@
       "anilist_id": 8183,
       "mal_id": 8183,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -5165,7 +5165,7 @@
       "anilist_id": 6730,
       "mal_id": 6730,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -5314,8 +5314,8 @@
       "anilist_id": 4616,
       "mal_id": 4616,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": [
         {
@@ -5621,7 +5621,7 @@
       "anilist_id": 11405,
       "mal_id": 11405,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": [
@@ -7117,8 +7117,8 @@
       "anilist_id": 9905,
       "mal_id": 9905,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": [
         {
@@ -7680,7 +7680,7 @@
       "anilist_id": 13177,
       "mal_id": 13177,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": [
@@ -7716,7 +7716,7 @@
       "anilist_id": 9799,
       "mal_id": 9799,
       "missing": [
-        "tvdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -8752,8 +8752,8 @@
       "anilist_id": 7247,
       "mal_id": 7247,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -14264,8 +14264,8 @@
       "anilist_id": 126643,
       "mal_id": 41686,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": [
         {
@@ -14298,9 +14298,9 @@
       "anilist_id": 17893,
       "mal_id": 17893,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -14519,8 +14519,8 @@
       "anilist_id": 130962,
       "mal_id": 47623,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": [
@@ -15740,8 +15740,8 @@
       "anilist_id": 157553,
       "mal_id": 53655,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -16087,9 +16087,9 @@
       "anilist_id": 171513,
       "mal_id": 57528,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -16327,9 +16327,9 @@
       "anilist_id": 179294,
       "mal_id": 59266,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -16518,8 +16518,8 @@
       "anilist_id": 183960,
       "mal_id": 60253,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -16776,9 +16776,9 @@
       "anilist_id": 187918,
       "mal_id": 61199,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -17152,9 +17152,9 @@
       "anilist_id": 195486,
       "mal_id": 62194,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -17547,8 +17547,8 @@
       "anilist_id": 189733,
       "mal_id": 61197,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -17921,9 +17921,9 @@
       "anilist_id": 208609,
       "mal_id": 63601,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -18029,9 +18029,9 @@
       "anilist_id": 210157,
       "mal_id": 63851,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": [
         {
@@ -18363,9 +18363,9 @@
       "anilist_id": 213782,
       "mal_id": 64527,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -18393,8 +18393,8 @@
       "anilist_id": 213845,
       "mal_id": 64544,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -18913,9 +18913,9 @@
       "anilist_id": 210918,
       "mal_id": 63956,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -19715,8 +19715,8 @@
       "anilist_id": 193238,
       "mal_id": 61731,
       "missing": [
-        "tvdb_id",
         "imdb_id",
+        "season.tvdb",
         "season.tmdb"
       ],
       "relations": []
@@ -19755,9 +19755,9 @@
       "anilist_id": 212944,
       "mal_id": 64348,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -20995,9 +20995,9 @@
       "anilist_id": 213422,
       "mal_id": 64452,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -21839,9 +21839,9 @@
       "anilist_id": 213498,
       "mal_id": 64466,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -22135,9 +22135,9 @@
       "anilist_id": 213316,
       "mal_id": 64419,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -25173,7 +25173,6 @@
       "anilist_id": 214593,
       "mal_id": 64717,
       "missing": [
-        "imdb_id",
         "season.tvdb",
         "season.tmdb"
       ],
@@ -25237,8 +25236,8 @@
       "anilist_id": 213877,
       "mal_id": 64555,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -25256,9 +25255,9 @@
       "anilist_id": 213952,
       "mal_id": 64573,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -25276,9 +25275,9 @@
       "anilist_id": 214055,
       "mal_id": 64608,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -25286,9 +25285,9 @@
       "anilist_id": 214215,
       "mal_id": 64640,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -25296,8 +25295,8 @@
       "anilist_id": 214332,
       "mal_id": 64658,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -25305,9 +25304,9 @@
       "anilist_id": 214368,
       "mal_id": 64664,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -25431,9 +25430,9 @@
       "anilist_id": 216170,
       "mal_id": 64892,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -25790,9 +25789,9 @@
       "anilist_id": 217457,
       "mal_id": 65080,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -26016,9 +26015,9 @@
       "anilist_id": 218530,
       "mal_id": 65214,
       "missing": [
-        "tvdb_id",
         "imdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },
@@ -26074,8 +26073,8 @@
       "anilist_id": 218956,
       "mal_id": 65274,
       "missing": [
-        "tvdb_id",
-        "themoviedb_id"
+        "themoviedb_id",
+        "season.tvdb"
       ],
       "relations": []
     },

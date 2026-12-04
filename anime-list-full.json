@@ -36364,7 +36364,8 @@
     "simkl_id": 37206,
     "imdb_id": [
       "tt0288989"
-    ]
+    ],
+    "tvdb_id": 262977
   },
   {
     "type": "TV",
@@ -38531,7 +38532,8 @@
     ],
     "themoviedb_id": {
       "tv": 114558
-    }
+    },
+    "tvdb_id": 466569
   },
   {
     "type": "TV",
@@ -41208,7 +41210,8 @@
     "simkl_id": 40798,
     "imdb_id": [
       "tt1227808"
-    ]
+    ],
+    "tvdb_id": 401210
   },
   {
     "type": "MOVIE",
@@ -43875,7 +43878,8 @@
     "simkl_id": 39503,
     "imdb_id": [
       "tt7033084"
-    ]
+    ],
+    "tvdb_id": 350569
   },
   {
     "type": "TV",
@@ -45021,7 +45025,8 @@
     "simkl_id": 40975,
     "imdb_id": [
       "tt31797596"
-    ]
+    ],
+    "tvdb_id": 352007
   },
   {
     "type": "SPECIAL",
@@ -49614,7 +49619,8 @@
     ],
     "themoviedb_id": {
       "tv": 81630
-    }
+    },
+    "tvdb_id": 264606
   },
   {
     "type": "MOVIE",
@@ -51774,7 +51780,8 @@
     ],
     "themoviedb_id": {
       "tv": 45397
-    }
+    },
+    "tvdb_id": 467274
   },
   {
     "type": "TV",
@@ -53701,7 +53708,8 @@
     ],
     "themoviedb_id": {
       "tv": 204323
-    }
+    },
+    "tvdb_id": 361698
   },
   {
     "type": "TV",
@@ -54149,7 +54157,8 @@
     ],
     "themoviedb_id": {
       "tv": 44663
-    }
+    },
+    "tvdb_id": 344196
   },
   {
     "type": "OVA",
@@ -55544,7 +55553,10 @@
     "anisearch_id": 297,
     "kitsu_id": 9141,
     "mal_id": 17403,
-    "simkl_id": 36456
+    "simkl_id": 36456,
+    "imdb_id": [
+      "tt31520607"
+    ]
   },
   {
     "type": "TV",
@@ -57749,7 +57761,8 @@
     "simkl_id": 41193,
     "themoviedb_id": {
       "tv": 20664
-    }
+    },
+    "tvdb_id": 412144
   },
   {
     "type": "TV",
@@ -58153,7 +58166,8 @@
     "simkl_id": 37157,
     "themoviedb_id": {
       "tv": 9570
-    }
+    },
+    "tvdb_id": 270861
   },
   {
     "type": "MOVIE",
@@ -59390,7 +59404,8 @@
     ],
     "themoviedb_id": {
       "tv": 47823
-    }
+    },
+    "tvdb_id": 301101
   },
   {
     "type": "TV",
@@ -59537,7 +59552,8 @@
     "animenewsnetwork_id": 1947,
     "imdb_id": [
       "tt1233851"
-    ]
+    ],
+    "tvdb_id": 292301
   },
   {
     "type": "OVA",
@@ -61096,7 +61112,8 @@
     "animenewsnetwork_id": 2062,
     "imdb_id": [
       "tt1149612"
-    ]
+    ],
+    "tvdb_id": 402390
   },
   {
     "type": "MOVIE",
@@ -61362,7 +61379,8 @@
     "simkl_id": 38365,
     "imdb_id": [
       "tt10947560"
-    ]
+    ],
+    "tvdb_id": 485551
   },
   {
     "type": "TV",
@@ -62645,7 +62663,8 @@
     "simkl_id": 36667,
     "imdb_id": [
       "tt1471851"
-    ]
+    ],
+    "tvdb_id": 320139
   },
   {
     "type": "TV",
@@ -62680,7 +62699,8 @@
     "simkl_id": 40751,
     "themoviedb_id": {
       "tv": 28258
-    }
+    },
+    "tvdb_id": 294218
   },
   {
     "type": "TV",
@@ -63527,7 +63547,8 @@
     "kitsu_id": 2509,
     "livechart_id": 12579,
     "mal_id": 2749,
-    "simkl_id": 40782
+    "simkl_id": 40782,
+    "tvdb_id": 375358
   },
   {
     "type": "TV",
@@ -65301,7 +65322,8 @@
     "simkl_id": 38780,
     "imdb_id": [
       "tt7009290"
-    ]
+    ],
+    "tvdb_id": 405285
   },
   {
     "type": "TV",
@@ -65891,7 +65913,8 @@
     "animenewsnetwork_id": 6203,
     "themoviedb_id": {
       "tv": 20345
-    }
+    },
+    "tvdb_id": 292112
   },
   {
     "type": "TV",
@@ -65931,7 +65954,8 @@
     "animenewsnetwork_id": 6465,
     "themoviedb_id": {
       "tv": 44270
-    }
+    },
+    "tvdb_id": 477742
   },
   {
     "type": "MOVIE",
@@ -69933,7 +69957,8 @@
     "anisearch_id": 7756,
     "kitsu_id": 4417,
     "mal_id": 6077,
-    "simkl_id": 39823
+    "simkl_id": 39823,
+    "tvdb_id": 471644
   },
   {
     "type": "TV",
@@ -70446,7 +70471,8 @@
     "themoviedb_id": {
       "tv": 135917
     },
-    "livechart_id": 13908
+    "livechart_id": 13908,
+    "tvdb_id": 407198
   },
   {
     "type": "OVA",
@@ -72983,7 +73009,8 @@
     "kitsu_id": 3782,
     "livechart_id": 12581,
     "mal_id": 4782,
-    "simkl_id": 38785
+    "simkl_id": 38785,
+    "tvdb_id": 378577
   },
   {
     "type": "TV",
@@ -73316,7 +73343,8 @@
     ],
     "themoviedb_id": {
       "tv": 44440
-    }
+    },
+    "tvdb_id": 270788
   },
   {
     "type": "TV",
@@ -73399,7 +73427,8 @@
     "kitsu_id": 3923,
     "livechart_id": 8578,
     "mal_id": 5088,
-    "simkl_id": 37327
+    "simkl_id": 37327,
+    "tvdb_id": 442569
   },
   {
     "type": "TV",
@@ -74795,7 +74824,8 @@
     "simkl_id": 41503,
     "imdb_id": [
       "tt4319958"
-    ]
+    ],
+    "tvdb_id": 446748
   },
   {
     "type": "TV",
@@ -75317,7 +75347,8 @@
     "simkl_id": 40780,
     "imdb_id": [
       "tt6860802"
-    ]
+    ],
+    "tvdb_id": 396405
   },
   {
     "anidb_id": 4827
@@ -77218,7 +77249,8 @@
     ],
     "themoviedb_id": {
       "tv": 205848
-    }
+    },
+    "tvdb_id": 395722
   },
   {
     "type": "TV",
@@ -78469,7 +78501,8 @@
     "simkl_id": 40341,
     "imdb_id": [
       "tt3958846"
-    ]
+    ],
+    "tvdb_id": 304212
   },
   {
     "type": "MOVIE",
@@ -81538,7 +81571,8 @@
     ],
     "themoviedb_id": {
       "tv": 204009
-    }
+    },
+    "tvdb_id": 482075
   },
   {
     "anidb_id": 5289
@@ -100154,7 +100188,8 @@
     "anime-planet_id": "ari-to-hato-1953",
     "anisearch_id": 9309,
     "imdb_id": [
-      "tt0419452"
+      "tt0419452",
+      "tt1093810"
     ],
     "kitsu_id": 8959,
     "mal_id": 21763,
@@ -103041,7 +103076,8 @@
     "simkl_id": 40558,
     "imdb_id": [
       "tt6012918"
-    ]
+    ],
+    "tvdb_id": 455922
   },
   {
     "type": "SPECIAL",
@@ -116432,7 +116468,8 @@
     ],
     "themoviedb_id": {
       "tv": 237222
-    }
+    },
+    "tvdb_id": 361697
   },
   {
     "type": "TV",
@@ -117027,7 +117064,8 @@
     ],
     "themoviedb_id": {
       "tv": 209168
-    }
+    },
+    "tvdb_id": 473250
   },
   {
     "type": "SPECIAL",
@@ -119638,7 +119676,8 @@
     "simkl_id": 37988,
     "imdb_id": [
       "tt37025291"
-    ]
+    ],
+    "tvdb_id": 459186
   },
   {
     "type": "ONA",
@@ -140584,7 +140623,8 @@
     "simkl_id": 38728,
     "themoviedb_id": {
       "tv": 56079
-    }
+    },
+    "tvdb_id": 271558
   },
   {
     "type": "TV",
@@ -221945,7 +221985,8 @@
     "simkl_id": 1309419,
     "imdb_id": [
       "tt13856702"
-    ]
+    ],
+    "tvdb_id": 370508
   },
   {
     "type": "TV",
@@ -224808,7 +224849,8 @@
     "animenewsnetwork_id": 23192,
     "imdb_id": [
       "tt12522530"
-    ]
+    ],
+    "tvdb_id": 408068
   },
   {
     "type": "TV",
@@ -225839,7 +225881,8 @@
     "kitsu_id": 9733,
     "livechart_id": 8283,
     "mal_id": 17893,
-    "simkl_id": 1445369
+    "simkl_id": 1445369,
+    "tvdb_id": 390059
   },
   {
     "type": "TV",
@@ -229658,7 +229701,8 @@
     "simkl_id": 1544873,
     "themoviedb_id": {
       "tv": 132227
-    }
+    },
+    "tvdb_id": 455855
   },
   {
     "type": "MOVIE",
@@ -249672,7 +249716,8 @@
     "simkl_id": 2101584,
     "themoviedb_id": {
       "tv": 214899
-    }
+    },
+    "tvdb_id": 427465
   },
   {
     "type": "OVA",
@@ -252973,7 +253018,8 @@
     "animenewsnetwork_id": 27581,
     "imdb_id": [
       "tt32856732"
-    ]
+    ],
+    "tvdb_id": 432799
   },
   {
     "type": "TV",
@@ -258690,7 +258736,8 @@
     "livechart_id": 12455,
     "mal_id": 57528,
     "simkl_id": 2322794,
-    "animenewsnetwork_id": 31057
+    "animenewsnetwork_id": 31057,
+    "tvdb_id": 466432
   },
   {
     "type": "TV",
@@ -264758,7 +264805,8 @@
     "kitsu_id": 49062,
     "livechart_id": 12750,
     "mal_id": 59266,
-    "simkl_id": 2512648
+    "simkl_id": 2512648,
+    "tvdb_id": 452090
   },
   {
     "type": "TV",
@@ -268010,7 +268058,8 @@
     "kitsu_id": 49923,
     "imdb_id": [
       "tt37038572"
-    ]
+    ],
+    "tvdb_id": 456381
   },
   {
     "type": "TV",
@@ -271387,7 +271436,8 @@
     "livechart_id": 13853,
     "mal_id": 61199,
     "simkl_id": 2734538,
-    "animenewsnetwork_id": 35369
+    "animenewsnetwork_id": 35369,
+    "tvdb_id": 461964
   },
   {
     "type": "ONA",
@@ -274240,7 +274290,8 @@
     "kitsu_id": 50017,
     "livechart_id": 13222,
     "mal_id": 62194,
-    "simkl_id": 2830462
+    "simkl_id": 2830462,
+    "tvdb_id": 465493
   },
   {
     "type": "TV",
@@ -277336,7 +277387,8 @@
     "simkl_id": 2909614,
     "themoviedb_id": {
       "tv": 285388
-    }
+    },
+    "tvdb_id": 474888
   },
   {
     "type": "UNKNOWN",
@@ -280246,7 +280298,8 @@
     "kitsu_id": 50574,
     "livechart_id": 13539,
     "mal_id": 63601,
-    "simkl_id": 3039374
+    "simkl_id": 3039374,
+    "tvdb_id": 474938
   },
   {
     "type": "TV",
@@ -280895,7 +280948,8 @@
     "livechart_id": 13590,
     "mal_id": 63851,
     "simkl_id": 3068610,
-    "anime-planet_id": "love-live-hasunosora-jogakuin-school-idol-club"
+    "anime-planet_id": "love-live-hasunosora-jogakuin-school-idol-club",
+    "tvdb_id": 457640
   },
   {
     "type": "TV",
@@ -282263,7 +282317,8 @@
     "anime-planet_id": "soara-and-the-house-of-monsters",
     "kitsu_id": 50853,
     "livechart_id": 13709,
-    "anisearch_id": 21769
+    "anisearch_id": 21769,
+    "tvdb_id": 479854
   },
   {
     "type": "ONA",
@@ -282330,7 +282385,8 @@
     "anisearch_id": 21840,
     "imdb_id": [
       "tt43642698"
-    ]
+    ],
+    "tvdb_id": 479925
   },
   {
     "type": "ONA",
@@ -282416,7 +282472,8 @@
     "anidb_id": 19003,
     "imdb_id": [
       "tt39381614"
-    ]
+    ],
+    "tvdb_id": 462340
   },
   {
     "type": "MOVIE",
@@ -288891,7 +288948,8 @@
     "animenewsnetwork_id": 29402,
     "imdb_id": [
       "tt35100901"
-    ]
+    ],
+    "tvdb_id": 444522
   },
   {
     "type": "TV",
@@ -292315,7 +292373,8 @@
     "anime-planet_id": "the-case-files-of-biblia-bookstore",
     "imdb_id": [
       "tt42666979"
-    ]
+    ],
+    "tvdb_id": 477054
   },
   {
     "type": "MOVIE",
@@ -292894,7 +292953,8 @@
     "livechart_id": 13601,
     "mal_id": 63956,
     "anisearch_id": 21487,
-    "anime-planet_id": "black-channel"
+    "anime-planet_id": "black-channel",
+    "tvdb_id": 476805
   },
   {
     "type": "ONA",
@@ -310283,7 +310343,10 @@
     "mal_id": 42855,
     "themoviedb_id": {
       "tv": 280405
-    }
+    },
+    "imdb_id": [
+      "tt37878253"
+    ]
   },
   {
     "type": "ONA",
@@ -311513,7 +311576,8 @@
     "animenewsnetwork_id": 36188,
     "themoviedb_id": {
       "tv": 294718
-    }
+    },
+    "tvdb_id": 463879
   },
   {
     "type": "SPECIAL",
@@ -313033,7 +313097,8 @@
     "anisearch_id": 16346,
     "simkl_id": 3141916,
     "anime-planet_id": "gifted",
-    "animecountdown_id": 3141916
+    "animecountdown_id": 3141916,
+    "tvdb_id": 478811
   },
   {
     "type": "SPECIAL",
@@ -321020,7 +321085,10 @@
     ],
     "themoviedb_id": {
       "tv": 310026
-    }
+    },
+    "anidb_id": 20178,
+    "simkl_id": 3175952,
+    "animecountdown_id": 3175952
   },
   {
     "type": "TV",
@@ -321031,8 +321099,7 @@
     "animecountdown_id": 3175952,
     "anime-planet_id": "elegy-for-the-henchmen-fist-of-the-north-star",
     "livechart_id": 13316,
-    "simkl_id": 3175952,
-    "anidb_id": 20178
+    "simkl_id": 3175952
   },
   {
     "type": "SPECIAL",
@@ -335890,7 +335957,8 @@
     "kitsu_id": 50779,
     "livechart_id": 13679,
     "mal_id": 64452,
-    "anime-planet_id": "i-think-i-turned-my-childhood-friend-into-a-girl"
+    "anime-planet_id": "i-think-i-turned-my-childhood-friend-into-a-girl",
+    "tvdb_id": 479522
   },
   {
     "type": "SPECIAL",
@@ -351254,7 +351322,8 @@
     "animenewsnetwork_id": 40135,
     "anime-planet_id": "nabe-ni-tama-wo-ukenagara",
     "anisearch_id": 21747,
-    "simkl_id": 3164232
+    "simkl_id": 3164232,
+    "tvdb_id": 479651
   },
   {
     "type": "TV",
@@ -354333,7 +354402,8 @@
     "mal_id": 64419,
     "anisearch_id": 21741,
     "anime-planet_id": "the-fake-alchemist",
-    "kitsu_id": 50854
+    "kitsu_id": 50854,
+    "tvdb_id": 479368
   },
   {
     "type": "MOVIE",
@@ -362460,7 +362530,8 @@
     "mal_id": 31667,
     "anisearch_id": 10850,
     "simkl_id": 668029,
-    "animecountdown_id": 668029
+    "animecountdown_id": 668029,
+    "tvdb_id": 389506
   },
   {
     "type": "TV",
@@ -370987,7 +371058,10 @@
     "animenewsnetwork_id": 4965,
     "anisearch_id": 169,
     "mal_id": 741,
-    "anilist_id": 741
+    "anilist_id": 741,
+    "imdb_id": [
+      "tt2658456"
+    ]
   },
   {
     "type": "MOVIE",
@@ -371646,7 +371720,8 @@
     "anilist_id": 141922,
     "animenewsnetwork_id": 38725,
     "anime-planet_id": "shouzen",
-    "anisearch_id": 21335
+    "anisearch_id": 21335,
+    "tvdb_id": 475616
   },
   {
     "type": "TV",
@@ -375941,7 +376016,8 @@
     "anidb_id": 14300,
     "imdb_id": [
       "tt10567894"
-    ]
+    ],
+    "tvdb_id": 353243
   },
   {
     "type": "SPECIAL",
@@ -376711,7 +376787,8 @@
     "anilist_id": 98790,
     "imdb_id": [
       "tt9597432"
-    ]
+    ],
+    "tvdb_id": 330086
   },
   {
     "type": "SPECIAL",
@@ -403234,7 +403311,10 @@
     "themoviedb_id": {
       "tv": 337456
     },
-    "anidb_id": 20463
+    "anidb_id": 20463,
+    "imdb_id": [
+      "tt51405947"
+    ]
   },
   {
     "type": "TV",
@@ -403916,7 +403996,8 @@
     "anisearch_id": 21839,
     "imdb_id": [
       "tt43646017"
-    ]
+    ],
+    "tvdb_id": 479947
   },
   {
     "type": "SPECIAL",
@@ -403951,7 +404032,8 @@
     "anime-planet_id": "promise-me-the-spotlight",
     "livechart_id": 13728,
     "mal_id": 64573,
-    "anisearch_id": 21842
+    "anisearch_id": 21842,
+    "tvdb_id": 480040
   },
   {
     "type": "TV",
@@ -403980,7 +404062,8 @@
     "anime-planet_id": "tsugumi-project",
     "livechart_id": 13734,
     "mal_id": 64608,
-    "anisearch_id": 21855
+    "anisearch_id": 21855,
+    "tvdb_id": 480189
   },
   {
     "type": "ONA",
@@ -403998,7 +404081,8 @@
     "livechart_id": 13736,
     "mal_id": 64640,
     "simkl_id": 3189158,
-    "anisearch_id": 21858
+    "anisearch_id": 21858,
+    "tvdb_id": 480461
   },
   {
     "type": "TV",
@@ -404011,7 +404095,8 @@
     "anisearch_id": 21861,
     "imdb_id": [
       "tt45162945"
-    ]
+    ],
+    "tvdb_id": 480546
   },
   {
     "type": "TV",
@@ -404022,7 +404107,8 @@
     "anime-planet_id": "kusunokis-flunking-her-high-school-glow-up",
     "livechart_id": 13741,
     "mal_id": 64664,
-    "simkl_id": 3193828
+    "simkl_id": 3193828,
+    "tvdb_id": 480597
   },
   {
     "type": "TV",
@@ -404325,7 +404411,8 @@
     "mal_id": 64892,
     "anisearch_id": 21934,
     "simkl_id": 3234352,
-    "animecountdown_id": 3234352
+    "animecountdown_id": 3234352,
+    "tvdb_id": 481928
   },
   {
     "type": "TV",
@@ -405380,7 +405467,8 @@
     "anime-planet_id": "eat-man-the-over-order",
     "simkl_id": 3246090,
     "animecountdown_id": 3246090,
-    "anisearch_id": 22040
+    "anisearch_id": 22040,
+    "tvdb_id": 482362
   },
   {
     "type": "UNKNOWN",
@@ -405974,7 +406062,8 @@
     "livechart_id": 13830,
     "mal_id": 65080,
     "simkl_id": 3266754,
-    "animenewsnetwork_id": 40588
+    "animenewsnetwork_id": 40588,
+    "tvdb_id": 483171
   },
   {
     "type": "TV",
@@ -406769,7 +406858,8 @@
     "anime-planet_id": "nullmeta",
     "anisearch_id": 22061,
     "simkl_id": 3292150,
-    "animecountdown_id": 3292150
+    "animecountdown_id": 3292150,
+    "tvdb_id": 484002
   },
   {
     "type": "MOVIE",
@@ -407150,7 +407240,8 @@
     "animecountdown_id": 3303676,
     "imdb_id": [
       "tt50156701"
-    ]
+    ],
+    "tvdb_id": 484341
   },
   {
     "type": "OVA",
