@@ -4648,7 +4648,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt0213636"
+    ]
   },
   {
     "type": "OVA",
@@ -12403,7 +12406,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt8993330"
+    ]
   },
   {
     "type": "OVA",
@@ -14674,7 +14680,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt31286085"
+    ]
   },
   {
     "type": "MOVIE",
@@ -17164,7 +17173,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt39308959"
+    ]
   },
   {
     "type": "TV",
@@ -27788,7 +27800,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt5161512"
+    ]
   },
   {
     "type": "TV",
@@ -31405,7 +31420,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt0962742"
+    ]
   },
   {
     "type": "OVA",
@@ -32406,7 +32424,10 @@
     "simkl_id": 41354,
     "themoviedb_id": {
       "tv": 22924
-    }
+    },
+    "imdb_id": [
+      "tt2968732"
+    ]
   },
   {
     "type": "TV",
@@ -32421,7 +32442,10 @@
     "simkl_id": 38905,
     "themoviedb_id": {
       "tv": 236131
-    }
+    },
+    "imdb_id": [
+      "tt39374465"
+    ]
   },
   {
     "type": "TV",
@@ -33310,7 +33334,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt3355356"
+    ]
   },
   {
     "type": "TV",
@@ -33691,7 +33718,10 @@
     "mal_id": 7106,
     "simkl_id": 36401,
     "animenewsnetwork_id": 1432,
-    "tvdb_id": 372141
+    "tvdb_id": 372141,
+    "imdb_id": [
+      "tt1430737"
+    ]
   },
   {
     "type": "TV",
@@ -35520,7 +35550,10 @@
     "kitsu_id": 4114,
     "livechart_id": 12781,
     "mal_id": 5473,
-    "simkl_id": 39865
+    "simkl_id": 39865,
+    "imdb_id": [
+      "tt43133801"
+    ]
   },
   {
     "type": "TV",
@@ -41794,7 +41827,10 @@
     "anisearch_id": 1107,
     "kitsu_id": 5882,
     "mal_id": 9811,
-    "simkl_id": 41642
+    "simkl_id": 41642,
+    "imdb_id": [
+      "tt31804244"
+    ]
   },
   {
     "type": "TV",
@@ -47217,7 +47253,10 @@
     "simkl_id": 38558,
     "themoviedb_id": {
       "tv": 3619
-    }
+    },
+    "imdb_id": [
+      "tt19855768"
+    ]
   },
   {
     "type": "TV",
@@ -47483,7 +47522,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt45207877"
+    ]
   },
   {
     "anidb_id": 2616
@@ -49060,7 +49102,10 @@
     "kitsu_id": 1857,
     "livechart_id": 7618,
     "mal_id": 2058,
-    "simkl_id": 38886
+    "simkl_id": 38886,
+    "imdb_id": [
+      "tt4695214"
+    ]
   },
   {
     "type": "OVA",
@@ -53593,7 +53638,10 @@
     "anime-planet_id": "gokiburi-chan",
     "anisearch_id": 2460,
     "mal_id": 40299,
-    "simkl_id": 1571617
+    "simkl_id": 1571617,
+    "imdb_id": [
+      "tt39390239"
+    ]
   },
   {
     "type": "TV",
@@ -53950,7 +53998,10 @@
     "themoviedb_id": {
       "tv": 231439
     },
-    "tvdb_id": 358236
+    "tvdb_id": 358236,
+    "imdb_id": [
+      "tt31472308"
+    ]
   },
   {
     "type": "TV",
@@ -54119,7 +54170,10 @@
     "kitsu_id": 9337,
     "livechart_id": 11745,
     "mal_id": 20081,
-    "simkl_id": 41224
+    "simkl_id": 41224,
+    "imdb_id": [
+      "tt1614692"
+    ]
   },
   {
     "type": "TV",
@@ -57762,7 +57816,10 @@
     "themoviedb_id": {
       "tv": 20664
     },
-    "tvdb_id": 412144
+    "tvdb_id": 412144,
+    "imdb_id": [
+      "tt31144358"
+    ]
   },
   {
     "type": "TV",
@@ -58167,7 +58224,10 @@
     "themoviedb_id": {
       "tv": 9570
     },
-    "tvdb_id": 270861
+    "tvdb_id": 270861,
+    "imdb_id": [
+      "tt37435551"
+    ]
   },
   {
     "type": "MOVIE",
@@ -58947,7 +59007,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt39306809"
+    ]
   },
   {
     "anidb_id": 3455
@@ -60113,7 +60176,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt31249361"
+    ]
   },
   {
     "type": "OVA",
@@ -60348,7 +60414,10 @@
     "anisearch_id": 1905,
     "kitsu_id": 2470,
     "mal_id": 2708,
-    "simkl_id": 1571647
+    "simkl_id": 1571647,
+    "imdb_id": [
+      "tt14742086"
+    ]
   },
   {
     "type": "OVA",
@@ -60749,7 +60818,10 @@
     "simkl_id": 38340,
     "themoviedb_id": {
       "tv": 45526
-    }
+    },
+    "imdb_id": [
+      "tt3369614"
+    ]
   },
   {
     "type": "MOVIE",
@@ -62921,7 +62993,10 @@
     "kitsu_id": 3457,
     "livechart_id": 8260,
     "mal_id": 4086,
-    "simkl_id": 38767
+    "simkl_id": 38767,
+    "imdb_id": [
+      "tt0106075"
+    ]
   },
   {
     "type": "MOVIE",
@@ -63548,7 +63623,10 @@
     "livechart_id": 12579,
     "mal_id": 2749,
     "simkl_id": 40782,
-    "tvdb_id": 375358
+    "tvdb_id": 375358,
+    "imdb_id": [
+      "tt3897812"
+    ]
   },
   {
     "type": "TV",
@@ -63564,7 +63642,10 @@
     "simkl_id": 39345,
     "themoviedb_id": {
       "tv": 152487
-    }
+    },
+    "imdb_id": [
+      "tt21598724"
+    ]
   },
   {
     "type": "OVA",
@@ -65490,7 +65571,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt35511862"
+    ]
   },
   {
     "type": "OVA",
@@ -65914,7 +65998,10 @@
     "themoviedb_id": {
       "tv": 20345
     },
-    "tvdb_id": 292112
+    "tvdb_id": 292112,
+    "imdb_id": [
+      "tt3487490"
+    ]
   },
   {
     "type": "TV",
@@ -69379,7 +69466,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt37263449"
+    ]
   },
   {
     "type": "TV",
@@ -70005,6 +70095,7 @@
     "anime-planet_id": "demon-prince-enma",
     "anisearch_id": 3625,
     "imdb_id": [
+      "tt8023846",
       "tt1348985"
     ],
     "kitsu_id": 1396,
@@ -71666,7 +71757,10 @@
     "kitsu_id": 9531,
     "mal_id": 24121,
     "simkl_id": 726341,
-    "animenewsnetwork_id": 15525
+    "animenewsnetwork_id": 15525,
+    "imdb_id": [
+      "tt2319361"
+    ]
   },
   {
     "type": "OVA",
@@ -73414,7 +73508,10 @@
     "simkl_id": 1571713,
     "themoviedb_id": {
       "tv": 17118
-    }
+    },
+    "imdb_id": [
+      "tt38501460"
+    ]
   },
   {
     "type": "TV",
@@ -73428,7 +73525,10 @@
     "livechart_id": 8578,
     "mal_id": 5088,
     "simkl_id": 37327,
-    "tvdb_id": 442569
+    "tvdb_id": 442569,
+    "imdb_id": [
+      "tt28485262"
+    ]
   },
   {
     "type": "TV",
@@ -73541,7 +73641,8 @@
     ],
     "themoviedb_id": {
       "tv": 201973
-    }
+    },
+    "tvdb_id": 433853
   },
   {
     "type": "TV",
@@ -73644,7 +73745,10 @@
     "tvdb_id": 429260,
     "themoviedb_id": {
       "tv": 211524
-    }
+    },
+    "imdb_id": [
+      "tt16298980"
+    ]
   },
   {
     "type": "TV",
@@ -73944,7 +74048,10 @@
     "simkl_id": 39806,
     "themoviedb_id": {
       "tv": 42923
-    }
+    },
+    "imdb_id": [
+      "tt1132211"
+    ]
   },
   {
     "type": "OVA",
@@ -74159,7 +74266,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt3622262"
+    ]
   },
   {
     "type": "OVA",
@@ -74503,7 +74613,8 @@
     "simkl_id": 48800,
     "imdb_id": [
       "tt19853776"
-    ]
+    ],
+    "tvdb_id": 442970
   },
   {
     "type": "MOVIE",
@@ -75237,7 +75348,10 @@
     "kitsu_id": 5508,
     "livechart_id": 7903,
     "mal_id": 8842,
-    "simkl_id": 36934
+    "simkl_id": 36934,
+    "imdb_id": [
+      "tt13451146"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -76706,7 +76820,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt1978828"
+    ]
   },
   {
     "type": "TV",
@@ -82651,7 +82768,10 @@
     "tvdb_id": 293747,
     "themoviedb_id": {
       "tv": 101503
-    }
+    },
+    "imdb_id": [
+      "tt33508255"
+    ]
   },
   {
     "type": "TV",
@@ -83598,7 +83718,10 @@
     "anisearch_id": 4519,
     "kitsu_id": 9008,
     "mal_id": 20025,
-    "simkl_id": 36982
+    "simkl_id": 36982,
+    "imdb_id": [
+      "tt30810896"
+    ]
   },
   {
     "type": "TV",
@@ -83957,7 +84080,10 @@
     "anisearch_id": 4558,
     "kitsu_id": 5903,
     "mal_id": 9856,
-    "simkl_id": 38337
+    "simkl_id": 38337,
+    "imdb_id": [
+      "tt31500203"
+    ]
   },
   {
     "type": "TV",
@@ -87100,7 +87226,10 @@
     "themoviedb_id": {
       "tv": 16674
     },
-    "tvdb_id": 301836
+    "tvdb_id": 301836,
+    "imdb_id": [
+      "tt31314197"
+    ]
   },
   {
     "type": "TV",
@@ -87359,7 +87488,10 @@
     "livechart_id": 8586,
     "mal_id": 5938,
     "simkl_id": 1571835,
-    "animenewsnetwork_id": 9600
+    "animenewsnetwork_id": 9600,
+    "imdb_id": [
+      "tt39389144"
+    ]
   },
   {
     "type": "TV",
@@ -89647,7 +89779,10 @@
     "themoviedb_id": {
       "tv": 132359
     },
-    "tvdb_id": 341507
+    "tvdb_id": 341507,
+    "imdb_id": [
+      "tt46655834"
+    ]
   },
   {
     "type": "MOVIE",
@@ -92829,7 +92964,8 @@
     ],
     "themoviedb_id": {
       "tv": 100536
-    }
+    },
+    "tvdb_id": 449869
   },
   {
     "type": "TV",
@@ -99313,7 +99449,10 @@
     "simkl_id": 40082,
     "themoviedb_id": {
       "tv": 30035
-    }
+    },
+    "imdb_id": [
+      "tt3887656"
+    ]
   },
   {
     "type": "OVA",
@@ -100532,7 +100671,8 @@
       "movie": [
         388866
       ]
-    }
+    },
+    "animenewsnetwork_id": 41608
   },
   {
     "type": "MOVIE",
@@ -101351,7 +101491,10 @@
     "anisearch_id": 9063,
     "kitsu_id": 9043,
     "mal_id": 19999,
-    "simkl_id": 37415
+    "simkl_id": 37415,
+    "imdb_id": [
+      "tt1029249"
+    ]
   },
   {
     "type": "MOVIE",
@@ -109294,7 +109437,10 @@
     "anime-planet_id": "suteki-sakura-mama",
     "anisearch_id": 3078,
     "mal_id": 57591,
-    "simkl_id": 872885
+    "simkl_id": 872885,
+    "imdb_id": [
+      "tt31389753"
+    ]
   },
   {
     "type": "TV",
@@ -111367,7 +111513,10 @@
     "mal_id": 9163,
     "simkl_id": 38983,
     "themoviedb_id": {
-      "tv": 46348
+      "tv": 46348,
+      "movie": [
+        663241
+      ]
     },
     "tvdb_id": 82380,
     "season": {
@@ -111985,7 +112134,10 @@
     "anisearch_id": 6382,
     "kitsu_id": 9565,
     "mal_id": 21483,
-    "simkl_id": 613371
+    "simkl_id": 613371,
+    "imdb_id": [
+      "tt3633206"
+    ]
   },
   {
     "type": "TV",
@@ -114260,7 +114412,8 @@
     "anisearch_id": 7061,
     "kitsu_id": 9845,
     "mal_id": 22457,
-    "simkl_id": 1572321
+    "simkl_id": 1572321,
+    "animenewsnetwork_id": 41665
   },
   {
     "type": "OVA",
@@ -123126,7 +123279,8 @@
     "animecountdown_id": 1572403,
     "anisearch_id": 7176,
     "kitsu_id": 11514,
-    "simkl_id": 1572403
+    "simkl_id": 1572403,
+    "mal_id": 65549
   },
   {
     "type": "OVA",
@@ -130253,7 +130407,10 @@
     "themoviedb_id": {
       "tv": 71778
     },
-    "tvdb_id": 300986
+    "tvdb_id": 300986,
+    "imdb_id": [
+      "tt50107356"
+    ]
   },
   {
     "type": "OVA",
@@ -132563,7 +132720,8 @@
     "anisearch_id": 7813,
     "kitsu_id": 9743,
     "mal_id": 19533,
-    "simkl_id": 1525687
+    "simkl_id": 1525687,
+    "animenewsnetwork_id": 41451
   },
   {
     "type": "OVA",
@@ -132888,7 +133046,7 @@
     }
   },
   {
-    "type": "SPECIAL",
+    "type": "TV",
     "anidb_id": 9200,
     "animecountdown_id": 36358,
     "anisearch_id": 13065,
@@ -135986,7 +136144,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt39673753"
+    ]
   },
   {
     "type": "TV",
@@ -139546,7 +139707,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt37499258"
+    ]
   },
   {
     "type": "MOVIE",
@@ -140624,7 +140788,10 @@
     "themoviedb_id": {
       "tv": 56079
     },
-    "tvdb_id": 271558
+    "tvdb_id": 271558,
+    "imdb_id": [
+      "tt1414421"
+    ]
   },
   {
     "type": "TV",
@@ -143518,7 +143685,7 @@
     "anilist_id": 20371,
     "animecountdown_id": 46030,
     "animenewsnetwork_id": 14912,
-    "anime-planet_id": "sekai-ichi-hatsukoi-yokozawa-takafumi-no-baai",
+    "anime-planet_id": "sekai-ichi-hatsukoi-worlds-greatest-first-love-the-case-of-takafumi-yokozawa",
     "anisearch_id": 9074,
     "imdb_id": [
       "tt1907374"
@@ -148947,7 +149114,10 @@
     "tvdb_id": 280612,
     "themoviedb_id": {
       "tv": 208466
-    }
+    },
+    "imdb_id": [
+      "tt37405763"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -156996,7 +157166,7 @@
     }
   },
   {
-    "type": "SPECIAL",
+    "type": "TV",
     "anidb_id": 10954,
     "animecountdown_id": 441824,
     "imdb_id": [
@@ -157664,7 +157834,7 @@
     "simkl_id": 487286
   },
   {
-    "type": "SPECIAL",
+    "type": "TV",
     "anidb_id": 10989,
     "animecountdown_id": 464182,
     "anisearch_id": 10227,
@@ -158549,7 +158719,10 @@
     "themoviedb_id": {
       "tv": 197513
     },
-    "tvdb_id": 297997
+    "tvdb_id": 297997,
+    "imdb_id": [
+      "tt37844427"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -164460,7 +164633,7 @@
     }
   },
   {
-    "type": "SPECIAL",
+    "type": "TV",
     "anidb_id": 11483,
     "animecountdown_id": 515916,
     "anisearch_id": 11561,
@@ -164468,7 +164641,7 @@
     "animenewsnetwork_id": 17527
   },
   {
-    "type": "SPECIAL",
+    "type": "TV",
     "anidb_id": 11484,
     "animecountdown_id": 515918,
     "anisearch_id": 11139,
@@ -167891,7 +168064,10 @@
     "kitsu_id": 10853,
     "livechart_id": 1434,
     "mal_id": 30291,
-    "simkl_id": 532108
+    "simkl_id": 532108,
+    "imdb_id": [
+      "tt39374801"
+    ]
   },
   {
     "type": "MOVIE",
@@ -169621,7 +169797,10 @@
     "anisearch_id": 11342,
     "kitsu_id": 11259,
     "mal_id": 31054,
-    "simkl_id": 543762
+    "simkl_id": 543762,
+    "imdb_id": [
+      "tt34258202"
+    ]
   },
   {
     "type": "MOVIE",
@@ -171066,7 +171245,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt31859969"
+    ]
   },
   {
     "type": "OVA",
@@ -174676,7 +174858,8 @@
       "tmdb": 8
     },
     "animecountdown_id": 589251,
-    "simkl_id": 589251
+    "simkl_id": 589251,
+    "animenewsnetwork_id": 41422
   },
   {
     "type": "TV",
@@ -176224,7 +176407,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt37848855"
+    ]
   },
   {
     "type": "TV",
@@ -176529,7 +176715,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt30218526"
+    ]
   },
   {
     "type": "TV",
@@ -185619,7 +185808,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt41099287"
+    ]
   },
   {
     "type": "ONA",
@@ -191970,7 +192162,10 @@
     "tvdb_id": 335315,
     "themoviedb_id": {
       "tv": 90579
-    }
+    },
+    "imdb_id": [
+      "tt32315757"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -194188,7 +194383,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt34867723"
+    ]
   },
   {
     "type": "ONA",
@@ -198832,7 +199030,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt31390838"
+    ]
   },
   {
     "type": "TV",
@@ -205302,7 +205503,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt42845597"
+    ]
   },
   {
     "anidb_id": 14340
@@ -205903,7 +206107,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt31797950"
+    ]
   },
   {
     "type": "TV",
@@ -209141,7 +209348,7 @@
     }
   },
   {
-    "type": "SPECIAL",
+    "type": "TV",
     "anidb_id": 14578,
     "animecountdown_id": 1003791,
     "anisearch_id": 14073,
@@ -210597,7 +210804,10 @@
       "movie": [
         593054
       ]
-    }
+    },
+    "imdb_id": [
+      "tt39331253"
+    ]
   },
   {
     "type": "MOVIE",
@@ -226872,7 +227082,10 @@
     "animecountdown_id": 1573461,
     "anisearch_id": 19843,
     "mal_id": 53218,
-    "simkl_id": 1573461
+    "simkl_id": 1573461,
+    "imdb_id": [
+      "tt28196886"
+    ]
   },
   {
     "type": "ONA",
@@ -229960,7 +230173,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt38487606"
+    ]
   },
   {
     "type": "TV",
@@ -233382,7 +233598,10 @@
     "animenewsnetwork_id": 24459,
     "themoviedb_id": {
       "tv": 202440
-    }
+    },
+    "imdb_id": [
+      "tt39390043"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -234021,7 +234240,10 @@
     "tvdb_id": 431373,
     "themoviedb_id": {
       "tv": 133306
-    }
+    },
+    "imdb_id": [
+      "tt33022396"
+    ]
   },
   {
     "type": "OVA",
@@ -234763,7 +234985,8 @@
     "animecountdown_id": 2341846,
     "anime-planet_id": "pleasant-goat-and-big-big-wolf-rescue-across-time",
     "mal_id": 44000,
-    "simkl_id": 2341846
+    "simkl_id": 2341846,
+    "tvdb_id": 385600
   },
   {
     "type": "TV",
@@ -236880,7 +237103,8 @@
     },
     "imdb_id": [
       "tt10075380"
-    ]
+    ],
+    "kitsu_id": 51250
   },
   {
     "type": "ONA",
@@ -239702,7 +239926,10 @@
     "tvdb_id": 412049,
     "themoviedb_id": {
       "tv": 137809
-    }
+    },
+    "imdb_id": [
+      "tt42728298"
+    ]
   },
   {
     "type": "TV",
@@ -249717,7 +249944,10 @@
     "themoviedb_id": {
       "tv": 214899
     },
-    "tvdb_id": 427465
+    "tvdb_id": 427465,
+    "imdb_id": [
+      "tt27381457"
+    ]
   },
   {
     "type": "OVA",
@@ -254557,7 +254787,10 @@
     "tvdb_id": 435306,
     "themoviedb_id": {
       "tv": 227218
-    }
+    },
+    "imdb_id": [
+      "tt43751380"
+    ]
   },
   {
     "type": "ONA",
@@ -262899,7 +263132,7 @@
     "anidb_id": 18626,
     "anilist_id": 187361,
     "animecountdown_id": 2463868,
-    "anime-planet_id": "garena-free-fire",
+    "anime-planet_id": "free-fire-daybreak",
     "anisearch_id": 19301,
     "livechart_id": 12657,
     "mal_id": 58849,
@@ -263149,7 +263382,7 @@
     "anidb_id": 18644,
     "anilist_id": 177636,
     "animecountdown_id": 2468454,
-    "anime-planet_id": "ninja-skooler-pilot-film",
+    "anime-planet_id": "ninja-skooler",
     "anisearch_id": 19299,
     "kitsu_id": 48879,
     "livechart_id": 12667,
@@ -264760,7 +264993,10 @@
     "livechart_id": 12747,
     "mal_id": 59235,
     "simkl_id": 2510240,
-    "animenewsnetwork_id": 32909
+    "animenewsnetwork_id": 32909,
+    "imdb_id": [
+      "tt53578750"
+    ]
   },
   {
     "type": "TV",
@@ -264806,7 +265042,10 @@
     "livechart_id": 12750,
     "mal_id": 59266,
     "simkl_id": 2512648,
-    "tvdb_id": 452090
+    "tvdb_id": 452090,
+    "imdb_id": [
+      "tt52447452"
+    ]
   },
   {
     "type": "TV",
@@ -267239,7 +267478,8 @@
     "anisearch_id": 19642,
     "kitsu_id": 49223,
     "mal_id": 59150,
-    "simkl_id": 2601800
+    "simkl_id": 2601800,
+    "livechart_id": 13973
   },
   {
     "type": "ONA",
@@ -267677,7 +267917,10 @@
       "tvdb": 1,
       "tmdb": 1
     },
-    "animenewsnetwork_id": 33789
+    "animenewsnetwork_id": 33789,
+    "imdb_id": [
+      "tt48461763"
+    ]
   },
   {
     "type": "TV",
@@ -267960,7 +268203,8 @@
       "movie": [
         1695893
       ]
-    }
+    },
+    "kitsu_id": 51226
   },
   {
     "type": "MOVIE",
@@ -270002,7 +270246,10 @@
       "tvdb": 1,
       "tmdb": 1
     },
-    "animenewsnetwork_id": 34281
+    "animenewsnetwork_id": 34281,
+    "imdb_id": [
+      "tt53582859"
+    ]
   },
   {
     "type": "ONA",
@@ -271071,7 +271318,8 @@
     "animenewsnetwork_id": 34917,
     "imdb_id": [
       "tt45120312"
-    ]
+    ],
+    "kitsu_id": 51217
   },
   {
     "type": "TV",
@@ -271437,7 +271685,10 @@
     "mal_id": 61199,
     "simkl_id": 2734538,
     "animenewsnetwork_id": 35369,
-    "tvdb_id": 461964
+    "tvdb_id": 461964,
+    "imdb_id": [
+      "tt53578641"
+    ]
   },
   {
     "type": "ONA",
@@ -271510,7 +271761,8 @@
     "anisearch_id": 21008,
     "livechart_id": 12935,
     "mal_id": 60348,
-    "simkl_id": 2735128
+    "simkl_id": 2735128,
+    "kitsu_id": 51206
   },
   {
     "type": "ONA",
@@ -271795,7 +272047,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt43652699"
+    ]
   },
   {
     "type": "TV",
@@ -272439,7 +272694,10 @@
       "tvdb": 1,
       "tmdb": 1
     },
-    "anisearch_id": 20979
+    "anisearch_id": 20979,
+    "imdb_id": [
+      "tt53582342"
+    ]
   },
   {
     "type": "ONA",
@@ -273320,7 +273578,11 @@
       "tvdb": 1,
       "tmdb": 1
     },
-    "anisearch_id": 20648
+    "anisearch_id": 20648,
+    "kitsu_id": 51215,
+    "imdb_id": [
+      "tt43691446"
+    ]
   },
   {
     "type": "TV",
@@ -273783,7 +274045,10 @@
     "kitsu_id": 49989,
     "mal_id": 61847,
     "simkl_id": 2819256,
-    "tvdb_id": 464850
+    "tvdb_id": 464850,
+    "imdb_id": [
+      "tt43588045"
+    ]
   },
   {
     "type": "ONA",
@@ -275351,7 +275616,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt39277933"
+    ]
   },
   {
     "type": "TV",
@@ -276104,7 +276372,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt48980289"
+    ]
   },
   {
     "type": "TV",
@@ -276733,7 +277004,8 @@
     ],
     "themoviedb_id": {
       "tv": 324599
-    }
+    },
+    "kitsu_id": 51225
   },
   {
     "type": "TV",
@@ -277928,7 +278200,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt48276204"
+    ]
   },
   {
     "type": "MOVIE",
@@ -278174,7 +278449,8 @@
     "anisearch_id": 21052,
     "livechart_id": 13409,
     "mal_id": 63038,
-    "simkl_id": 2950424
+    "simkl_id": 2950424,
+    "kitsu_id": 51202
   },
   {
     "type": "SPECIAL",
@@ -278980,7 +279256,11 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt49320202"
+    ],
+    "kitsu_id": 51201
   },
   {
     "type": "TV",
@@ -279096,7 +279376,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt53311821"
+    ]
   },
   {
     "type": "TV",
@@ -279294,7 +279577,7 @@
     }
   },
   {
-    "type": "TV",
+    "type": "ONA",
     "anidb_id": 19839,
     "anilist_id": 206798,
     "anime-planet_id": "doukyoshiteiru-kensei-no-onna-shishou-ga-kawaisugite-mainichi-shiawase-desu",
@@ -279311,7 +279594,11 @@
     },
     "animecountdown_id": 2995880,
     "animenewsnetwork_id": 40443,
-    "simkl_id": 2995880
+    "simkl_id": 2995880,
+    "imdb_id": [
+      "tt48884174"
+    ],
+    "kitsu_id": 51205
   },
   {
     "type": "ONA",
@@ -279817,7 +280104,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt52456239"
+    ]
   },
   {
     "type": "TV",
@@ -279859,7 +280149,11 @@
       "tvdb": 1,
       "tmdb": 1
     },
-    "anisearch_id": 21227
+    "anisearch_id": 21227,
+    "imdb_id": [
+      "tt43691483"
+    ],
+    "kitsu_id": 51207
   },
   {
     "type": "TV",
@@ -279995,7 +280289,10 @@
     "livechart_id": 13521,
     "anilist_id": 207692,
     "animecountdown_id": 3019298,
-    "simkl_id": 3019298
+    "simkl_id": 3019298,
+    "imdb_id": [
+      "tt53193662"
+    ]
   },
   {
     "type": "ONA",
@@ -280466,7 +280763,10 @@
     "kitsu_id": 50609,
     "livechart_id": 13547,
     "mal_id": 63706,
-    "simkl_id": 3046170
+    "simkl_id": 3046170,
+    "imdb_id": [
+      "tt48279319"
+    ]
   },
   {
     "type": "TV",
@@ -280696,7 +280996,11 @@
     "themoviedb_id": {
       "tv": 317269
     },
-    "tvdb_id": 475721
+    "tvdb_id": 475721,
+    "kitsu_id": 51223,
+    "imdb_id": [
+      "tt43691476"
+    ]
   },
   {
     "type": "TV",
@@ -280892,7 +281196,10 @@
     "simkl_id": 3064462,
     "themoviedb_id": {
       "tv": 336994
-    }
+    },
+    "imdb_id": [
+      "tt48281893"
+    ]
   },
   {
     "type": "TV",
@@ -281132,7 +281439,10 @@
     "animecountdown_id": 3084750,
     "animenewsnetwork_id": 39034,
     "anime-planet_id": "witch-and-mercenary",
-    "simkl_id": 3084750
+    "simkl_id": 3084750,
+    "imdb_id": [
+      "tt46024118"
+    ]
   },
   {
     "type": "ONA",
@@ -281198,7 +281508,11 @@
     "animecountdown_id": 3087356,
     "anime-planet_id": "pen-to-wappa-to-jijitsu-kon",
     "anisearch_id": 21486,
-    "simkl_id": 3087356
+    "simkl_id": 3087356,
+    "kitsu_id": 51231,
+    "imdb_id": [
+      "tt48268779"
+    ]
   },
   {
     "type": "MOVIE",
@@ -281231,7 +281545,10 @@
     "anime-planet_id": "the-diary-of-a-middle-aged-teachers-carefree-life-in-another-world",
     "anisearch_id": 21488,
     "kitsu_id": 50682,
-    "simkl_id": 3092734
+    "simkl_id": 3092734,
+    "imdb_id": [
+      "tt48280888"
+    ]
   },
   {
     "type": "TV",
@@ -281793,7 +282110,10 @@
     "animecountdown_id": 3149116,
     "animenewsnetwork_id": 39910,
     "anime-planet_id": "the-greatest-magicmasters-retirement-plan",
-    "simkl_id": 3149116
+    "simkl_id": 3149116,
+    "imdb_id": [
+      "tt48883525"
+    ]
   },
   {
     "type": "TV",
@@ -282083,7 +282403,8 @@
     "themoviedb_id": {
       "tv": 337733
     },
-    "tvdb_id": 479650
+    "tvdb_id": 479650,
+    "kitsu_id": 51236
   },
   {
     "type": "TV",
@@ -282197,7 +282518,10 @@
     "themoviedb_id": {
       "tv": 326629
     },
-    "tvdb_id": 479765
+    "tvdb_id": 479765,
+    "imdb_id": [
+      "tt49563023"
+    ]
   },
   {
     "type": "TV",
@@ -282318,7 +282642,10 @@
     "kitsu_id": 50853,
     "livechart_id": 13709,
     "anisearch_id": 21769,
-    "tvdb_id": 479854
+    "tvdb_id": 479854,
+    "imdb_id": [
+      "tt53363703"
+    ]
   },
   {
     "type": "ONA",
@@ -283335,7 +283662,11 @@
     "livechart_id": 11089,
     "mal_id": 50208,
     "simkl_id": 1923525,
-    "anilist_id": 141136
+    "anilist_id": 141136,
+    "tvdb_id": 416764,
+    "imdb_id": [
+      "tt33055348"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -286526,7 +286857,9 @@
     "kitsu_id": 14133,
     "livechart_id": 8045,
     "mal_id": 36666,
-    "anidb_id": 16662
+    "anidb_id": 16662,
+    "animecountdown_id": 3369052,
+    "simkl_id": 3369052
   },
   {
     "type": "TV",
@@ -287478,7 +287811,8 @@
     },
     "themoviedb_id": {
       "tv": 62110
-    }
+    },
+    "animenewsnetwork_id": 41633
   },
   {
     "type": "MOVIE",
@@ -289624,7 +289958,8 @@
     },
     "themoviedb_id": {
       "tv": 34072
-    }
+    },
+    "anilist_id": 220670
   },
   {
     "type": "OVA",
@@ -290676,7 +291011,9 @@
     },
     "imdb_id": [
       "tt36808553"
-    ]
+    ],
+    "animecountdown_id": 3357068,
+    "simkl_id": 3357068
   },
   {
     "type": "MOVIE",
@@ -292232,7 +292569,9 @@
     "type": "TV",
     "anilist_id": 138985,
     "animenewsnetwork_id": 20488,
-    "kitsu_id": 10952
+    "kitsu_id": 10952,
+    "animecountdown_id": 3366416,
+    "simkl_id": 3366416
   },
   {
     "type": "ONA",
@@ -295713,7 +296052,8 @@
   },
   {
     "type": "OVA",
-    "mal_id": 52549
+    "mal_id": 52549,
+    "anilist_id": 220742
   },
   {
     "type": "MOVIE",
@@ -298802,7 +299142,8 @@
     "type": "OVA",
     "anisearch_id": 8233,
     "mal_id": 16914,
-    "anilist_id": 16914
+    "anilist_id": 16914,
+    "animenewsnetwork_id": 41418
   },
   {
     "type": "ONA",
@@ -302330,7 +302671,10 @@
     "livechart_id": 13137,
     "simkl_id": 2751800,
     "anime-planet_id": "date-a-live-f-last-date",
-    "animecountdown_id": 2751800
+    "animecountdown_id": 2751800,
+    "imdb_id": [
+      "tt53578873"
+    ]
   },
   {
     "type": "OVA",
@@ -302871,7 +303215,7 @@
     "type": "ONA",
     "anilist_id": 203275,
     "animenewsnetwork_id": 38097,
-    "anime-planet_id": "demons-crest",
+    "anime-planet_id": "devils-crest",
     "mal_id": 63045,
     "livechart_id": 13412,
     "simkl_id": 2953770,
@@ -303223,7 +303567,8 @@
     "mal_id": 62945,
     "animecountdown_id": 2747926,
     "anime-planet_id": "di-yi-xulie-2",
-    "simkl_id": 2747926
+    "simkl_id": 2747926,
+    "kitsu_id": 51234
   },
   {
     "type": "SPECIAL",
@@ -306569,7 +306914,8 @@
     "type": "OVA",
     "anisearch_id": 5126,
     "mal_id": 5546,
-    "anilist_id": 5546
+    "anilist_id": 5546,
+    "animenewsnetwork_id": 41330
   },
   {
     "type": "OVA",
@@ -306750,7 +307096,7 @@
     "mal_id": 47585
   },
   {
-    "type": "UNKNOWN",
+    "type": "SPECIAL",
     "mal_id": 63893
   },
   {
@@ -309407,7 +309753,8 @@
     },
     "imdb_id": [
       "tt32208816"
-    ]
+    ],
+    "livechart_id": 13953
   },
   {
     "type": "OVA",
@@ -310249,7 +310596,8 @@
     "anisearch_id": 13641,
     "kitsu_id": 10701,
     "livechart_id": 8930,
-    "mal_id": 30173
+    "mal_id": 30173,
+    "animenewsnetwork_id": 41635
   },
   {
     "type": "MOVIE",
@@ -310832,7 +311180,8 @@
   },
   {
     "type": "SPECIAL",
-    "mal_id": 62572
+    "mal_id": 62572,
+    "kitsu_id": 51240
   },
   {
     "type": "ONA",
@@ -313827,7 +314176,8 @@
     "type": "SPECIAL",
     "mal_id": 63598,
     "anilist_id": 219063,
-    "livechart_id": 13424
+    "livechart_id": 13424,
+    "kitsu_id": 51216
   },
   {
     "type": "MOVIE",
@@ -313978,7 +314328,8 @@
   {
     "type": "ONA",
     "animenewsnetwork_id": 38222,
-    "mal_id": 63561
+    "mal_id": 63561,
+    "livechart_id": 13981
   },
   {
     "type": "SPECIAL",
@@ -319111,7 +319462,14 @@
     "anisearch_id": 7259,
     "kitsu_id": 6453,
     "livechart_id": 3954,
-    "mal_id": 11077
+    "mal_id": 11077,
+    "tvdb_id": 312559,
+    "season": {
+      "tvdb": 1
+    },
+    "themoviedb_id": {
+      "tv": 68103
+    }
   },
   {
     "type": "SPECIAL",
@@ -319194,11 +319552,13 @@
   },
   {
     "type": "MOVIE",
-    "anilist_id": 153773
+    "anilist_id": 153773,
+    "mal_id": 65656
   },
   {
     "type": "MOVIE",
-    "anilist_id": 153774
+    "anilist_id": 153774,
+    "mal_id": 65646
   },
   {
     "type": "MOVIE",
@@ -319834,9 +320194,11 @@
     "mal_id": 20391
   },
   {
-    "type": "UNKNOWN",
+    "type": "ONA",
     "mal_id": 63960,
-    "anilist_id": 220167
+    "anilist_id": 220167,
+    "animecountdown_id": 3347278,
+    "simkl_id": 3347278
   },
   {
     "type": "SPECIAL",
@@ -321058,7 +321420,10 @@
       "tmdb": 1
     },
     "anime-planet_id": "go-with-the-clouds-north-by-northwest",
-    "kitsu_id": 51124
+    "kitsu_id": 51124,
+    "imdb_id": [
+      "tt48974342"
+    ]
   },
   {
     "type": "TV",
@@ -322788,7 +323153,8 @@
     "type": "ONA",
     "anilist_id": 205907,
     "anime-planet_id": "huo-wang",
-    "mal_id": 59637
+    "mal_id": 59637,
+    "kitsu_id": 51263
   },
   {
     "type": "TV",
@@ -323291,7 +323657,10 @@
     "mal_id": 48770,
     "themoviedb_id": {
       "tv": 196934
-    }
+    },
+    "imdb_id": [
+      "tt36694247"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -326294,7 +326663,8 @@
     "anime-planet_id": "iya-na-kao-sarenagara-opantsu-misete-moraitai-ver-30",
     "kitsu_id": 46942,
     "livechart_id": 13606,
-    "mal_id": 55629
+    "mal_id": 55629,
+    "animenewsnetwork_id": 41612
   },
   {
     "type": "TV",
@@ -326826,7 +327196,7 @@
     "anilist_id": 213518
   },
   {
-    "type": "ONA",
+    "type": "MOVIE",
     "anime-planet_id": "the-swords-the-13th-sword",
     "mal_id": 62729
   },
@@ -326948,7 +327318,8 @@
     ],
     "themoviedb_id": {
       "tv": 211134
-    }
+    },
+    "kitsu_id": 51244
   },
   {
     "type": "TV",
@@ -327180,12 +327551,14 @@
   {
     "type": "ONA",
     "kitsu_id": 48260,
-    "mal_id": 47838
+    "mal_id": 47838,
+    "anidb_id": 20613
   },
   {
     "type": "TV",
     "kitsu_id": 48705,
-    "mal_id": 57952
+    "mal_id": 57952,
+    "anidb_id": 20614
   },
   {
     "type": "SPECIAL",
@@ -328082,7 +328455,7 @@
   {
     "type": "ONA",
     "anilist_id": 210482,
-    "anime-planet_id": "jojos-bizarre-adventure-steel-ball-run-2nd-stage",
+    "anime-planet_id": "jojos-bizarre-adventure-steel-ball-run-2nd-and-3rd-stage",
     "mal_id": 63825
   },
   {
@@ -328374,7 +328747,7 @@
     "mal_id": 62308
   },
   {
-    "type": "SPECIAL",
+    "type": "UNKNOWN",
     "mal_id": 61739
   },
   {
@@ -330125,7 +330498,11 @@
     "themoviedb_id": {
       "tv": 329098
     },
-    "tvdb_id": 466600
+    "tvdb_id": 466600,
+    "kitsu_id": 51220,
+    "imdb_id": [
+      "tt43691480"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -335603,7 +335980,8 @@
     "anime-planet_id": "kodomo-no-jikan-rins-classroom-diary",
     "anisearch_id": 6954,
     "kitsu_id": 3783,
-    "mal_id": 4786
+    "mal_id": 4786,
+    "animenewsnetwork_id": 41614
   },
   {
     "type": "SPECIAL",
@@ -335886,7 +336264,8 @@
     "type": "OVA",
     "anisearch_id": 8668,
     "mal_id": 18655,
-    "anilist_id": 18655
+    "anilist_id": 18655,
+    "animenewsnetwork_id": 41286
   },
   {
     "type": "OVA",
@@ -340462,11 +340841,13 @@
   {
     "type": "ONA",
     "mal_id": 62949,
-    "anilist_id": 214872
+    "anilist_id": 214872,
+    "kitsu_id": 51247
   },
   {
     "type": "ONA",
-    "mal_id": 62950
+    "mal_id": 62950,
+    "kitsu_id": 51246
   },
   {
     "type": "MOVIE",
@@ -342551,7 +342932,8 @@
     "anime-planet_id": "macross-delta-specials",
     "kitsu_id": 13169,
     "livechart_id": 5848,
-    "mal_id": 33806
+    "mal_id": 33806,
+    "animenewsnetwork_id": 41306
   },
   {
     "type": "SPECIAL",
@@ -343157,7 +343539,9 @@
     "anilist_id": 166044,
     "anime-planet_id": "mahou-shoujo-diana",
     "kitsu_id": 47096,
-    "mal_id": 54519
+    "mal_id": 54519,
+    "animecountdown_id": 3358056,
+    "simkl_id": 3358056
   },
   {
     "type": "OVA",
@@ -351323,7 +351707,11 @@
     "anime-planet_id": "nabe-ni-tama-wo-ukenagara",
     "anisearch_id": 21747,
     "simkl_id": 3164232,
-    "tvdb_id": 479651
+    "tvdb_id": 479651,
+    "kitsu_id": 51228,
+    "imdb_id": [
+      "tt52456113"
+    ]
   },
   {
     "type": "TV",
@@ -351763,7 +352151,8 @@
     "anilist_id": 199449,
     "anime-planet_id": "nan-hong",
     "anisearch_id": 21206,
-    "mal_id": 60566
+    "mal_id": 60566,
+    "kitsu_id": 51248
   },
   {
     "type": "SPECIAL",
@@ -352605,7 +352994,8 @@
     "type": "ONA",
     "anisearch_id": 8367,
     "mal_id": 17371,
-    "anilist_id": 17371
+    "anilist_id": 17371,
+    "animenewsnetwork_id": 41662
   },
   {
     "type": "OVA",
@@ -354403,7 +354793,10 @@
     "anisearch_id": 21741,
     "anime-planet_id": "the-fake-alchemist",
     "kitsu_id": 50854,
-    "tvdb_id": 479368
+    "tvdb_id": 479368,
+    "imdb_id": [
+      "tt53363543"
+    ]
   },
   {
     "type": "MOVIE",
@@ -356580,7 +356973,10 @@
     "animecountdown_id": 3174684,
     "themoviedb_id": {
       "tv": 325473
-    }
+    },
+    "imdb_id": [
+      "tt43751241"
+    ]
   },
   {
     "type": "ONA",
@@ -358240,7 +358636,8 @@
     "mal_id": 61282,
     "simkl_id": 3048524,
     "animecountdown_id": 3048524,
-    "animenewsnetwork_id": 35281
+    "animenewsnetwork_id": 35281,
+    "kitsu_id": 51229
   },
   {
     "type": "SPECIAL",
@@ -359975,7 +360372,8 @@
     "anime-planet_id": "panpaka-pants",
     "kitsu_id": 12395,
     "livechart_id": 6831,
-    "mal_id": 32842
+    "mal_id": 32842,
+    "animenewsnetwork_id": 41287
   },
   {
     "type": "MOVIE",
@@ -361250,7 +361648,8 @@
   {
     "type": "SPECIAL",
     "anisearch_id": 21554,
-    "mal_id": 63109
+    "mal_id": 63109,
+    "anilist_id": 220669
   },
   {
     "type": "SPECIAL",
@@ -362695,7 +363094,8 @@
   {
     "type": "ONA",
     "animenewsnetwork_id": 38220,
-    "mal_id": 63560
+    "mal_id": 63560,
+    "livechart_id": 13982
   },
   {
     "type": "MOVIE",
@@ -364168,7 +364568,8 @@
   {
     "type": "MOVIE",
     "anisearch_id": 21675,
-    "mal_id": 59041
+    "mal_id": 59041,
+    "anidb_id": 20615
   },
   {
     "type": "TV",
@@ -364479,7 +364880,8 @@
   {
     "type": "ONA",
     "mal_id": 62743,
-    "anilist_id": 217629
+    "anilist_id": 217629,
+    "anime-planet_id": "qingshan"
   },
   {
     "type": "TV",
@@ -364606,7 +365008,9 @@
   {
     "type": "MOVIE",
     "mal_id": 64536,
-    "anisearch_id": 21781
+    "anisearch_id": 21781,
+    "anidb_id": 20619,
+    "anilist_id": 221333
   },
   {
     "type": "MOVIE",
@@ -366319,7 +366723,10 @@
     "anime-planet_id": "princess-knight-pilot",
     "anisearch_id": 8828,
     "kitsu_id": 9930,
-    "mal_id": 22241
+    "mal_id": 22241,
+    "imdb_id": [
+      "tt1384210"
+    ]
   },
   {
     "type": "ONA",
@@ -368497,7 +368904,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt42728353"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -369768,7 +370178,10 @@
     "type": "SPECIAL",
     "anime-planet_id": "schick-x-evangelion",
     "kitsu_id": 11143,
-    "mal_id": 31115
+    "mal_id": 31115,
+    "imdb_id": [
+      "tt37023791"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -371721,7 +372134,9 @@
     "animenewsnetwork_id": 38725,
     "anime-planet_id": "shouzen",
     "anisearch_id": 21335,
-    "tvdb_id": 475616
+    "tvdb_id": 475616,
+    "animecountdown_id": 3347282,
+    "simkl_id": 3347282
   },
   {
     "type": "TV",
@@ -372435,7 +372850,8 @@
   {
     "type": "ONA",
     "mal_id": 62746,
-    "anilist_id": 217630
+    "anilist_id": 217630,
+    "anime-planet_id": "shenmi-fusu"
   },
   {
     "type": "MOVIE",
@@ -374234,7 +374650,10 @@
     },
     "season": {
       "tvdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt32918612"
+    ]
   },
   {
     "type": "TV",
@@ -379495,7 +379914,8 @@
     "type": "OVA",
     "anisearch_id": 4857,
     "mal_id": 5544,
-    "anilist_id": 5544
+    "anilist_id": 5544,
+    "animenewsnetwork_id": 41664
   },
   {
     "type": "SPECIAL",
@@ -381720,7 +382140,9 @@
     "mal_id": 64266,
     "animenewsnetwork_id": 39656,
     "anime-planet_id": "takopii-no-genzai-arigato-mata-ashita",
-    "livechart_id": 13640
+    "livechart_id": 13640,
+    "animecountdown_id": 3362212,
+    "simkl_id": 3362212
   },
   {
     "type": "MOVIE",
@@ -384286,7 +384708,8 @@
     "animenewsnetwork_id": 38223,
     "anisearch_id": 21202,
     "kitsu_id": 50623,
-    "mal_id": 63558
+    "mal_id": 63558,
+    "livechart_id": 13980
   },
   {
     "type": "MOVIE",
@@ -389779,7 +390202,8 @@
   {
     "type": "SPECIAL",
     "mal_id": 63856,
-    "anisearch_id": 21813
+    "anisearch_id": 21813,
+    "anilist_id": 220398
   },
   {
     "type": "OVA",
@@ -392068,7 +392492,9 @@
     "anime-planet_id": "supreme-of-all-realms",
     "kitsu_id": 47173,
     "mal_id": 53618,
-    "anidb_id": 20476
+    "anidb_id": 20476,
+    "animecountdown_id": 3357074,
+    "simkl_id": 3357074
   },
   {
     "type": "ONA",
@@ -392352,7 +392778,8 @@
     "anime-planet_id": "wanpaku-touken-ranbu",
     "livechart_id": 12501,
     "mal_id": 57821,
-    "animenewsnetwork_id": 31515
+    "animenewsnetwork_id": 31515,
+    "kitsu_id": 51209
   },
   {
     "type": "TV",
@@ -399249,8 +399676,9 @@
     "mal_id": 46789
   },
   {
-    "type": "UNKNOWN",
-    "anilist_id": 177463
+    "type": "MOVIE",
+    "anilist_id": 177463,
+    "kitsu_id": 51214
   },
   {
     "type": "MOVIE",
@@ -400790,7 +401218,10 @@
       "tv": 337299
     },
     "animecountdown_id": 3273462,
-    "simkl_id": 3273462
+    "simkl_id": 3273462,
+    "imdb_id": [
+      "tt48986059"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -401389,7 +401820,10 @@
     "livechart_id": 13535,
     "mal_id": 63573,
     "anisearch_id": 21291,
-    "tvdb_id": 474749
+    "tvdb_id": 474749,
+    "imdb_id": [
+      "tt53582959"
+    ]
   },
   {
     "type": "TV",
@@ -401845,7 +402279,9 @@
   {
     "type": "ONA",
     "anime-planet_id": "rakshasa-street-5th-season",
-    "mal_id": 62958
+    "mal_id": 62958,
+    "kitsu_id": 51213,
+    "anidb_id": 20604
   },
   {
     "type": "MOVIE",
@@ -402957,7 +403393,9 @@
   },
   {
     "type": "ONA",
-    "mal_id": 59380
+    "mal_id": 59380,
+    "anime-planet_id": "jiu-wo",
+    "anisearch_id": 19534
   },
   {
     "type": "SPECIAL",
@@ -403065,7 +403503,11 @@
     "themoviedb_id": {
       "tv": 328525
     },
-    "tvdb_id": 480173
+    "tvdb_id": 480173,
+    "kitsu_id": 51221,
+    "imdb_id": [
+      "tt49560901"
+    ]
   },
   {
     "type": "ONA",
@@ -403177,7 +403619,15 @@
   {
     "type": "MOVIE",
     "mal_id": 64675,
-    "anisearch_id": 21787
+    "anisearch_id": 21787,
+    "imdb_id": [
+      "tt43515124"
+    ],
+    "themoviedb_id": {
+      "movie": [
+        1671541
+      ]
+    }
   },
   {
     "type": "MOVIE",
@@ -403314,7 +403764,9 @@
     "anidb_id": 20463,
     "imdb_id": [
       "tt51405947"
-    ]
+    ],
+    "animecountdown_id": 3297136,
+    "simkl_id": 3297136
   },
   {
     "type": "TV",
@@ -403349,7 +403801,8 @@
     "animecountdown_id": 3211430,
     "simkl_id": 3211430,
     "anilist_id": 217391,
-    "anisearch_id": 21903
+    "anisearch_id": 21903,
+    "anime-planet_id": "1999-arcane-incident-department"
   },
   {
     "type": "ONA",
@@ -403412,7 +403865,9 @@
     "anilist_id": 220004,
     "themoviedb_id": {
       "tv": 337997
-    }
+    },
+    "anime-planet_id": "josemaru",
+    "kitsu_id": 51222
   },
   {
     "type": "ONA",
@@ -403425,7 +403880,8 @@
     "anilist_id": 215695,
     "animenewsnetwork_id": 38273,
     "livechart_id": 13758,
-    "anime-planet_id": "komadori-mofmof-parade"
+    "anime-planet_id": "komadori-mofmof-parade",
+    "kitsu_id": 51224
   },
   {
     "type": "ONA",
@@ -403997,7 +404453,8 @@
     "imdb_id": [
       "tt43646017"
     ],
-    "tvdb_id": 479947
+    "tvdb_id": 479947,
+    "kitsu_id": 51227
   },
   {
     "type": "SPECIAL",
@@ -404052,7 +404509,10 @@
     "livechart_id": 13732,
     "mal_id": 64599,
     "simkl_id": 3183628,
-    "anisearch_id": 21846
+    "anisearch_id": 21846,
+    "imdb_id": [
+      "tt53363499"
+    ]
   },
   {
     "type": "TV",
@@ -404063,7 +404523,8 @@
     "livechart_id": 13734,
     "mal_id": 64608,
     "anisearch_id": 21855,
-    "tvdb_id": 480189
+    "tvdb_id": 480189,
+    "kitsu_id": 51208
   },
   {
     "type": "ONA",
@@ -404108,7 +404569,8 @@
     "livechart_id": 13741,
     "mal_id": 64664,
     "simkl_id": 3193828,
-    "tvdb_id": 480597
+    "tvdb_id": 480597,
+    "anisearch_id": 21880
   },
   {
     "type": "TV",
@@ -404120,7 +404582,11 @@
     "livechart_id": 13742,
     "mal_id": 64665,
     "simkl_id": 3193830,
-    "anisearch_id": 21879
+    "anisearch_id": 21879,
+    "kitsu_id": 51237,
+    "imdb_id": [
+      "tt48270590"
+    ]
   },
   {
     "type": "TV",
@@ -404326,7 +404792,10 @@
     "livechart_id": 13773,
     "mal_id": 64844,
     "simkl_id": 3224104,
-    "anisearch_id": 21913
+    "anisearch_id": 21913,
+    "imdb_id": [
+      "tt53578666"
+    ]
   },
   {
     "type": "ONA",
@@ -404357,7 +404826,15 @@
     "livechart_id": 13777,
     "mal_id": 64858,
     "simkl_id": 3226068,
-    "anisearch_id": 21911
+    "anisearch_id": 21911,
+    "imdb_id": [
+      "tt44733971"
+    ],
+    "themoviedb_id": {
+      "movie": [
+        1754789
+      ]
+    }
   },
   {
     "type": "MOVIE",
@@ -404432,8 +404909,9 @@
     "kitsu_id": 50948
   },
   {
-    "type": "UNKNOWN",
-    "anidb_id": 20336
+    "type": "TV",
+    "anidb_id": 20336,
+    "livechart_id": 13681
   },
   {
     "type": "MOVIE",
@@ -404512,7 +404990,10 @@
     "type": "UNKNOWN",
     "anilist_id": 214725,
     "mal_id": 64731,
-    "livechart_id": 13750
+    "livechart_id": 13750,
+    "imdb_id": [
+      "tt53529048"
+    ]
   },
   {
     "type": "ONA",
@@ -405307,7 +405788,8 @@
     "anime-planet_id": "shin-oishinbo",
     "anisearch_id": 22010,
     "simkl_id": 3256062,
-    "animecountdown_id": 3256062
+    "animecountdown_id": 3256062,
+    "kitsu_id": 51235
   },
   {
     "type": "TV",
@@ -405317,7 +405799,8 @@
     "type": "TV",
     "anidb_id": 20407,
     "anisearch_id": 21976,
-    "livechart_id": 13811
+    "livechart_id": 13811,
+    "anime-planet_id": "though-i-am-an-inept-villainess-tale-of-the-butterfly-rat-body-swap-in-the-maiden-court-part-ii"
   },
   {
     "type": "TV",
@@ -405354,7 +405837,10 @@
     "anime-planet_id": "phantom-busters",
     "anisearch_id": 21993,
     "simkl_id": 3261502,
-    "animecountdown_id": 3261502
+    "animecountdown_id": 3261502,
+    "imdb_id": [
+      "tt53334000"
+    ]
   },
   {
     "type": "TV",
@@ -405544,7 +406030,8 @@
     "type": "TV",
     "anilist_id": 216858,
     "animenewsnetwork_id": 40546,
-    "mal_id": 65223
+    "mal_id": 65223,
+    "kitsu_id": 51219
   },
   {
     "type": "TV",
@@ -405633,7 +406120,18 @@
     "mal_id": 65071,
     "anime-planet_id": "draw-this-then-die-season-2",
     "anisearch_id": 21984,
-    "animenewsnetwork_id": 40581
+    "animenewsnetwork_id": 40581,
+    "imdb_id": [
+      "tt36290385"
+    ],
+    "themoviedb_id": {
+      "tv": 287028
+    },
+    "tvdb_id": 461714,
+    "season": {
+      "tvdb": 2,
+      "tmdb": 2
+    }
   },
   {
     "type": "SPECIAL",
@@ -406050,7 +406548,8 @@
     "type": "TV",
     "anidb_id": 20422,
     "anisearch_id": 21990,
-    "livechart_id": 13827
+    "livechart_id": 13827,
+    "anime-planet_id": "mushoku-tensei-jobless-reincarnation-3rd-season-part-ii"
   },
   {
     "type": "TV",
@@ -406063,7 +406562,10 @@
     "mal_id": 65080,
     "simkl_id": 3266754,
     "animenewsnetwork_id": 40588,
-    "tvdb_id": 483171
+    "tvdb_id": 483171,
+    "imdb_id": [
+      "tt48285345"
+    ]
   },
   {
     "type": "TV",
@@ -406132,7 +406634,8 @@
     "type": "SPECIAL",
     "anisearch_id": 22013,
     "mal_id": 65097,
-    "anilist_id": 218387
+    "anilist_id": 218387,
+    "kitsu_id": 51260
   },
   {
     "type": "SPECIAL",
@@ -406373,7 +406876,8 @@
     "anilist_id": 219034,
     "kitsu_id": 51154,
     "simkl_id": 3279652,
-    "animecountdown_id": 3279652
+    "animecountdown_id": 3279652,
+    "anime-planet_id": "asura-2"
   },
   {
     "type": "TV",
@@ -406431,7 +406935,7 @@
     "anisearch_id": 22025
   },
   {
-    "type": "UNKNOWN",
+    "type": "ONA",
     "mal_id": 65170,
     "anilist_id": 218039,
     "livechart_id": 13851,
@@ -406521,7 +407025,8 @@
     "type": "ONA",
     "mal_id": 65119,
     "anilist_id": 218532,
-    "anime-planet_id": "the-maomao-diaries-3rd-season"
+    "anime-planet_id": "the-maomao-diaries-3rd-season",
+    "kitsu_id": 51261
   },
   {
     "type": "SPECIAL",
@@ -406552,7 +407057,8 @@
     "livechart_id": 13862,
     "simkl_id": 3284332,
     "anidb_id": 20466,
-    "anisearch_id": 22045
+    "anisearch_id": 22045,
+    "tvdb_id": 483724
   },
   {
     "type": "SPECIAL",
@@ -406788,7 +407294,15 @@
     "livechart_id": 13869,
     "mal_id": 65205,
     "simkl_id": 3289612,
-    "anisearch_id": 22058
+    "anisearch_id": 22058,
+    "themoviedb_id": {
+      "tv": 338827
+    },
+    "tvdb_id": 483938,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "SPECIAL",
@@ -406828,7 +407342,8 @@
   {
     "type": "SPECIAL",
     "anilist_id": 218390,
-    "mal_id": 65189
+    "mal_id": 65189,
+    "kitsu_id": 51262
   },
   {
     "type": "ONA",
@@ -406893,7 +407408,8 @@
     "anilist_id": 218493,
     "livechart_id": 13872,
     "mal_id": 65209,
-    "kitsu_id": 51142
+    "kitsu_id": 51142,
+    "anime-planet_id": "wan-sheng-jie-specials-gubao-de-mimi"
   },
   {
     "type": "MOVIE",
@@ -407007,7 +407523,8 @@
   {
     "type": "SPECIAL",
     "anilist_id": 218739,
-    "kitsu_id": 51149
+    "kitsu_id": 51149,
+    "mal_id": 65700
   },
   {
     "type": "SPECIAL",
@@ -407337,7 +407854,8 @@
     "type": "MOVIE",
     "anilist_id": 219237,
     "animenewsnetwork_id": 40779,
-    "livechart_id": 13878
+    "livechart_id": 13878,
+    "anime-planet_id": "pole-princess-croix-du-nord"
   },
   {
     "type": "SPECIAL",
@@ -407469,7 +407987,9 @@
   },
   {
     "type": "TV",
-    "anidb_id": 20511
+    "anidb_id": 20511,
+    "anisearch_id": 22085,
+    "livechart_id": 13880
   },
   {
     "type": "MOVIE",
@@ -407482,7 +408002,15 @@
     "anidb_id": 20515,
     "animecountdown_id": 3312092,
     "animenewsnetwork_id": 40787,
-    "simkl_id": 3312092
+    "simkl_id": 3312092,
+    "themoviedb_id": {
+      "tv": 341023
+    },
+    "tvdb_id": 484794,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "ONA",
@@ -407512,7 +408040,9 @@
     "anidb_id": 20528,
     "animecountdown_id": 3318654,
     "animenewsnetwork_id": 40872,
-    "simkl_id": 3318654
+    "simkl_id": 3318654,
+    "anilist_id": 219621,
+    "anime-planet_id": "booty-royale-never-go-down-without-a-fight"
   },
   {
     "type": "TV",
@@ -407604,11 +408134,11 @@
     "mal_id": 65312
   },
   {
-    "type": "ONA",
+    "type": "SPECIAL",
     "mal_id": 65353
   },
   {
-    "type": "ONA",
+    "type": "UNKNOWN",
     "mal_id": 65356
   },
   {
@@ -407635,8 +408165,7 @@
     "mal_id": 65333
   },
   {
-    "type": "TV",
-    "anilist_id": 219621,
+    "type": "ONA",
     "anisearch_id": 22093,
     "kitsu_id": 51169,
     "livechart_id": 13890,
@@ -407691,7 +408220,8 @@
   },
   {
     "type": "SPECIAL",
-    "mal_id": 65314
+    "mal_id": 65314,
+    "anilist_id": 220194
   },
   {
     "type": "ONA",
@@ -407731,7 +408261,8 @@
     "animenewsnetwork_id": 40472,
     "anime-planet_id": "peropero-sparkles",
     "livechart_id": 13779,
-    "mal_id": 65423
+    "mal_id": 65423,
+    "kitsu_id": 51232
   },
   {
     "type": "ONA",
@@ -407767,7 +408298,8 @@
     "livechart_id": 13896,
     "mal_id": 65351,
     "anime-planet_id": "spy-x-family-movie-2",
-    "anisearch_id": 22096
+    "anisearch_id": 22096,
+    "anilist_id": 221348
   },
   {
     "type": "TV",
@@ -407896,7 +408428,9 @@
   },
   {
     "type": "TV",
-    "anidb_id": 20542
+    "anidb_id": 20542,
+    "animecountdown_id": 3367854,
+    "simkl_id": 3367854
   },
   {
     "type": "TV",
@@ -407912,7 +408446,11 @@
     "anime-planet_id": "isekai-douraku-ni-akitara",
     "livechart_id": 13900,
     "mal_id": 65437,
-    "simkl_id": 3327342
+    "simkl_id": 3327342,
+    "kitsu_id": 51204,
+    "imdb_id": [
+      "tt53193632"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -408044,7 +408582,7 @@
     "mal_id": 65410
   },
   {
-    "type": "MOVIE",
+    "type": "UNKNOWN",
     "mal_id": 65432
   },
   {
@@ -408274,28 +408812,33 @@
     "anidb_id": 20553,
     "anilist_id": 220078,
     "livechart_id": 13936,
-    "mal_id": 65488
+    "mal_id": 65488,
+    "anime-planet_id": "not-sew-wicked-stepmom"
   },
   {
     "type": "UNKNOWN",
     "anidb_id": 20556,
     "anilist_id": 220125,
-    "mal_id": 65496
+    "mal_id": 65496,
+    "livechart_id": 13940
   },
   {
-    "type": "UNKNOWN",
+    "type": "ONA",
     "anidb_id": 20557,
     "mal_id": 65495,
     "animenewsnetwork_id": 41203,
     "simkl_id": 3345002,
-    "animecountdown_id": 3345002
+    "animecountdown_id": 3345002,
+    "anime-planet_id": "duel-masters-lost-shitsuraku-no-duel",
+    "livechart_id": 13941,
+    "kitsu_id": 51251
   },
   {
     "type": "SPECIAL",
     "mal_id": 65462
   },
   {
-    "type": "SPECIAL",
+    "type": "UNKNOWN",
     "mal_id": 65470
   },
   {
@@ -408332,7 +408875,7 @@
     "mal_id": 65492
   },
   {
-    "type": "SPECIAL",
+    "type": "UNKNOWN",
     "mal_id": 65490
   },
   {
@@ -408340,7 +408883,7 @@
     "mal_id": 65473
   },
   {
-    "type": "SPECIAL",
+    "type": "UNKNOWN",
     "mal_id": 65501
   },
   {
@@ -408371,7 +408914,9 @@
     "type": "TV",
     "anilist_id": 220106,
     "livechart_id": 13939,
-    "mal_id": 65494
+    "mal_id": 65494,
+    "anime-planet_id": "jimoto-no-ijimekko-tachi-ni-shikaeshi-shiyou-to-shitara-betsu-no-tatakai-ga-hajimatta",
+    "kitsu_id": 51230
   },
   {
     "type": "SPECIAL",
@@ -408398,7 +408943,7 @@
     "mal_id": 65484
   },
   {
-    "type": "MOVIE",
+    "type": "UNKNOWN",
     "mal_id": 65487
   },
   {
@@ -408418,7 +408963,7 @@
     "mal_id": 65476
   },
   {
-    "type": "SPECIAL",
+    "type": "UNKNOWN",
     "mal_id": 65468
   },
   {
@@ -408439,7 +408984,7 @@
     "anilist_id": 220079
   },
   {
-    "type": "SPECIAL",
+    "type": "UNKNOWN",
     "mal_id": 65506
   },
   {
@@ -408463,7 +409008,8 @@
     "type": "TV",
     "anilist_id": 220127,
     "livechart_id": 13942,
-    "mal_id": 65508
+    "mal_id": 65508,
+    "anime-planet_id": "tamons-b-side-season-2"
   },
   {
     "type": "SPECIAL",
@@ -408478,7 +409024,7 @@
     "mal_id": 65460
   },
   {
-    "type": "SPECIAL",
+    "type": "UNKNOWN",
     "mal_id": 65504
   },
   {
@@ -408490,7 +409036,7 @@
     "anilist_id": 219969
   },
   {
-    "type": "SPECIAL",
+    "type": "UNKNOWN",
     "mal_id": 65479
   },
   {
@@ -408569,5 +409115,822 @@
       "tvdb": 0,
       "tmdb": 0
     }
+  },
+  {
+    "type": "TV",
+    "animenewsnetwork_id": 40689,
+    "themoviedb_id": {
+      "tv": 339051
+    },
+    "tvdb_id": 484002,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
+  },
+  {
+    "anidb_id": 20568,
+    "imdb_id": [
+      "tt52446937"
+    ],
+    "themoviedb_id": {
+      "tv": 343645
+    },
+    "tvdb_id": 485696,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220269,
+    "animenewsnetwork_id": 41329,
+    "anime-planet_id": "at-2500-in-akasaka",
+    "livechart_id": 13949,
+    "mal_id": 65551
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65687
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65638
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65590
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65609
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65637
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65629
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65533
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220268,
+    "mal_id": 65524
+  },
+  {
+    "type": "UNKNOWN",
+    "mal_id": 65695
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65576
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220874,
+    "animenewsnetwork_id": 41678,
+    "livechart_id": 13986,
+    "mal_id": 65694
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65673
+  },
+  {
+    "type": "TV",
+    "anisearch_id": 21814,
+    "kitsu_id": 51203,
+    "mal_id": 65644
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65691
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65707
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220687,
+    "livechart_id": 13971
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65575
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65582
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65593
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65703
+  },
+  {
+    "type": "MOVIE",
+    "anilist_id": 220953
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65526
+  },
+  {
+    "type": "ONA",
+    "kitsu_id": 51253,
+    "mal_id": 65517
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220224,
+    "anime-planet_id": "one-way-or-another-2",
+    "mal_id": 65518
+  },
+  {
+    "type": "SPECIAL",
+    "anilist_id": 220813,
+    "mal_id": 65672
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220698
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65641
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65631
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220470,
+    "animenewsnetwork_id": 41438,
+    "anime-planet_id": "make-it-an-eternity",
+    "kitsu_id": 51256,
+    "livechart_id": 13960,
+    "mal_id": 65602
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65681
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65690
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220559,
+    "anime-planet_id": "esper-mami-2027",
+    "livechart_id": 13964,
+    "mal_id": 65614
+  },
+  {
+    "type": "SPECIAL",
+    "anilist_id": 220237,
+    "kitsu_id": 43961,
+    "mal_id": 65599
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220210,
+    "mal_id": 65527
+  },
+  {
+    "type": "SPECIAL",
+    "anilist_id": 220955,
+    "mal_id": 65704
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220667,
+    "anime-planet_id": "fish",
+    "kitsu_id": 46790
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65589
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65596
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220286,
+    "animecountdown_id": 3351752,
+    "animenewsnetwork_id": 41333,
+    "anime-planet_id": "funtasic-precure",
+    "kitsu_id": 51238,
+    "livechart_id": 13950,
+    "mal_id": 65548,
+    "simkl_id": 3351752,
+    "imdb_id": [
+      "tt52446937"
+    ]
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220957,
+    "animenewsnetwork_id": 41701,
+    "livechart_id": 13990,
+    "mal_id": 65712,
+    "anidb_id": 20607
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65649
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65520
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65705
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65594
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65677
+  },
+  {
+    "type": "TV",
+    "mal_id": 65688
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65657
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220733,
+    "anime-planet_id": "the-cynical-knight-and-gentle-princess-building-fairy-homes-and-a-life-together",
+    "livechart_id": 13972,
+    "mal_id": 65653
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65588
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65597
+  },
+  {
+    "type": "OVA",
+    "mal_id": 65566
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65581
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65696
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220311,
+    "animenewsnetwork_id": 41355,
+    "anime-planet_id": "killer-shark-in-another-world",
+    "kitsu_id": 51239,
+    "livechart_id": 13952,
+    "mal_id": 65560
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220181,
+    "anime-planet_id": "jiang-ye-2nd-season",
+    "mal_id": 65523
+  },
+  {
+    "type": "ONA",
+    "kitsu_id": 51245,
+    "mal_id": 65528
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65634
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65627
+  },
+  {
+    "type": "MOVIE",
+    "anilist_id": 220597,
+    "animenewsnetwork_id": 41489,
+    "anime-planet_id": "jump-plus-shorts",
+    "livechart_id": 13965,
+    "mal_id": 65617
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65684
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65610
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65676
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65545
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220469,
+    "animenewsnetwork_id": 41434,
+    "anime-planet_id": "koe-ga-dasenai-shoujo-wa-kanojo-ga-yasashisugiru-to-omotteiru",
+    "livechart_id": 13959,
+    "mal_id": 65600
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220558,
+    "animecountdown_id": 3359140,
+    "animenewsnetwork_id": 41480,
+    "anime-planet_id": "the-isekai-doctor-any-sufficiently-advanced-medical-science-is-indistinguishable-from-magic",
+    "livechart_id": 13963,
+    "mal_id": 65613,
+    "simkl_id": 3359140,
+    "anidb_id": 20587,
+    "imdb_id": [
+      "tt52991603"
+    ]
+  },
+  {
+    "type": "OVA",
+    "anisearch_id": 22091,
+    "mal_id": 65569
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65630
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220722,
+    "anime-planet_id": "kuru-hi-mo-neko-mewaku",
+    "livechart_id": 13962,
+    "mal_id": 65608
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65686
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220183
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220182,
+    "anime-planet_id": "ling-long-luozi-wu-hui",
+    "kitsu_id": 51210,
+    "mal_id": 65521
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65532
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65647
+  },
+  {
+    "type": "UNKNOWN",
+    "anilist_id": 220236,
+    "livechart_id": 13948,
+    "mal_id": 65539
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65556
+  },
+  {
+    "type": "UNKNOWN",
+    "anilist_id": 220835,
+    "mal_id": 65682
+  },
+  {
+    "type": "ONA",
+    "livechart_id": 13876,
+    "mal_id": 65645
+  },
+  {
+    "type": "MOVIE",
+    "anilist_id": 220599,
+    "animecountdown_id": 3357070,
+    "animenewsnetwork_id": 41439,
+    "anime-planet_id": "detective-conan-movie-30-the-two-great-detectives",
+    "livechart_id": 13961,
+    "mal_id": 65603,
+    "simkl_id": 3357070,
+    "imdb_id": [
+      "tt53331930"
+    ]
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65623
+  },
+  {
+    "type": "TV",
+    "livechart_id": 13955,
+    "mal_id": 65584
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220422,
+    "kitsu_id": 51257
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65674
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220171
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65706
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65558
+  },
+  {
+    "type": "TV",
+    "animenewsnetwork_id": 41433,
+    "livechart_id": 13958,
+    "mal_id": 65601
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65543
+  },
+  {
+    "type": "ONA",
+    "anime-planet_id": "ninja-skooler-pilot-film",
+    "livechart_id": 13889,
+    "mal_id": 65615
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220827,
+    "animenewsnetwork_id": 41659,
+    "anime-planet_id": "tsumiki-ogamis-not-so-ordinary-life",
+    "livechart_id": 13976,
+    "mal_id": 65680,
+    "imdb_id": [
+      "tt53332146"
+    ]
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65685
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220665
+  },
+  {
+    "type": "TV",
+    "mal_id": 65658
+  },
+  {
+    "type": "TV",
+    "mal_id": 65525
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65670
+  },
+  {
+    "type": "ONA",
+    "livechart_id": 13983,
+    "mal_id": 65651
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220663
+  },
+  {
+    "type": "OVA",
+    "mal_id": 65567
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65612
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65550
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65669
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65698
+  },
+  {
+    "type": "TV",
+    "mal_id": 65573
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65662
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65606
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65683
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65534
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65679
+  },
+  {
+    "type": "OVA",
+    "anisearch_id": 22077,
+    "mal_id": 65568
+  },
+  {
+    "type": "ONA",
+    "livechart_id": 13984,
+    "mal_id": 65689
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220211,
+    "kitsu_id": 51233,
+    "mal_id": 65529
+  },
+  {
+    "type": "TV",
+    "animenewsnetwork_id": 40514,
+    "livechart_id": 13951,
+    "mal_id": 65643
+  },
+  {
+    "type": "UNKNOWN",
+    "livechart_id": 13974,
+    "mal_id": 65663
+  },
+  {
+    "type": "UNKNOWN",
+    "anilist_id": 220760
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65542
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65541
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65671
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65659
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65530
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65565
+  },
+  {
+    "type": "UNKNOWN",
+    "anilist_id": 220161,
+    "livechart_id": 13944,
+    "mal_id": 65513
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220426,
+    "kitsu_id": 51211,
+    "livechart_id": 13947,
+    "mal_id": 65516
+  },
+  {
+    "type": "ONA",
+    "animenewsnetwork_id": 41446,
+    "mal_id": 65605
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65586
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65514
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65702
+  },
+  {
+    "type": "ONA",
+    "mal_id": 65555
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220168,
+    "animenewsnetwork_id": 41246,
+    "anime-planet_id": "sono-mono-nochi-ni",
+    "livechart_id": 13946,
+    "mal_id": 65515
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220625,
+    "animenewsnetwork_id": 41539,
+    "anime-planet_id": "sotsugyou-album-no-kanojo-tachi",
+    "livechart_id": 13970,
+    "mal_id": 65622
+  },
+  {
+    "type": "SPECIAL",
+    "anilist_id": 220741,
+    "mal_id": 65654
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220622,
+    "kitsu_id": 51259
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220877,
+    "animenewsnetwork_id": 41685,
+    "anime-planet_id": "sumida-penguin-renai-hakusho",
+    "livechart_id": 13978
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65546
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65628
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220876,
+    "animenewsnetwork_id": 41677,
+    "livechart_id": 13987,
+    "mal_id": 65693
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65697
+  },
+  {
+    "type": "TV",
+    "mal_id": 65604
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65618
+  },
+  {
+    "type": "SPECIAL",
+    "anilist_id": 220855
+  },
+  {
+    "type": "UNKNOWN",
+    "anilist_id": 220612,
+    "mal_id": 65620
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220212,
+    "kitsu_id": 51249,
+    "mal_id": 65531
+  },
+  {
+    "type": "UNKNOWN",
+    "mal_id": 65583
+  },
+  {
+    "type": "UNKNOWN",
+    "livechart_id": 13966,
+    "mal_id": 65616
+  },
+  {
+    "type": "SPECIAL",
+    "anilist_id": 220668
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65668
+  },
+  {
+    "type": "UNKNOWN",
+    "anilist_id": 220419,
+    "livechart_id": 13956,
+    "mal_id": 65585,
+    "anidb_id": 20577
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65648
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65708
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220666,
+    "anime-planet_id": "vegetable",
+    "kitsu_id": 46799
+  },
+  {
+    "type": "ONA",
+    "kitsu_id": 51212,
+    "mal_id": 65522
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220180,
+    "anime-planet_id": "the-daily-life-of-the-immortal-king-6",
+    "mal_id": 65519
+  },
+  {
+    "type": "TV",
+    "anilist_id": 220875,
+    "kitsu_id": 51265,
+    "livechart_id": 13985,
+    "mal_id": 65692
+  },
+  {
+    "type": "UNKNOWN",
+    "anilist_id": 220817,
+    "livechart_id": 13975,
+    "mal_id": 65675
+  },
+  {
+    "type": "ONA",
+    "anilist_id": 220179,
+    "anime-planet_id": "there-are-beasts-7th-season",
+    "kitsu_id": 51254,
+    "mal_id": 65537
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65678
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65636
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65635
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 65591
+  },
+  {
+    "type": "MOVIE",
+    "mal_id": 65559
   }
 ]

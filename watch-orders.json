@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "franchise_count": 2778,
+  "franchise_count": 2785,
   "by_mal_id": {
     "1": "franchise-1",
     "4037": "franchise-1",
@@ -930,6 +930,7 @@
     "64359": "franchise-5225",
     "64913": "franchise-5225",
     "62580": "franchise-5225",
+    "65603": "franchise-5225",
     "237": "franchise-237",
     "4246": "franchise-237",
     "13731": "franchise-237",
@@ -1684,6 +1685,7 @@
     "62863": "franchise-527",
     "22839": "franchise-527",
     "64965": "franchise-527",
+    "65599": "franchise-527",
     "64895": "franchise-527",
     "529": "franchise-529",
     "609": "franchise-529",
@@ -1786,6 +1788,7 @@
     "49523": "franchise-2961",
     "61286": "franchise-2961",
     "61269": "franchise-2961",
+    "64731": "franchise-2961",
     "554": "franchise-554",
     "557": "franchise-554",
     "555": "franchise-554",
@@ -1918,6 +1921,7 @@
     "60773": "franchise-603",
     "63042": "franchise-603",
     "63903": "franchise-603",
+    "65548": "franchise-603",
     "3320": "franchise-3320",
     "604": "franchise-3320",
     "611": "franchise-611",
@@ -2215,6 +2219,7 @@
     "41006": "franchise-934",
     "48488": "franchise-934",
     "64449": "franchise-934",
+    "65585": "franchise-934",
     "8394": "franchise-8394",
     "2252": "franchise-8394",
     "2253": "franchise-8394",
@@ -2331,6 +2336,7 @@
     "60862": "franchise-966",
     "61184": "franchise-966",
     "63512": "franchise-966",
+    "65703": "franchise-966",
     "967": "franchise-967",
     "1358": "franchise-967",
     "1356": "franchise-967",
@@ -2757,10 +2763,8 @@
     "9165": "franchise-1550",
     "9166": "franchise-1550",
     "9164": "franchise-1550",
-    "2179": "franchise-2179",
-    "1555": "franchise-2179",
-    "3686": "franchise-2179",
-    "7691": "franchise-2179",
+    "1555": "franchise-1555",
+    "3686": "franchise-1555",
     "1559": "franchise-1559",
     "11813": "franchise-1559",
     "24029": "franchise-1559",
@@ -3871,6 +3875,7 @@
     "3023": "franchise-3023",
     "9880": "franchise-3023",
     "10000": "franchise-3023",
+    "65614": "franchise-3023",
     "22241": "franchise-22241",
     "3024": "franchise-22241",
     "3026": "franchise-3026",
@@ -6628,6 +6633,7 @@
     "61793": "franchise-19383",
     "63087": "franchise-19383",
     "64435": "franchise-19383",
+    "65692": "franchise-19383",
     "19429": "franchise-19429",
     "24751": "franchise-19429",
     "19469": "franchise-19469",
@@ -8250,6 +8256,7 @@
     "51836": "franchise-37150",
     "61748": "franchise-37150",
     "62730": "franchise-37150",
+    "65641": "franchise-37150",
     "37999": "franchise-37999",
     "40591": "franchise-37999",
     "43609": "franchise-37999",
@@ -8464,6 +8471,7 @@
     "61950": "franchise-51190",
     "62260": "franchise-51190",
     "63788": "franchise-51190",
+    "65527": "franchise-51190",
     "33762": "franchise-33762",
     "33763": "franchise-33762",
     "33193": "franchise-33193",
@@ -8901,6 +8909,7 @@
     "44090": "franchise-39675",
     "48890": "franchise-39675",
     "60570": "franchise-39675",
+    "65521": "franchise-39675",
     "40111": "franchise-40111",
     "60544": "franchise-40111",
     "40151": "franchise-40151",
@@ -9061,6 +9070,9 @@
     "50404": "franchise-41094",
     "53450": "franchise-41094",
     "60560": "franchise-41094",
+    "65519": "franchise-41094",
+    "50445": "franchise-50445",
+    "65529": "franchise-50445",
     "40911": "danmachi",
     "43325": "franchise-40911",
     "49733": "franchise-40911",
@@ -9077,6 +9089,7 @@
     "45486": "franchise-40974",
     "55225": "franchise-40974",
     "56106": "franchise-40974",
+    "65704": "franchise-65704",
     "35215": "franchise-35215",
     "41025": "franchise-41025",
     "49709": "franchise-41025",
@@ -9452,6 +9465,7 @@
     "56752": "franchise-44074",
     "63957": "franchise-44074",
     "61607": "franchise-44074",
+    "65516": "franchise-44074",
     "48000": "franchise-48000",
     "53573": "franchise-48000",
     "57657": "franchise-48000",
@@ -9720,6 +9734,7 @@
     "59385": "franchise-54974",
     "62955": "franchise-54974",
     "64461": "franchise-54974",
+    "65537": "franchise-54974",
     "41734": "franchise-41734",
     "49369": "franchise-41734",
     "58137": "franchise-41734",
@@ -9937,6 +9952,7 @@
     "53888": "franchise-50265",
     "59027": "franchise-50265",
     "65350": "franchise-50265",
+    "65351": "franchise-50265",
     "35674": "franchise-35674",
     "48310": "franchise-35674",
     "45097": "franchise-45097",
@@ -9995,6 +10011,8 @@
     "59327": "franchise-50898",
     "53958": "franchise-53958",
     "50652": "franchise-53958",
+    "50668": "franchise-50668",
+    "65539": "franchise-50668",
     "50694": "franchise-50694",
     "61926": "franchise-50694",
     "50709": "franchise-50709",
@@ -10219,6 +10237,8 @@
     "59649": "franchise-52814",
     "53446": "franchise-53446",
     "57025": "franchise-53446",
+    "59916": "franchise-59916",
+    "65518": "franchise-59916",
     "54772": "franchise-54772",
     "55762": "franchise-54772",
     "54846": "franchise-54846",
@@ -10528,6 +10548,7 @@
     "63140": "franchise-59644",
     "59711": "franchise-59711",
     "63819": "franchise-59711",
+    "65513": "franchise-59711",
     "59730": "franchise-59730",
     "61925": "franchise-59730",
     "59744": "franchise-59744",
@@ -10579,6 +10600,8 @@
     "63500": "franchise-63533",
     "61023": "franchise-61023",
     "62349": "franchise-61023",
+    "60571": "franchise-60571",
+    "65523": "franchise-60571",
     "61048": "franchise-61048",
     "65025": "franchise-61048",
     "27849": "franchise-27849",
@@ -10679,6 +10702,8 @@
     "64898": "franchise-62476",
     "62987": "franchise-62987",
     "64378": "franchise-62987",
+    "60566": "franchise-60566",
+    "65531": "franchise-60566",
     "33398": "franchise-33398",
     "61914": "franchise-33398",
     "62601": "franchise-62601",
@@ -10712,6 +10737,8 @@
     "65184": "franchise-63293",
     "35642": "franchise-35642",
     "43303": "franchise-35642",
+    "63352": "franchise-63352",
+    "65658": "franchise-63352",
     "55787": "franchise-55787",
     "55788": "franchise-55787",
     "61462": "franchise-61462",
@@ -12564,6 +12591,15 @@
           "episodes": null,
           "start_date": null,
           "essential": true
+        },
+        {
+          "anilist_id": 220687,
+          "mal_id": null,
+          "title": "CHOPPER's Season 2",
+          "type": "TV",
+          "episodes": null,
+          "start_date": null,
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -13180,7 +13216,7 @@
         {
           "anilist_id": 846,
           "mal_id": 846,
-          "title": "School Rumble 2nd Term",
+          "title": "School Rumble 2nd Semester",
           "type": "TV",
           "episodes": 26,
           "start_date": "2006-04-03",
@@ -13218,7 +13254,7 @@
         {
           "anilist_id": 846,
           "mal_id": 846,
-          "title": "School Rumble 2nd Term",
+          "title": "School Rumble 2nd Semester",
           "type": "TV",
           "episodes": 26,
           "start_date": "2006-04-03",
@@ -22562,6 +22598,15 @@
           "type": "TV",
           "episodes": null,
           "start_date": "2027-01-09",
+          "essential": false
+        },
+        {
+          "anilist_id": 220599,
+          "mal_id": 65603,
+          "title": "Detective Conan: The Two Great Detectives",
+          "type": "MOVIE",
+          "episodes": 1,
+          "start_date": "2027-04-16",
           "essential": false
         }
       ],
@@ -32843,6 +32888,15 @@
           "essential": false
         },
         {
+          "anilist_id": 220237,
+          "mal_id": 65599,
+          "title": "Evergreen",
+          "type": "SPECIAL",
+          "episodes": 1,
+          "start_date": "2026-11-30",
+          "essential": false
+        },
+        {
           "anilist_id": 216167,
           "mal_id": 64895,
           "title": "Pokémon: Wild Card",
@@ -34298,6 +34352,15 @@
           "type": "TV",
           "episodes": 49,
           "start_date": "2025-10-05",
+          "essential": false
+        },
+        {
+          "anilist_id": 214725,
+          "mal_id": 64731,
+          "title": "Digimon Crest Azul",
+          "type": "UNKNOWN",
+          "episodes": null,
+          "start_date": "2027-04-04",
           "essential": false
         }
       ],
@@ -36207,6 +36270,24 @@
           "episodes": 1,
           "start_date": "2026-09-18",
           "essential": false
+        },
+        {
+          "anilist_id": 218257,
+          "mal_id": null,
+          "title": "Eiga Precure Saishinsaku (Provisional Title)",
+          "type": "MOVIE",
+          "episodes": null,
+          "start_date": "2027-01-01",
+          "essential": false
+        },
+        {
+          "anilist_id": 220286,
+          "mal_id": 65548,
+          "title": "FUNtasic Precure!",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2027-01-01",
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -36890,6 +36971,15 @@
           "type": "ONA",
           "episodes": 11,
           "start_date": "2026-09-25",
+          "essential": false
+        },
+        {
+          "anilist_id": 220622,
+          "mal_id": null,
+          "title": "STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
+          "type": "ONA",
+          "episodes": 12,
+          "start_date": "2027-06-25",
           "essential": false
         }
       ],
@@ -40869,6 +40959,15 @@
           "episodes": null,
           "start_date": null,
           "essential": false
+        },
+        {
+          "anilist_id": 220419,
+          "mal_id": 65585,
+          "title": "Umineko no Naku Koro Ni (Shinsaku Animation)",
+          "type": "UNKNOWN",
+          "episodes": null,
+          "start_date": null,
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -42282,6 +42381,15 @@
           "episodes": null,
           "start_date": "2026-07-31",
           "essential": false
+        },
+        {
+          "anilist_id": 220953,
+          "mal_id": 65703,
+          "title": "Crayon Shin-chan: Chichin o Puipui! Mahou no Aho New World",
+          "type": "MOVIE",
+          "episodes": 1,
+          "start_date": "2027-01-01",
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -42335,7 +42443,7 @@
           "type": "OVA",
           "episodes": 3,
           "start_date": "2003-07-24",
-          "essential": true
+          "essential": false
         },
         {
           "anilist_id": 1773,
@@ -42499,15 +42607,6 @@
           "type": "TV",
           "episodes": 43,
           "start_date": "1987-03-12",
-          "essential": true
-        },
-        {
-          "anilist_id": 1357,
-          "mal_id": 1357,
-          "title": "New Fist of the North Star",
-          "type": "OVA",
-          "episodes": 3,
-          "start_date": "2003-07-24",
           "essential": true
         },
         {
@@ -49271,20 +49370,11 @@
         }
       ]
     },
-    "franchise-2179": {
-      "franchise_id": "franchise-2179",
+    "franchise-1555": {
+      "franchise_id": "franchise-1555",
       "franchise_name": "Tokimeki Memorial",
       "curated": false,
       "release_order": [
-        {
-          "anilist_id": 2179,
-          "mal_id": 2179,
-          "title": "Tokimeki Memorial",
-          "type": "OVA",
-          "episodes": 2,
-          "start_date": "1999-06-17",
-          "essential": true
-        },
         {
           "anilist_id": 1555,
           "mal_id": 1555,
@@ -49292,7 +49382,7 @@
           "type": "TV",
           "episodes": 25,
           "start_date": "2006-10-03",
-          "essential": false
+          "essential": true
         },
         {
           "anilist_id": 3686,
@@ -49302,25 +49392,16 @@
           "episodes": 1,
           "start_date": "2007-09-21",
           "essential": false
-        },
-        {
-          "anilist_id": 7691,
-          "mal_id": 7691,
-          "title": "Tokimeki Memorial 4 ORIGINAL ANIMATION: Hajimari no Finder",
-          "type": "OVA",
-          "episodes": 1,
-          "start_date": "2009-12-03",
-          "essential": false
         }
       ],
       "chronological_order": [
         {
-          "anilist_id": 2179,
-          "mal_id": 2179,
+          "anilist_id": 1555,
+          "mal_id": 1555,
           "title": "Tokimeki Memorial",
-          "type": "OVA",
-          "episodes": 2,
-          "start_date": "1999-06-17",
+          "type": "TV",
+          "episodes": 25,
+          "start_date": "2006-10-03",
           "essential": true
         }
       ]
@@ -50701,7 +50782,7 @@
         {
           "anilist_id": 1614,
           "mal_id": 1614,
-          "title": "Captain Tsubasa",
+          "title": "Captain Tsubasa (2001)",
           "type": "TV",
           "episodes": 52,
           "start_date": "2001-10-07",
@@ -66878,6 +66959,15 @@
           "type": "SPECIAL",
           "episodes": 1,
           "start_date": "2007-07-01",
+          "essential": false
+        },
+        {
+          "anilist_id": 220559,
+          "mal_id": 65614,
+          "title": "Esper Mami (2027)",
+          "type": "TV",
+          "episodes": 24,
+          "start_date": "2027-01-01",
           "essential": false
         }
       ],
@@ -90284,7 +90374,7 @@
           "anilist_id": 220167,
           "mal_id": 63960,
           "title": "Hidan no Aria Corto",
-          "type": "UNKNOWN",
+          "type": "ONA",
           "episodes": null,
           "start_date": "2027-04-01",
           "essential": false
@@ -93237,7 +93327,7 @@
           "mal_id": 64718,
           "title": "Ghost Meets Gal!",
           "type": "TV",
-          "episodes": null,
+          "episodes": 14,
           "start_date": "2026-09-05",
           "essential": false
         },
@@ -111840,7 +111930,7 @@
           "mal_id": 64505,
           "title": "Ace of the Diamond act II -Second Season-",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-11",
           "essential": true
         }
@@ -111896,7 +111986,7 @@
           "mal_id": 64505,
           "title": "Ace of the Diamond act II -Second Season-",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-11",
           "essential": true
         }
@@ -112788,6 +112878,15 @@
           "episodes": 13,
           "start_date": "2026-07-13",
           "essential": true
+        },
+        {
+          "anilist_id": 220875,
+          "mal_id": 65692,
+          "title": "Yami Shibai 18",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2027-01-10",
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -112942,6 +113041,15 @@
           "type": "TV",
           "episodes": 13,
           "start_date": "2026-07-13",
+          "essential": true
+        },
+        {
+          "anilist_id": 220875,
+          "mal_id": 65692,
+          "title": "Yami Shibai 18",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2027-01-10",
           "essential": true
         }
       ]
@@ -139264,7 +139372,7 @@
           "title": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu ULT",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ],
@@ -139293,7 +139401,7 @@
           "title": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu ULT",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ]
@@ -141615,6 +141723,15 @@
           "episodes": 1,
           "start_date": "2027-01-01",
           "essential": true
+        },
+        {
+          "anilist_id": 220698,
+          "mal_id": 65641,
+          "title": "Douluo Dalu 3: Longwang Chuanshuo",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": null,
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -144279,6 +144396,15 @@
           "episodes": 6,
           "start_date": "2026-10-30",
           "essential": true
+        },
+        {
+          "anilist_id": 220183,
+          "mal_id": null,
+          "title": "Lanxi Zhen",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": null,
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -144325,6 +144451,15 @@
           "type": "ONA",
           "episodes": 6,
           "start_date": "2026-10-30",
+          "essential": true
+        },
+        {
+          "anilist_id": 220183,
+          "mal_id": null,
+          "title": "Lanxi Zhen",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": null,
           "essential": true
         }
       ]
@@ -145763,6 +145898,15 @@
           "type": "ONA",
           "episodes": 12,
           "start_date": "2026-05-05",
+          "essential": false
+        },
+        {
+          "anilist_id": 220210,
+          "mal_id": 65527,
+          "title": "Fei Ren Zai 3 Part 3",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
           "essential": false
         }
       ],
@@ -153983,6 +154127,15 @@
           "essential": true
         },
         {
+          "anilist_id": 220182,
+          "mal_id": 65521,
+          "title": "Ling Long: Luozi Wu Hui",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
+          "essential": true
+        },
+        {
           "anilist_id": 214871,
           "mal_id": null,
           "title": "Ling Long Movie",
@@ -154054,6 +154207,15 @@
           "type": "ONA",
           "episodes": 12,
           "start_date": "2025-05-23",
+          "essential": true
+        },
+        {
+          "anilist_id": 220182,
+          "mal_id": 65521,
+          "title": "Ling Long: Luozi Wu Hui",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
           "essential": true
         },
         {
@@ -157203,6 +157365,15 @@
           "episodes": 12,
           "start_date": "2025-12-14",
           "essential": true
+        },
+        {
+          "anilist_id": 220180,
+          "mal_id": 65519,
+          "title": "Xian Wang de Richang Shenghuo 6",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -157249,6 +157420,51 @@
           "type": "ONA",
           "episodes": 12,
           "start_date": "2025-12-14",
+          "essential": true
+        },
+        {
+          "anilist_id": 220180,
+          "mal_id": 65519,
+          "title": "Xian Wang de Richang Shenghuo 6",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
+          "essential": true
+        }
+      ]
+    },
+    "franchise-50445": {
+      "franchise_id": "franchise-50445",
+      "franchise_name": "San Ti",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 114123,
+          "mal_id": 50445,
+          "title": "San Ti",
+          "type": "ONA",
+          "episodes": 15,
+          "start_date": "2022-12-10",
+          "essential": true
+        },
+        {
+          "anilist_id": 220211,
+          "mal_id": 65529,
+          "title": "Three-Body Animated Anthology: Parallel Realms",
+          "type": "ONA",
+          "episodes": 6,
+          "start_date": "2026-12-23",
+          "essential": false
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 114123,
+          "mal_id": 50445,
+          "title": "San Ti",
+          "type": "ONA",
+          "episodes": 15,
+          "start_date": "2022-12-10",
           "essential": true
         }
       ]
@@ -157528,6 +157744,42 @@
           "type": "TV",
           "episodes": 12,
           "start_date": "2023-04-03",
+          "essential": true
+        }
+      ]
+    },
+    "franchise-65704": {
+      "franchise_id": "franchise-65704",
+      "franchise_name": "Film Grain",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 220955,
+          "mal_id": 65704,
+          "title": "Film Grain",
+          "type": "SPECIAL",
+          "episodes": 1,
+          "start_date": "2026-12-12",
+          "essential": true
+        },
+        {
+          "anilist_id": 114441,
+          "mal_id": null,
+          "title": "Ane Naru Mono",
+          "type": "OVA",
+          "episodes": null,
+          "start_date": null,
+          "essential": false
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 220955,
+          "mal_id": 65704,
+          "title": "Film Grain",
+          "type": "SPECIAL",
+          "episodes": 1,
+          "start_date": "2026-12-12",
           "essential": true
         }
       ]
@@ -165312,6 +165564,15 @@
           "episodes": 12,
           "start_date": "2026-08-14",
           "essential": true
+        },
+        {
+          "anilist_id": 220426,
+          "mal_id": 65516,
+          "title": "Shiguang Dailiren III Part Two",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -165349,6 +165610,15 @@
           "type": "ONA",
           "episodes": 12,
           "start_date": "2026-08-14",
+          "essential": true
+        },
+        {
+          "anilist_id": 220426,
+          "mal_id": 65516,
+          "title": "Shiguang Dailiren III Part Two",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ]
@@ -170757,6 +171027,15 @@
           "episodes": 12,
           "start_date": "2026-08-05",
           "essential": true
+        },
+        {
+          "anilist_id": 220179,
+          "mal_id": 65537,
+          "title": "Fabulous Beasts 7",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -170812,6 +171091,15 @@
           "type": "ONA",
           "episodes": 12,
           "start_date": "2026-08-05",
+          "essential": true
+        },
+        {
+          "anilist_id": 220179,
+          "mal_id": 65537,
+          "title": "Fabulous Beasts 7",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ]
@@ -175635,6 +175923,15 @@
           "episodes": null,
           "start_date": "2027-01-01",
           "essential": true
+        },
+        {
+          "anilist_id": 221348,
+          "mal_id": 65351,
+          "title": "SPY×FAMILY THE MOVIE 2",
+          "type": "MOVIE",
+          "episodes": 1,
+          "start_date": "2027-01-01",
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -176941,6 +177238,51 @@
           "type": "ONA",
           "episodes": 3,
           "start_date": "2022-12-23",
+          "essential": true
+        }
+      ]
+    },
+    "franchise-50668": {
+      "franchise_id": "franchise-50668",
+      "franchise_name": "Witch on the Holy Night",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 143103,
+          "mal_id": 50668,
+          "title": "Witch on the Holy Night",
+          "type": "MOVIE",
+          "episodes": 1,
+          "start_date": "2026-11-20",
+          "essential": true
+        },
+        {
+          "anilist_id": 220236,
+          "mal_id": 65539,
+          "title": "Mahoutsukai no Yoru (Zoku-hen)",
+          "type": "UNKNOWN",
+          "episodes": null,
+          "start_date": null,
+          "essential": true
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 143103,
+          "mal_id": 50668,
+          "title": "Witch on the Holy Night",
+          "type": "MOVIE",
+          "episodes": 1,
+          "start_date": "2026-11-20",
+          "essential": true
+        },
+        {
+          "anilist_id": 220236,
+          "mal_id": 65539,
+          "title": "Mahoutsukai no Yoru (Zoku-hen)",
+          "type": "UNKNOWN",
+          "episodes": null,
+          "start_date": null,
           "essential": true
         }
       ]
@@ -178449,7 +178791,7 @@
           "mal_id": 64254,
           "title": "The Iceblade Sorcerer Shall Rule the World II",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-09",
           "essential": true
         }
@@ -178469,7 +178811,7 @@
           "mal_id": 64254,
           "title": "The Iceblade Sorcerer Shall Rule the World II",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-09",
           "essential": true
         }
@@ -181616,6 +181958,51 @@
         }
       ]
     },
+    "franchise-59916": {
+      "franchise_id": "franchise-59916",
+      "franchise_name": "One Way or Another",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 156084,
+          "mal_id": 59916,
+          "title": "One Way or Another",
+          "type": "ONA",
+          "episodes": 16,
+          "start_date": "2024-10-10",
+          "essential": true
+        },
+        {
+          "anilist_id": 220224,
+          "mal_id": 65518,
+          "title": "One Way or Another 2",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": null,
+          "essential": true
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 156084,
+          "mal_id": 59916,
+          "title": "One Way or Another",
+          "type": "ONA",
+          "episodes": 16,
+          "start_date": "2024-10-10",
+          "essential": true
+        },
+        {
+          "anilist_id": 220224,
+          "mal_id": 65518,
+          "title": "One Way or Another 2",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": null,
+          "essential": true
+        }
+      ]
+    },
     "franchise-54772": {
       "franchise_id": "franchise-54772",
       "franchise_name": "Monster But Wild",
@@ -182436,7 +182823,7 @@
           "mal_id": 64503,
           "title": "Mission: Yozakura Family Season 2 Part 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-11",
           "essential": true
         }
@@ -182465,7 +182852,7 @@
           "mal_id": 64503,
           "title": "Mission: Yozakura Family Season 2 Part 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-11",
           "essential": true
         }
@@ -182808,6 +183195,15 @@
           "episodes": 1,
           "start_date": "2025-03-18",
           "essential": true
+        },
+        {
+          "anilist_id": 220855,
+          "mal_id": null,
+          "title": "Tirori Mix (2026)",
+          "type": "SPECIAL",
+          "episodes": 1,
+          "start_date": "2026-12-11",
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -184414,7 +184810,7 @@
         {
           "anilist_id": 210199,
           "mal_id": 63885,
-          "title": "The Fable 2nd Season",
+          "title": "The Fable Season 2",
           "type": "TV",
           "episodes": null,
           "start_date": "2027-01-10",
@@ -184434,7 +184830,7 @@
         {
           "anilist_id": 210199,
           "mal_id": 63885,
-          "title": "The Fable 2nd Season",
+          "title": "The Fable Season 2",
           "type": "TV",
           "episodes": null,
           "start_date": "2027-01-10",
@@ -188154,6 +188550,15 @@
           "episodes": 1,
           "start_date": "2026-07-10",
           "essential": true
+        },
+        {
+          "anilist_id": 220161,
+          "mal_id": 65513,
+          "title": "Shibou Yuugi de Meshi wo Kuu. (Zoku-hen)",
+          "type": "UNKNOWN",
+          "episodes": null,
+          "start_date": null,
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -188173,6 +188578,15 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2026-07-10",
+          "essential": true
+        },
+        {
+          "anilist_id": 220161,
+          "mal_id": 65513,
+          "title": "Shibou Yuugi de Meshi wo Kuu. (Zoku-hen)",
+          "type": "UNKNOWN",
+          "episodes": null,
+          "start_date": null,
           "essential": true
         }
       ]
@@ -189099,6 +189513,15 @@
           "episodes": 26,
           "start_date": "2026-04-19",
           "essential": true
+        },
+        {
+          "anilist_id": 220171,
+          "mal_id": 59953,
+          "title": "Mu Shen Ji 5",
+          "type": "ONA",
+          "episodes": 26,
+          "start_date": "2026-10-18",
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -189136,6 +189559,15 @@
           "type": "ONA",
           "episodes": 26,
           "start_date": "2026-04-19",
+          "essential": true
+        },
+        {
+          "anilist_id": 220171,
+          "mal_id": 59953,
+          "title": "Mu Shen Ji 5",
+          "type": "ONA",
+          "episodes": 26,
+          "start_date": "2026-10-18",
           "essential": true
         }
       ]
@@ -189334,6 +189766,51 @@
           "type": "ONA",
           "episodes": 8,
           "start_date": "2025-07-02",
+          "essential": true
+        }
+      ]
+    },
+    "franchise-60571": {
+      "franchise_id": "franchise-60571",
+      "franchise_name": "Ever Night",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 186833,
+          "mal_id": 60571,
+          "title": "Ever Night",
+          "type": "ONA",
+          "episodes": 19,
+          "start_date": "2026-04-23",
+          "essential": true
+        },
+        {
+          "anilist_id": 220181,
+          "mal_id": 65523,
+          "title": "Ever Night 2",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
+          "essential": true
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 186833,
+          "mal_id": 60571,
+          "title": "Ever Night",
+          "type": "ONA",
+          "episodes": 19,
+          "start_date": "2026-04-23",
+          "essential": true
+        },
+        {
+          "anilist_id": 220181,
+          "mal_id": 65523,
+          "title": "Ever Night 2",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ]
@@ -190698,7 +191175,7 @@
           "mal_id": 64180,
           "title": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-02",
           "essential": true
         }
@@ -190718,7 +191195,7 @@
           "mal_id": 64180,
           "title": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-02",
           "essential": true
         }
@@ -190966,10 +191443,10 @@
         {
           "anilist_id": 213360,
           "mal_id": 64439,
-          "title": "Akane-banashi 2nd Season",
+          "title": "Akane-banashi Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-09",
           "essential": true
         }
       ],
@@ -190986,10 +191463,10 @@
         {
           "anilist_id": 213360,
           "mal_id": 64439,
-          "title": "Akane-banashi 2nd Season",
+          "title": "Akane-banashi Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-09",
           "essential": true
         }
       ]
@@ -191202,7 +191679,7 @@
           "mal_id": 64378,
           "title": "Hokuto no Ken: Kenou-gun Zako-tachi no Banka Part 2",
           "type": "SPECIAL",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-07-06",
           "essential": true
         }
@@ -191222,8 +191699,44 @@
           "mal_id": 64378,
           "title": "Hokuto no Ken: Kenou-gun Zako-tachi no Banka Part 2",
           "type": "SPECIAL",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-07-06",
+          "essential": true
+        }
+      ]
+    },
+    "franchise-60566": {
+      "franchise_id": "franchise-60566",
+      "franchise_name": "Nan Hong",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 199449,
+          "mal_id": 60566,
+          "title": "Nan Hong",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
+          "essential": true
+        },
+        {
+          "anilist_id": 220212,
+          "mal_id": 65531,
+          "title": "Hidden Love",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2028-01-01",
+          "essential": false
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 199449,
+          "mal_id": 60566,
+          "title": "Nan Hong",
+          "type": "ONA",
+          "episodes": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ]
@@ -191281,10 +191794,10 @@
         {
           "anilist_id": 213752,
           "mal_id": 64524,
-          "title": "MARRIAGETOXIN 2nd Season",
+          "title": "MARRIAGETOXIN Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-05",
           "essential": true
         }
       ],
@@ -191301,10 +191814,10 @@
         {
           "anilist_id": 213752,
           "mal_id": 64524,
-          "title": "MARRIAGETOXIN 2nd Season",
+          "title": "MARRIAGETOXIN Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-05",
           "essential": true
         }
       ]
@@ -191989,6 +192502,42 @@
           "type": "TV",
           "episodes": 26,
           "start_date": "2007-05-01",
+          "essential": true
+        }
+      ]
+    },
+    "franchise-63352": {
+      "franchise_id": "franchise-63352",
+      "franchise_name": "Onegai AiPri",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 206523,
+          "mal_id": 63352,
+          "title": "Onegai AiPri",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2026-04-05",
+          "essential": true
+        },
+        {
+          "anilist_id": 220665,
+          "mal_id": 65658,
+          "title": "Onegai AiPri 2",
+          "type": "TV",
+          "episodes": null,
+          "start_date": null,
+          "essential": false
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 206523,
+          "mal_id": 63352,
+          "title": "Onegai AiPri",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2026-04-05",
           "essential": true
         }
       ]
