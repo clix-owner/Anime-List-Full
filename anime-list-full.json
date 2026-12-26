@@ -408170,7 +408170,10 @@
     "kitsu_id": 51169,
     "livechart_id": 13890,
     "mal_id": 65326,
-    "anime-planet_id": "booty-royale-never-go-down-without-a-fight"
+    "anime-planet_id": "booty-royale-never-go-down-without-a-fight",
+    "animenewsnetwork_id": 40872,
+    "simkl_id": 3318654,
+    "animecountdown_id": 3318654
   },
   {
     "type": "TV",
@@ -409152,7 +409155,9 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65687
+    "mal_id": 65687,
+    "kitsu_id": 47057,
+    "anime-planet_id": "ahiru-ga-tonda-hi"
   },
   {
     "type": "SPECIAL",
@@ -409185,7 +409190,12 @@
   },
   {
     "type": "UNKNOWN",
-    "mal_id": 65695
+    "mal_id": 65695,
+    "animenewsnetwork_id": 41668,
+    "kitsu_id": 51266,
+    "livechart_id": 13979,
+    "simkl_id": 3369046,
+    "animecountdown_id": 3369046
   },
   {
     "type": "SPECIAL",
@@ -409235,10 +409245,7 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65703
-  },
-  {
-    "type": "MOVIE",
+    "mal_id": 65703,
     "anilist_id": 220953
   },
   {
@@ -409248,7 +409255,8 @@
   {
     "type": "ONA",
     "kitsu_id": 51253,
-    "mal_id": 65517
+    "mal_id": 65517,
+    "anilist_id": 221557
   },
   {
     "type": "ONA",
@@ -409359,7 +409367,9 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65705
+    "mal_id": 65705,
+    "kitsu_id": 45573,
+    "anime-planet_id": "gyuunyuu-no-fumoto"
   },
   {
     "type": "SPECIAL",
@@ -409394,7 +409404,8 @@
   },
   {
     "type": "OVA",
-    "mal_id": 65566
+    "mal_id": 65566,
+    "anilist_id": 220266
   },
   {
     "type": "SPECIAL",
@@ -409442,7 +409453,10 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65684
+    "mal_id": 65684,
+    "anisearch_id": 13109,
+    "kitsu_id": 50293,
+    "anime-planet_id": "kaijuu-furo"
   },
   {
     "type": "SPECIAL",
@@ -409481,7 +409495,8 @@
   {
     "type": "OVA",
     "anisearch_id": 22091,
-    "mal_id": 65569
+    "mal_id": 65569,
+    "anilist_id": 212960
   },
   {
     "type": "SPECIAL",
@@ -409496,7 +409511,10 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65686
+    "mal_id": 65686,
+    "anisearch_id": 10752,
+    "kitsu_id": 13937,
+    "anime-planet_id": "anti-chaos"
   },
   {
     "type": "ONA",
@@ -409535,7 +409553,8 @@
   {
     "type": "ONA",
     "livechart_id": 13876,
-    "mal_id": 65645
+    "mal_id": 65645,
+    "animenewsnetwork_id": 40745
   },
   {
     "type": "MOVIE",
@@ -409557,16 +409576,15 @@
   {
     "type": "TV",
     "livechart_id": 13955,
-    "mal_id": 65584
-  },
-  {
-    "type": "TV",
-    "anilist_id": 220422,
-    "kitsu_id": 51257
+    "mal_id": 65584,
+    "anilist_id": 220422
   },
   {
     "type": "MOVIE",
-    "mal_id": 65674
+    "mal_id": 65674,
+    "anisearch_id": 12535,
+    "kitsu_id": 45882,
+    "anime-planet_id": "mrs-kabagodzilla"
   },
   {
     "type": "ONA",
@@ -409609,7 +409627,8 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65685
+    "mal_id": 65685,
+    "anime-planet_id": "okuba-ni-sayonara"
   },
   {
     "type": "TV",
@@ -409630,15 +409649,13 @@
   {
     "type": "ONA",
     "livechart_id": 13983,
-    "mal_id": 65651
-  },
-  {
-    "type": "ONA",
+    "mal_id": 65651,
     "anilist_id": 220663
   },
   {
     "type": "OVA",
-    "mal_id": 65567
+    "mal_id": 65567,
+    "anilist_id": 220346
   },
   {
     "type": "ONA",
@@ -409670,7 +409687,8 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65683
+    "mal_id": 65683,
+    "anime-planet_id": "reikyuugyo-no-lullaby"
   },
   {
     "type": "SPECIAL",
@@ -409683,7 +409701,8 @@
   {
     "type": "OVA",
     "anisearch_id": 22077,
-    "mal_id": 65568
+    "mal_id": 65568,
+    "anilist_id": 218931
   },
   {
     "type": "ONA",
@@ -409705,10 +409724,7 @@
   {
     "type": "UNKNOWN",
     "livechart_id": 13974,
-    "mal_id": 65663
-  },
-  {
-    "type": "UNKNOWN",
+    "mal_id": 65663,
     "anilist_id": 220760
   },
   {
@@ -409721,7 +409737,9 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65671
+    "mal_id": 65671,
+    "kitsu_id": 45140,
+    "anime-planet_id": "senshokutai-no-koibito"
   },
   {
     "type": "ONA",
@@ -409751,7 +409769,8 @@
   {
     "type": "ONA",
     "animenewsnetwork_id": 41446,
-    "mal_id": 65605
+    "mal_id": 65605,
+    "anisearch_id": 22026
   },
   {
     "type": "SPECIAL",
@@ -409763,7 +409782,8 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65702
+    "mal_id": 65702,
+    "anime-planet_id": "shoujo-icon"
   },
   {
     "type": "ONA",
@@ -409819,7 +409839,9 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65697
+    "mal_id": 65697,
+    "kitsu_id": 45918,
+    "anime-planet_id": "the-balloon-catcher"
   },
   {
     "type": "TV",
@@ -409851,7 +409873,8 @@
   {
     "type": "UNKNOWN",
     "livechart_id": 13966,
-    "mal_id": 65616
+    "mal_id": 65616,
+    "anime-planet_id": "uchuu-senkan-yamato-kanketsu-hen-zero-mugen-kouro"
   },
   {
     "type": "SPECIAL",
@@ -409932,5 +409955,17 @@
   {
     "type": "MOVIE",
     "mal_id": 65559
+  },
+  {
+    "type": "TV",
+    "animenewsnetwork_id": 40689,
+    "themoviedb_id": {
+      "tv": 339051
+    },
+    "tvdb_id": 484002,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   }
 ]

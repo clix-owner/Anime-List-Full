@@ -23495,6 +23495,11 @@
           "relation": "PREQUEL",
           "anilist_id": 182205,
           "mal_id": 59970
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 221468,
+          "mal_id": 65815
         }
       ]
     },
@@ -25985,7 +25990,7 @@
     },
     {
       "anilist_id": 220422,
-      "mal_id": null,
+      "mal_id": 65584,
       "missing": [
         "tvdb_id",
         "imdb_id",

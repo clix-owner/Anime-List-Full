@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T09:24:57Z",
+  "generated_at": "2026-12-26T09:00:10Z",
   "builder_version": "v12.0-conservative-season-mappings",
   "build_mode": "incremental",
   "effective_full_reconciliation": false,
   "schema": "Fribb anime-list-full compatible superset",
   "main_file_has_custom_fields": false,
   "source_changes": {
-    "fribb_baseline": true,
+    "fribb_baseline": false,
     "base_mapping": true,
-    "animeapi": true,
+    "animeapi": false,
     "anidb_titles": true,
     "scudlee": false
   },
-  "final_file_sha256": "b3f4ef626b37bbf279f3ac2872357aa4e0ad6c9cefd200ca4ce36a27b19e64ba",
+  "final_file_sha256": "994195c6c30de4ede5cb8f69cc091107f52f67cf879082f9f897fdbb25379144",
   "fribb_baseline": {
     "records": 40072,
     "with_mal_id": 31167,
@@ -21,8 +21,8 @@
     "preservation_check": "not-required-in-incremental"
   },
   "anilist_official_verification": {
-    "targets": 10984,
-    "resolved": 959,
+    "targets": 10751,
+    "resolved": 641,
     "rolling_daily_batch": 1000
   },
   "sources": [
@@ -36,33 +36,33 @@
     "TMDB API"
   ],
   "counts": {
-    "records": 35172,
+    "records": 35169,
     "with_mal_id": 31369,
-    "with_anilist_id": 22723,
+    "with_anilist_id": 22728,
     "with_anidb_id": 16407,
-    "with_kitsu_id": 21121,
-    "with_animenewsnetwork_id": 12408,
-    "with_anime-planet_id": 24828,
-    "with_anisearch_id": 20089,
-    "with_livechart_id": 12451,
-    "with_simkl_id": 14892,
-    "with_animecountdown_id": 14892,
-    "with_tvdb_id": 8952,
+    "with_kitsu_id": 21128,
+    "with_animenewsnetwork_id": 12412,
+    "with_anime-planet_id": 24839,
+    "with_anisearch_id": 20093,
+    "with_livechart_id": 12452,
+    "with_simkl_id": 14894,
+    "with_animecountdown_id": 14894,
+    "with_tvdb_id": 8953,
     "with_imdb_id": 10173,
-    "with_themoviedb_id": 10913,
-    "with_season": 8147,
+    "with_themoviedb_id": 10914,
+    "with_season": 8148,
     "with_episode_offset": 739,
-    "records_above_fribb_baseline": -4900,
+    "records_above_fribb_baseline": -4903,
     "new_records_appended_this_run": 0,
     "fribb_rows_enriched": 0,
-    "fribb_updates_merged_into_previous": 520,
-    "fribb_new_records_merged_into_previous": 5793,
+    "fribb_updates_merged_into_previous": 408,
+    "fribb_new_records_merged_into_previous": 5633,
     "new_mal_ids_detected": 0,
-    "records_updated": 1714,
-    "records_unchanged_after_recheck": 25587,
-    "anilist_verified": 959,
+    "records_updated": 1723,
+    "records_unchanged_after_recheck": 25699,
+    "anilist_verified": 641,
     "anilist_conflicts_preserved_from_fribb": 0,
     "fallback_title_matches": 1916,
-    "mal_without_anidb_mapping": 12561
+    "mal_without_anidb_mapping": 12663
   }
 }

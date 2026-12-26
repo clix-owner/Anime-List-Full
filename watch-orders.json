@@ -8940,6 +8940,7 @@
     "40233": "franchise-40233",
     "55151": "franchise-40233",
     "61556": "franchise-40233",
+    "65517": "franchise-40233",
     "40103": "franchise-40103",
     "41199": "franchise-40103",
     "40267": "franchise-40267",
@@ -9512,8 +9513,8 @@
     "44235": "franchise-44235",
     "51986": "franchise-44235",
     "57910": "franchise-44235",
-    "60411": "franchise-44235",
     "64785": "franchise-44235",
+    "60411": "franchise-44235",
     "20799": "franchise-20799",
     "44225": "franchise-20799",
     "63221": "franchise-20799",
@@ -12571,7 +12572,7 @@
           "title": "ONE PIECE FILM: GOD VALLEY",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "2027-01-01",
+          "start_date": "2027-08-06",
           "essential": false
         },
         {
@@ -44422,7 +44423,7 @@
           "title": "Shin Oishinbo",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-05",
+          "start_date": "2027-01-02",
           "essential": false
         }
       ],
@@ -80455,7 +80456,7 @@
         {
           "anilist_id": 10884,
           "mal_id": 10884,
-          "title": "Saki -  Episode of Side A",
+          "title": "Saki - Episode of Side A",
           "type": "TV",
           "episodes": 12,
           "start_date": "2012-04-09",
@@ -131515,7 +131516,7 @@
           "title": "Komadori Mofmof Parade",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-10",
           "essential": false
         },
         {
@@ -133663,7 +133664,7 @@
         {
           "anilist_id": 104459,
           "mal_id": 38474,
-          "title": "LAID-BACK CAMP SEASON2",
+          "title": "Laid-Back Camp Season 2",
           "type": "TV",
           "episodes": 13,
           "start_date": "2021-01-07",
@@ -133728,7 +133729,7 @@
         {
           "anilist_id": 104459,
           "mal_id": 38474,
-          "title": "LAID-BACK CAMP SEASON2",
+          "title": "Laid-Back Camp Season 2",
           "type": "TV",
           "episodes": 13,
           "start_date": "2021-01-07",
@@ -140089,7 +140090,7 @@
         {
           "anilist_id": 217331,
           "mal_id": 63129,
-          "title": "Tensei Shitara Slime Datta Ken 4th Season Part 3",
+          "title": "Tensei Shitara Slime Datta Ken 4th Season Part 3 & Part 4",
           "type": "TV",
           "episodes": null,
           "start_date": "2027-07-01",
@@ -140163,7 +140164,7 @@
         {
           "anilist_id": 217331,
           "mal_id": 63129,
-          "title": "Tensei Shitara Slime Datta Ken 4th Season Part 3",
+          "title": "Tensei Shitara Slime Datta Ken 4th Season Part 3 & Part 4",
           "type": "TV",
           "episodes": null,
           "start_date": "2027-07-01",
@@ -154881,6 +154882,15 @@
           "episodes": 52,
           "start_date": "2026-01-09",
           "essential": false
+        },
+        {
+          "anilist_id": 221557,
+          "mal_id": 65517,
+          "title": "The Great Ruler 3",
+          "type": "ONA",
+          "episodes": 52,
+          "start_date": "2026-12-25",
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -157936,7 +157946,7 @@
         {
           "anilist_id": 218493,
           "mal_id": 65209,
-          "title": "Wan Sheng Jie Specials: Gubao de Mimi",
+          "title": "All Saints Street Special: The Secret of the Old Castle",
           "type": "ONA",
           "episodes": 3,
           "start_date": "2026-10-31",
@@ -166475,6 +166485,15 @@
           "essential": true
         },
         {
+          "anilist_id": 214973,
+          "mal_id": 64785,
+          "title": "PUI PUI Molcar SPECIAL: Special Cake wa Doko?",
+          "type": "SPECIAL",
+          "episodes": 1,
+          "start_date": "2027-01-10",
+          "essential": false
+        },
+        {
           "anilist_id": 185260,
           "mal_id": 60411,
           "title": "PUI PUI Molcar the Movie MOLMAX (Zoku-hen)",
@@ -166482,15 +166501,6 @@
           "episodes": 1,
           "start_date": null,
           "essential": true
-        },
-        {
-          "anilist_id": 214973,
-          "mal_id": 64785,
-          "title": "PUI PUI Molcar Special",
-          "type": "SPECIAL",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
         }
       ],
       "chronological_order": [
@@ -175918,10 +175928,10 @@
         {
           "anilist_id": 219714,
           "mal_id": 65350,
-          "title": "SPY×FAMILY Season 4",
+          "title": "SPY x FAMILY Season 4",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-10-01",
           "essential": true
         },
         {
@@ -175974,10 +175984,10 @@
         {
           "anilist_id": 219714,
           "mal_id": 65350,
-          "title": "SPY×FAMILY Season 4",
+          "title": "SPY x FAMILY Season 4",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-10-01",
           "essential": true
         }
       ]
@@ -182074,7 +182084,7 @@
         {
           "anilist_id": 215693,
           "mal_id": 64535,
-          "title": "Li Shiya",
+          "title": "The Girl Downstairs 2「Shia」",
           "type": "ONA",
           "episodes": null,
           "start_date": "2027-01-01",
@@ -182094,7 +182104,7 @@
         {
           "anilist_id": 215693,
           "mal_id": 64535,
-          "title": "Li Shiya",
+          "title": "The Girl Downstairs 2「Shia」",
           "type": "ONA",
           "episodes": null,
           "start_date": "2027-01-01",
@@ -183426,7 +183436,7 @@
           "mal_id": 65119,
           "title": "Maomao no Hitorigoto 3rd Season",
           "type": "ONA",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-05",
           "essential": false
         },
@@ -189832,10 +189842,10 @@
         {
           "anilist_id": 217011,
           "mal_id": 65025,
-          "title": "Neko to Ryuu 2nd Season",
+          "title": "The Cat and the Dragon Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-09",
           "essential": true
         }
       ],
@@ -189852,10 +189862,10 @@
         {
           "anilist_id": 217011,
           "mal_id": 65025,
-          "title": "Neko to Ryuu 2nd Season",
+          "title": "The Cat and the Dragon Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-09",
           "essential": true
         }
       ]
@@ -190264,10 +190274,10 @@
         {
           "anilist_id": 217070,
           "mal_id": 65032,
-          "title": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+          "title": "Though I Am an Inept Villainess Cour 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-10",
           "essential": true
         }
       ],
@@ -190284,10 +190294,10 @@
         {
           "anilist_id": 217070,
           "mal_id": 65032,
-          "title": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+          "title": "Though I Am an Inept Villainess Cour 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-10",
           "essential": true
         }
       ]
@@ -192174,7 +192184,7 @@
           "mal_id": 65409,
           "title": "GelPiyo 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 10,
           "start_date": "2026-10-21",
           "essential": true
         }
@@ -192194,7 +192204,7 @@
           "mal_id": 65409,
           "title": "GelPiyo 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 10,
           "start_date": "2026-10-21",
           "essential": true
         }
