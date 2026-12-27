@@ -286335,7 +286335,8 @@
     "mal_id": 64539,
     "animenewsnetwork_id": 40278,
     "anime-planet_id": "alien-stage-the-animation",
-    "kitsu_id": 50832
+    "kitsu_id": 50832,
+    "anisearch_id": 22066
   },
   {
     "type": "OVA",
@@ -348382,10 +348383,7 @@
   },
   {
     "type": "SPECIAL",
-    "mal_id": 38420
-  },
-  {
-    "type": "SPECIAL",
+    "mal_id": 38420,
     "anilist_id": 183827
   },
   {
@@ -356240,7 +356238,8 @@
   },
   {
     "type": "SPECIAL",
-    "mal_id": 55807
+    "mal_id": 55807,
+    "anime-planet_id": "shimon-oh-my-god"
   },
   {
     "type": "SPECIAL",
@@ -376276,7 +376275,8 @@
     "mal_id": 63811,
     "anime-planet_id": "the-vermilion-mask-part-ii",
     "animenewsnetwork_id": 40632,
-    "livechart_id": 13574
+    "livechart_id": 13574,
+    "anilist_id": 221650
   },
   {
     "type": "MOVIE",
@@ -386745,7 +386745,9 @@
     },
     "themoviedb_id": {
       "tv": 61374
-    }
+    },
+    "simkl_id": 499586,
+    "animecountdown_id": 499586
   },
   {
     "type": "OVA",
@@ -392644,7 +392646,8 @@
     "animecountdown_id": 3196710,
     "anime-planet_id": "the-eternal-supreme-li-yunxiao",
     "simkl_id": 3196710,
-    "kitsu_id": 50976
+    "kitsu_id": 50976,
+    "anisearch_id": 21811
   },
   {
     "type": "ONA",
@@ -405209,8 +405212,7 @@
   },
   {
     "type": "UNKNOWN",
-    "mal_id": 64875,
-    "anisearch_id": 21897
+    "mal_id": 64875
   },
   {
     "type": "UNKNOWN",
@@ -406345,7 +406347,8 @@
   {
     "type": "TV",
     "mal_id": 65023,
-    "livechart_id": 13814
+    "livechart_id": 13814,
+    "anilist_id": 221292
   },
   {
     "type": "SPECIAL",
@@ -406375,7 +406378,9 @@
   },
   {
     "type": "ONA",
-    "mal_id": 65001
+    "mal_id": 65001,
+    "simkl_id": 3114950,
+    "animecountdown_id": 3114950
   },
   {
     "type": "ONA",
@@ -407848,7 +407853,10 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65293
+    "mal_id": 65293,
+    "anisearch_id": 20019,
+    "simkl_id": 2678596,
+    "animecountdown_id": 2678596
   },
   {
     "type": "MOVIE",
@@ -408290,7 +408298,10 @@
     "anisearch_id": 22086,
     "kitsu_id": 51160,
     "livechart_id": 13881,
-    "mal_id": 65300
+    "mal_id": 65300,
+    "animenewsnetwork_id": 40787,
+    "simkl_id": 3312092,
+    "animecountdown_id": 3312092
   },
   {
     "type": "SPECIAL",
@@ -408670,7 +408681,12 @@
     "type": "ONA",
     "animenewsnetwork_id": 40857,
     "mal_id": 65422,
-    "livechart_id": 13938
+    "livechart_id": 13938,
+    "anisearch_id": 22174,
+    "tvdb_id": 486343,
+    "themoviedb_id": {
+      "tv": 346386
+    }
   },
   {
     "type": "SPECIAL",
@@ -408955,7 +408971,8 @@
   },
   {
     "type": "TV",
-    "mal_id": 65485
+    "mal_id": 65485,
+    "animenewsnetwork_id": 40489
   },
   {
     "type": "SPECIAL",
@@ -409413,7 +409430,9 @@
   },
   {
     "type": "MOVIE",
-    "mal_id": 65696
+    "mal_id": 65696,
+    "anisearch_id": 12496,
+    "kitsu_id": 48192
   },
   {
     "type": "TV",
@@ -409612,7 +409631,12 @@
     "type": "ONA",
     "anime-planet_id": "ninja-skooler-pilot-film",
     "livechart_id": 13889,
-    "mal_id": 65615
+    "mal_id": 65615,
+    "themoviedb_id": {
+      "movie": [
+        1819630
+      ]
+    }
   },
   {
     "type": "TV",
@@ -409955,6 +409979,18 @@
   {
     "type": "MOVIE",
     "mal_id": 65559
+  },
+  {
+    "type": "TV",
+    "animenewsnetwork_id": 40689,
+    "themoviedb_id": {
+      "tv": 339051
+    },
+    "tvdb_id": 484002,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "franchise_count": 2785,
+  "franchise_count": 2786,
   "by_mal_id": {
     "1": "franchise-1",
     "4037": "franchise-1",
@@ -10492,6 +10492,7 @@
     "61891": "franchise-61891",
     "58811": "franchise-61891",
     "63181": "franchise-61891",
+    "65023": "franchise-61891",
     "58822": "franchise-58822",
     "62469": "franchise-58822",
     "58853": "franchise-58853",
@@ -10683,6 +10684,8 @@
     "64180": "franchise-59961",
     "61983": "franchise-61983",
     "65335": "franchise-61983",
+    "61999": "franchise-61999",
+    "63811": "franchise-61999",
     "62001": "franchise-62001",
     "65024": "franchise-62001",
     "61564": "franchise-61564",
@@ -13208,7 +13211,7 @@
         {
           "anilist_id": 517,
           "mal_id": 517,
-          "title": "School Rumble OVA",
+          "title": "School Rumble Extra Class",
           "type": "OVA",
           "episodes": 2,
           "start_date": "2005-12-22",
@@ -13226,7 +13229,7 @@
         {
           "anilist_id": 4015,
           "mal_id": 4015,
-          "title": "School Rumble Third Term",
+          "title": "School Rumble San Gakki",
           "type": "OVA",
           "episodes": 2,
           "start_date": "2008-07-17",
@@ -13246,7 +13249,7 @@
         {
           "anilist_id": 517,
           "mal_id": 517,
-          "title": "School Rumble OVA",
+          "title": "School Rumble Extra Class",
           "type": "OVA",
           "episodes": 2,
           "start_date": "2005-12-22",
@@ -13264,7 +13267,7 @@
         {
           "anilist_id": 4015,
           "mal_id": 4015,
-          "title": "School Rumble Third Term",
+          "title": "School Rumble San Gakki",
           "type": "OVA",
           "episodes": 2,
           "start_date": "2008-07-17",
@@ -27329,7 +27332,7 @@
         {
           "anilist_id": 1401,
           "mal_id": 1401,
-          "title": "Bible Black: New Testement",
+          "title": "Bible Black: New Testament",
           "type": "OVA",
           "episodes": 6,
           "start_date": "2004-04-25",
@@ -27385,7 +27388,7 @@
         {
           "anilist_id": 1401,
           "mal_id": 1401,
-          "title": "Bible Black: New Testement",
+          "title": "Bible Black: New Testament",
           "type": "OVA",
           "episodes": 6,
           "start_date": "2004-04-25",
@@ -187354,6 +187357,15 @@
           "episodes": 12,
           "start_date": "2026-10-02",
           "essential": false
+        },
+        {
+          "anilist_id": 221292,
+          "mal_id": 65023,
+          "title": "Tougen Anki: Nikko・Kegon no Taki-hen Part 2",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2027-04-01",
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -191252,6 +191264,42 @@
           "type": "TV",
           "episodes": null,
           "start_date": null,
+          "essential": true
+        }
+      ]
+    },
+    "franchise-61999": {
+      "franchise_id": "franchise-61999",
+      "franchise_name": "The Vermilion Mask",
+      "curated": false,
+      "release_order": [
+        {
+          "anilist_id": 195571,
+          "mal_id": 61999,
+          "title": "The Vermilion Mask",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2026-10-10",
+          "essential": true
+        },
+        {
+          "anilist_id": 221650,
+          "mal_id": 63811,
+          "title": "Shuiro no Kamen Part 2",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2027-04-01",
+          "essential": false
+        }
+      ],
+      "chronological_order": [
+        {
+          "anilist_id": 195571,
+          "mal_id": 61999,
+          "title": "The Vermilion Mask",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2026-10-10",
           "essential": true
         }
       ]

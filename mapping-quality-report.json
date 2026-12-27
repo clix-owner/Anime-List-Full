@@ -23041,6 +23041,22 @@
       "relations": []
     },
     {
+      "anilist_id": 221650,
+      "mal_id": 63811,
+      "missing": [
+        "tvdb_id",
+        "imdb_id",
+        "themoviedb_id"
+      ],
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 195571,
+          "mal_id": 61999
+        }
+      ]
+    },
+    {
       "anilist_id": 10541,
       "mal_id": 10541,
       "missing": [
@@ -25333,6 +25349,22 @@
         "themoviedb_id"
       ],
       "relations": []
+    },
+    {
+      "anilist_id": 221292,
+      "mal_id": 65023,
+      "missing": [
+        "tvdb_id",
+        "imdb_id",
+        "themoviedb_id"
+      ],
+      "relations": [
+        {
+          "relation": "PREQUEL",
+          "anilist_id": 204650,
+          "mal_id": 63181
+        }
+      ]
     },
     {
       "anilist_id": 217013,
