@@ -16056,8 +16056,8 @@
       "anilist_id": 179294,
       "mal_id": 59266,
       "missing": [
-        "themoviedb_id",
-        "season.tvdb"
+        "season.tvdb",
+        "season.tmdb"
       ],
       "relations": []
     },

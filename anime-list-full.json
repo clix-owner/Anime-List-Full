@@ -265045,7 +265045,10 @@
     "tvdb_id": 452090,
     "imdb_id": [
       "tt52447452"
-    ]
+    ],
+    "themoviedb_id": {
+      "tv": 324613
+    }
   },
   {
     "type": "TV",
@@ -409979,6 +409982,18 @@
   {
     "type": "MOVIE",
     "mal_id": 65559
+  },
+  {
+    "type": "TV",
+    "animenewsnetwork_id": 40689,
+    "themoviedb_id": {
+      "tv": 339051
+    },
+    "tvdb_id": 484002,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
