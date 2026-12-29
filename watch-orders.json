@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "franchise_count": 2786,
+  "franchise_count": 2785,
   "by_mal_id": {
     "1": "franchise-1",
     "4037": "franchise-1",
@@ -7208,9 +7208,6 @@
     "33362": "franchise-30375",
     "36537": "franchise-30375",
     "36536": "franchise-30375",
-    "24967": "franchise-24967",
-    "34107": "franchise-24967",
-    "34759": "franchise-24967",
     "30544": "franchise-30544",
     "41153": "franchise-30544",
     "31737": "franchise-30544",
@@ -26513,7 +26510,7 @@
         {
           "anilist_id": 14957,
           "mal_id": 14957,
-          "title": "Shakugan no  SHANA: Naze Nani Shana 2",
+          "title": "Shakugan no SHANA: Naze Nani Shana 2",
           "type": "SPECIAL",
           "episodes": 8,
           "start_date": "2008-01-25",
@@ -106982,7 +106979,7 @@
         {
           "anilist_id": 17391,
           "mal_id": 17391,
-          "title": "Senyuu. OVAs",
+          "title": "Senyuu. OVA",
           "type": "SPECIAL",
           "episodes": 4,
           "start_date": "2013-04-24",
@@ -116306,7 +116303,7 @@
         {
           "anilist_id": 20803,
           "mal_id": 23735,
-          "title": "Kenzen Robo Daimidaler Mini OVAs",
+          "title": "Kenzen Robo Daimidaler Kenzen Mini OVA",
           "type": "SPECIAL",
           "episodes": 6,
           "start_date": "2014-07-25",
@@ -122981,51 +122978,6 @@
           "type": "TV",
           "episodes": 12,
           "start_date": "2019-07-01",
-          "essential": true
-        }
-      ]
-    },
-    "franchise-24967": {
-      "franchise_id": "franchise-24967",
-      "franchise_name": "Sinful Sis",
-      "curated": false,
-      "release_order": [
-        {
-          "anilist_id": 21124,
-          "mal_id": 24967,
-          "title": "Sinful Sis",
-          "type": "OVA",
-          "episodes": 1,
-          "start_date": "2014-08-29",
-          "essential": true
-        },
-        {
-          "anilist_id": 97773,
-          "mal_id": 34107,
-          "title": "Iizuka-senpai × Blazer: Ane Kyun! Yori THE ANIMATION",
-          "type": "OVA",
-          "episodes": 1,
-          "start_date": "2016-11-04",
-          "essential": false
-        },
-        {
-          "anilist_id": 98080,
-          "mal_id": 34759,
-          "title": "Green Eyes",
-          "type": "OVA",
-          "episodes": 1,
-          "start_date": "2017-02-03",
-          "essential": false
-        }
-      ],
-      "chronological_order": [
-        {
-          "anilist_id": 21124,
-          "mal_id": 24967,
-          "title": "Sinful Sis",
-          "type": "OVA",
-          "episodes": 1,
-          "start_date": "2014-08-29",
           "essential": true
         }
       ]
