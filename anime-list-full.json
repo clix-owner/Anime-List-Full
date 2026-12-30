@@ -27678,7 +27678,15 @@
     "livechart_id": 9071,
     "mal_id": 5025,
     "simkl_id": 41095,
-    "animenewsnetwork_id": 8221
+    "animenewsnetwork_id": 8221,
+    "imdb_id": [
+      "tt2145148"
+    ],
+    "themoviedb_id": {
+      "movie": [
+        170807
+      ]
+    }
   },
   {
     "anidb_id": 1423
@@ -32948,7 +32956,16 @@
     "kitsu_id": 2547,
     "livechart_id": 8490,
     "mal_id": 2791,
-    "simkl_id": 40654
+    "simkl_id": 40654,
+    "imdb_id": [
+      "tt1951186",
+      "tt4150064"
+    ],
+    "themoviedb_id": {
+      "movie": [
+        336044
+      ]
+    }
   },
   {
     "type": "TV",
@@ -68057,7 +68074,12 @@
     "simkl_id": 39927,
     "imdb_id": [
       "tt14029862"
-    ]
+    ],
+    "themoviedb_id": {
+      "movie": [
+        1029836
+      ]
+    }
   },
   {
     "type": "TV",
@@ -80774,7 +80796,15 @@
     "kitsu_id": 4152,
     "mal_id": 5549,
     "simkl_id": 38357,
-    "animenewsnetwork_id": 8222
+    "animenewsnetwork_id": 8222,
+    "imdb_id": [
+      "tt6527848"
+    ],
+    "themoviedb_id": {
+      "movie": [
+        170808
+      ]
+    }
   },
   {
     "type": "OVA",
@@ -107841,7 +107871,15 @@
     "kitsu_id": 5299,
     "livechart_id": 6596,
     "mal_id": 8339,
-    "simkl_id": 36350
+    "simkl_id": 36350,
+    "imdb_id": [
+      "tt8351268"
+    ],
+    "themoviedb_id": {
+      "movie": [
+        802060
+      ]
+    }
   },
   {
     "type": "MOVIE",
@@ -115408,7 +115446,15 @@
     "kitsu_id": 5890,
     "livechart_id": 7215,
     "mal_id": 9824,
-    "simkl_id": 39596
+    "simkl_id": 39596,
+    "imdb_id": [
+      "tt14069012"
+    ],
+    "themoviedb_id": {
+      "movie": [
+        578374
+      ]
+    }
   },
   {
     "type": "MOVIE",
@@ -257269,7 +257315,18 @@
     "livechart_id": 12346,
     "mal_id": 56732,
     "simkl_id": 2263620,
-    "animenewsnetwork_id": 30078
+    "animenewsnetwork_id": 30078,
+    "imdb_id": [
+      "tt14061838"
+    ],
+    "themoviedb_id": {
+      "tv": 118821
+    },
+    "tvdb_id": 398193,
+    "season": {
+      "tvdb": 2,
+      "tmdb": 2
+    }
   },
   {
     "type": "TV",
@@ -267049,7 +267106,18 @@
     "livechart_id": 12848,
     "mal_id": 59928,
     "simkl_id": 2638830,
-    "animenewsnetwork_id": 33607
+    "animenewsnetwork_id": 33607,
+    "imdb_id": [
+      "tt28534254"
+    ],
+    "themoviedb_id": {
+      "tv": 229676
+    },
+    "tvdb_id": 417147,
+    "season": {
+      "tvdb": 2,
+      "tmdb": 2
+    }
   },
   {
     "type": "TV",
@@ -272066,7 +272134,18 @@
     "kitsu_id": 49744,
     "livechart_id": 13113,
     "mal_id": 61304,
-    "simkl_id": 2747898
+    "simkl_id": 2747898,
+    "imdb_id": [
+      "tt32550272"
+    ],
+    "themoviedb_id": {
+      "tv": 258994
+    },
+    "tvdb_id": 449988,
+    "season": {
+      "tvdb": 2,
+      "tmdb": 2
+    }
   },
   {
     "type": "TV",
@@ -278832,7 +278911,18 @@
     "kitsu_id": 50401,
     "livechart_id": 13441,
     "mal_id": 63139,
-    "simkl_id": 2970780
+    "simkl_id": 2970780,
+    "imdb_id": [
+      "tt17069148"
+    ],
+    "themoviedb_id": {
+      "tv": 207332
+    },
+    "tvdb_id": 423732,
+    "season": {
+      "tvdb": 2,
+      "tmdb": 2
+    }
   },
   {
     "type": "MOVIE",
@@ -281003,7 +281093,11 @@
     "kitsu_id": 51223,
     "imdb_id": [
       "tt43691476"
-    ]
+    ],
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -281588,7 +281682,12 @@
     "anime-planet_id": "the-ribbon-hero",
     "imdb_id": [
       "tt42186253"
-    ]
+    ],
+    "themoviedb_id": {
+      "movie": [
+        1679730
+      ]
+    }
   },
   {
     "type": "ONA",
@@ -281888,7 +281987,10 @@
     "anisearch_id": 21571,
     "simkl_id": 3124408,
     "animecountdown_id": 3124408,
-    "anime-planet_id": "omae-tanuki-ni-naranee-ka"
+    "anime-planet_id": "omae-tanuki-ni-naranee-ka",
+    "imdb_id": [
+      "tt53893010"
+    ]
   },
   {
     "type": "TV",
@@ -282407,7 +282509,11 @@
       "tv": 337733
     },
     "tvdb_id": 479650,
-    "kitsu_id": 51236
+    "kitsu_id": 51236,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -294104,7 +294210,22 @@
     "anidb_id": 20241,
     "animecountdown_id": 3203584,
     "anime-planet_id": "my-hero-academia-i-am-a-hero-too",
-    "simkl_id": 3203584
+    "simkl_id": 3203584,
+    "imdb_id": [
+      "tt43677790"
+    ],
+    "themoviedb_id": {
+      "tv": 65930
+    },
+    "tvdb_id": 305074,
+    "season": {
+      "tvdb": 0,
+      "tmdb": 0
+    },
+    "episode_offset": {
+      "tvdb": 23,
+      "tmdb": 18
+    }
   },
   {
     "type": "SPECIAL",
@@ -326076,7 +326197,18 @@
     "animenewsnetwork_id": 38844,
     "anime-planet_id": "i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2nd-season",
     "anisearch_id": 21340,
-    "simkl_id": 3064460
+    "simkl_id": 3064460,
+    "imdb_id": [
+      "tt27417996"
+    ],
+    "themoviedb_id": {
+      "tv": 208493
+    },
+    "tvdb_id": 423653,
+    "season": {
+      "tvdb": 2,
+      "tmdb": 2
+    }
   },
   {
     "type": "OVA",
@@ -336302,7 +336434,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt48883837"
+    ]
   },
   {
     "type": "SPECIAL",
@@ -345276,7 +345411,18 @@
     "anime-planet_id": "marriagetoxin-2nd-season",
     "anisearch_id": 21766,
     "livechart_id": 13707,
-    "simkl_id": 3169196
+    "simkl_id": 3169196,
+    "imdb_id": [
+      "tt39122769"
+    ],
+    "themoviedb_id": {
+      "tv": 301944
+    },
+    "tvdb_id": 468734,
+    "season": {
+      "tvdb": 2,
+      "tmdb": 2
+    }
   },
   {
     "type": "ONA",
@@ -357614,7 +357760,22 @@
     "anime-planet_id": "one-punch-man-3-part-ii",
     "anisearch_id": 21144,
     "simkl_id": 2978034,
-    "livechart_id": 13463
+    "livechart_id": 13463,
+    "imdb_id": [
+      "tt4508902"
+    ],
+    "themoviedb_id": {
+      "tv": 63926
+    },
+    "tvdb_id": 293088,
+    "season": {
+      "tvdb": 3,
+      "tmdb": 3
+    },
+    "episode_offset": {
+      "tvdb": 12,
+      "tmdb": 12
+    }
   },
   {
     "type": "SPECIAL",
@@ -404088,7 +404249,10 @@
     "anime-planet_id": "yura-yura-q",
     "livechart_id": 13737,
     "mal_id": 64643,
-    "anisearch_id": 21859
+    "anisearch_id": 21859,
+    "imdb_id": [
+      "tt53578790"
+    ]
   },
   {
     "imdb_id": [
@@ -404460,7 +404624,14 @@
       "tt43646017"
     ],
     "tvdb_id": 479947,
-    "kitsu_id": 51227
+    "kitsu_id": 51227,
+    "themoviedb_id": {
+      "tv": 327489
+    },
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "SPECIAL",
@@ -405143,7 +405314,19 @@
     "simkl_id": 3275786,
     "imdb_id": [
       "tt46656123"
-    ]
+    ],
+    "themoviedb_id": {
+      "movie": [
+        1777750
+      ]
+    },
+    "tvdb_id": 72454,
+    "season": {
+      "tvdb": 0
+    },
+    "episode_offset": {
+      "tvdb": 84
+    }
   },
   {
     "type": "MOVIE",
@@ -405704,7 +405887,18 @@
     "mal_id": 64950,
     "simkl_id": 3244808,
     "anime-planet_id": "sss-class-revival-hunter",
-    "anisearch_id": 22001
+    "anisearch_id": 22001,
+    "imdb_id": [
+      "tt48280040"
+    ],
+    "themoviedb_id": {
+      "tv": 334591
+    },
+    "tvdb_id": 482319,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -408021,7 +408215,10 @@
     "season": {
       "tvdb": 1,
       "tmdb": 1
-    }
+    },
+    "imdb_id": [
+      "tt50903662"
+    ]
   },
   {
     "type": "ONA",
@@ -409982,6 +410179,18 @@
   {
     "type": "MOVIE",
     "mal_id": 65559
+  },
+  {
+    "type": "TV",
+    "animenewsnetwork_id": 40689,
+    "themoviedb_id": {
+      "tv": 339051
+    },
+    "tvdb_id": 484002,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",

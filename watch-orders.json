@@ -74366,13 +74366,13 @@
     },
     "franchise-35403": {
       "franchise_id": "franchise-35403",
-      "franchise_name": "Manga Revue Haru",
+      "franchise_name": "Animated Revue \"Spring\"",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 107670,
           "mal_id": 35403,
-          "title": "Manga Revue Haru",
+          "title": "Animated Revue \"Spring\"",
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "1931-06-01",
@@ -74455,7 +74455,7 @@
         {
           "anilist_id": 107670,
           "mal_id": 35403,
-          "title": "Manga Revue Haru",
+          "title": "Animated Revue \"Spring\"",
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "1931-06-01",
@@ -146984,7 +146984,7 @@
         {
           "anilist_id": 109492,
           "mal_id": 39819,
-          "title": "We Never Learn OVAs",
+          "title": "We Never Learn OVA",
           "type": "OVA",
           "episodes": 2,
           "start_date": "2019-11-01",
