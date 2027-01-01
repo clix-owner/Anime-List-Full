@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "franchise_count": 2785,
+  "franchise_count": 2784,
   "by_mal_id": {
     "1": "franchise-1",
     "4037": "franchise-1",
@@ -5701,6 +5701,8 @@
     "61092": "franchise-10257",
     "61120": "franchise-10257",
     "63033": "franchise-10257",
+    "63352": "franchise-10257",
+    "65658": "franchise-10257",
     "39264": "franchise-39264",
     "10259": "franchise-39264",
     "10294": "franchise-10294",
@@ -10738,8 +10740,6 @@
     "65184": "franchise-63293",
     "35642": "franchise-35642",
     "43303": "franchise-35642",
-    "63352": "franchise-63352",
-    "65658": "franchise-63352",
     "55787": "franchise-55787",
     "55788": "franchise-55787",
     "61462": "franchise-61462",
@@ -44177,7 +44177,7 @@
         {
           "anilist_id": 153344,
           "mal_id": 52614,
-          "title": "MIX MEISEI STORY Season2",
+          "title": "MIX MEISEI STORY Season 2",
           "type": "TV",
           "episodes": 24,
           "start_date": "2023-04-01",
@@ -44224,7 +44224,7 @@
         {
           "anilist_id": 153344,
           "mal_id": 52614,
-          "title": "MIX MEISEI STORY Season2",
+          "title": "MIX MEISEI STORY Season 2",
           "type": "TV",
           "episodes": 24,
           "start_date": "2023-04-01",
@@ -96861,10 +96861,28 @@
           "essential": false
         },
         {
+          "anilist_id": 206523,
+          "mal_id": 63352,
+          "title": "Onegai AiPri",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2026-04-05",
+          "essential": false
+        },
+        {
           "anilist_id": 213660,
           "mal_id": null,
           "title": "KING OF PRISM -Tri-Star Act-",
           "type": "MOVIE",
+          "episodes": null,
+          "start_date": null,
+          "essential": false
+        },
+        {
+          "anilist_id": 220665,
+          "mal_id": 65658,
+          "title": "Onegai AiPri 2",
+          "type": "TV",
           "episodes": null,
           "start_date": null,
           "essential": false
@@ -125188,7 +125206,7 @@
           "mal_id": 54344,
           "title": "MAGICAL GIRL RAISING PROJECT restart",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-06",
           "essential": true
         }
@@ -125208,7 +125226,7 @@
           "mal_id": 54344,
           "title": "MAGICAL GIRL RAISING PROJECT restart",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-06",
           "essential": true
         }
@@ -131148,7 +131166,7 @@
           "type": "TV",
           "episodes": null,
           "start_date": "2027-01-08",
-          "essential": true
+          "essential": false
         }
       ],
       "chronological_order": [
@@ -131213,15 +131231,6 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2026-10-16",
-          "essential": true
-        },
-        {
-          "anilist_id": 189121,
-          "mal_id": 61324,
-          "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
-          "type": "TV",
-          "episodes": null,
-          "start_date": "2027-01-08",
           "essential": true
         }
       ]
@@ -159721,7 +159730,7 @@
           "mal_id": null,
           "title": "Wushen Zhuzai: Da Wei Pian",
           "type": "ONA",
-          "episodes": 448,
+          "episodes": 506,
           "start_date": "2022-10-16",
           "essential": true
         }
@@ -159741,7 +159750,7 @@
           "mal_id": null,
           "title": "Wushen Zhuzai: Da Wei Pian",
           "type": "ONA",
-          "episodes": 448,
+          "episodes": 506,
           "start_date": "2022-10-16",
           "essential": true
         }
@@ -169511,10 +169520,10 @@
         {
           "anilist_id": 169579,
           "mal_id": 56732,
-          "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+          "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-06",
+          "start_date": "2027-01-13",
           "essential": true
         }
       ],
@@ -169531,10 +169540,10 @@
         {
           "anilist_id": 169579,
           "mal_id": 56732,
-          "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+          "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-06",
+          "start_date": "2027-01-13",
           "essential": true
         }
       ]
@@ -171194,7 +171203,7 @@
         {
           "anilist_id": 168116,
           "mal_id": 60415,
-          "title": "Left-Hand Layup! Season2",
+          "title": "Left-Hand Layup! Season 2",
           "type": "ONA",
           "episodes": 9,
           "start_date": "2024-12-20",
@@ -171223,7 +171232,7 @@
         {
           "anilist_id": 168116,
           "mal_id": 60415,
-          "title": "Left-Hand Layup! Season2",
+          "title": "Left-Hand Layup! Season 2",
           "type": "ONA",
           "episodes": 9,
           "start_date": "2024-12-20",
@@ -181043,13 +181052,13 @@
     },
     "franchise-55655": {
       "franchise_id": "franchise-55655",
-      "franchise_name": "Cang Yuan Tu",
+      "franchise_name": "The Demon Hunter",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 155244,
           "mal_id": 55655,
-          "title": "Cang Yuan Tu",
+          "title": "The Demon Hunter",
           "type": "ONA",
           "episodes": 26,
           "start_date": "2023-06-22",
@@ -181105,7 +181114,7 @@
         {
           "anilist_id": 155244,
           "mal_id": 55655,
-          "title": "Cang Yuan Tu",
+          "title": "The Demon Hunter",
           "type": "ONA",
           "episodes": 26,
           "start_date": "2023-06-22",
@@ -183922,7 +183931,7 @@
           "mal_id": 57612,
           "title": "A Returner's Magic Should be Special Season 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-08",
           "essential": true
         }
@@ -183942,7 +183951,7 @@
           "mal_id": 57612,
           "title": "A Returner's Magic Should be Special Season 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-08",
           "essential": true
         }
@@ -192512,42 +192521,6 @@
           "type": "TV",
           "episodes": 26,
           "start_date": "2007-05-01",
-          "essential": true
-        }
-      ]
-    },
-    "franchise-63352": {
-      "franchise_id": "franchise-63352",
-      "franchise_name": "Onegai AiPri",
-      "curated": false,
-      "release_order": [
-        {
-          "anilist_id": 206523,
-          "mal_id": 63352,
-          "title": "Onegai AiPri",
-          "type": "TV",
-          "episodes": null,
-          "start_date": "2026-04-05",
-          "essential": true
-        },
-        {
-          "anilist_id": 220665,
-          "mal_id": 65658,
-          "title": "Onegai AiPri 2",
-          "type": "TV",
-          "episodes": null,
-          "start_date": null,
-          "essential": false
-        }
-      ],
-      "chronological_order": [
-        {
-          "anilist_id": 206523,
-          "mal_id": 63352,
-          "title": "Onegai AiPri",
-          "type": "TV",
-          "episodes": null,
-          "start_date": "2026-04-05",
           "essential": true
         }
       ]
