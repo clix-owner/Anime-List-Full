@@ -15463,7 +15463,7 @@
         {
           "relation": "SEQUEL",
           "anilist_id": 179872,
-          "mal_id": 58630
+          "mal_id": null
         }
       ]
     },
@@ -16885,7 +16885,13 @@
       "missing": [
         "imdb_id"
       ],
-      "relations": []
+      "relations": [
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 221646,
+          "mal_id": null
+        }
+      ]
     },
     {
       "anilist_id": 198692,
@@ -16937,6 +16943,11 @@
           "relation": "PREQUEL",
           "anilist_id": 185660,
           "mal_id": 60543
+        },
+        {
+          "relation": "SEQUEL",
+          "anilist_id": 221347,
+          "mal_id": 65794
         }
       ]
     },
@@ -17461,8 +17472,8 @@
       "relations": [
         {
           "relation": "PREQUEL",
-          "anilist_id": 169295,
-          "mal_id": 56653
+          "anilist_id": 197543,
+          "mal_id": 62270
         }
       ]
     },
@@ -17819,7 +17830,7 @@
         {
           "relation": "SEQUEL",
           "anilist_id": 218679,
-          "mal_id": null
+          "mal_id": 66000
         }
       ]
     },
@@ -21819,7 +21830,7 @@
         {
           "relation": "PREQUEL",
           "anilist_id": 179872,
-          "mal_id": 58630
+          "mal_id": null
         },
         {
           "relation": "SEQUEL",

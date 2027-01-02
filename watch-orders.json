@@ -8119,8 +8119,8 @@
     "50799": "franchise-36969",
     "59784": "franchise-36969",
     "53514": "franchise-36969",
-    "58630": "franchise-36969",
     "57590": "franchise-36969",
+    "58630": "franchise-36969",
     "60613": "franchise-36969",
     "58631": "franchise-36969",
     "36982": "franchise-36982",
@@ -8385,6 +8385,7 @@
     "40211": "franchise-33443",
     "48791": "franchise-33443",
     "61952": "franchise-33443",
+    "65072": "franchise-33443",
     "33630": "franchise-33630",
     "37149": "franchise-33630",
     "42460": "franchise-33630",
@@ -12976,7 +12977,7 @@
           "mal_id": 62534,
           "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
           "type": "TV",
-          "episodes": null,
+          "episodes": 13,
           "start_date": "2026-10-01",
           "essential": true
         }
@@ -13095,7 +13096,7 @@
           "mal_id": 62534,
           "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
           "type": "TV",
-          "episodes": null,
+          "episodes": 13,
           "start_date": "2026-10-01",
           "essential": true
         }
@@ -51593,7 +51594,7 @@
         {
           "anilist_id": 175473,
           "mal_id": 58275,
-          "title": "Duel Masters LOST:  Tsuioku no Suishou",
+          "title": "Duel Masters LOST: Tsuioku no Suishou",
           "type": "ONA",
           "episodes": 4,
           "start_date": "2024-10-04",
@@ -51811,7 +51812,7 @@
         {
           "anilist_id": 175473,
           "mal_id": 58275,
-          "title": "Duel Masters LOST:  Tsuioku no Suishou",
+          "title": "Duel Masters LOST: Tsuioku no Suishou",
           "type": "ONA",
           "episodes": 4,
           "start_date": "2024-10-04",
@@ -65410,8 +65411,8 @@
           "mal_id": 63134,
           "title": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
           "type": "TV",
-          "episodes": null,
-          "start_date": "2027-01-01",
+          "episodes": 12,
+          "start_date": "2027-04-01",
           "essential": false
         }
       ],
@@ -66110,7 +66111,7 @@
         {
           "anilist_id": 181951,
           "mal_id": 59928,
-          "title": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+          "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
           "type": "TV",
           "episodes": null,
           "start_date": "2027-01-14",
@@ -75371,7 +75372,7 @@
         {
           "anilist_id": 186743,
           "mal_id": 61012,
-          "title": "Toaru Kagaku no Railgun 4th Season",
+          "title": "Toaru Kagaku no Railgun F",
           "type": "TV",
           "episodes": null,
           "start_date": null,
@@ -78053,9 +78054,9 @@
         {
           "anilist_id": 195448,
           "mal_id": 61968,
-          "title": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
+          "title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
           "type": "SPECIAL",
-          "episodes": 1,
+          "episodes": 2,
           "start_date": "2026-12-31",
           "essential": true
         }
@@ -78181,9 +78182,9 @@
         {
           "anilist_id": 195448,
           "mal_id": 61968,
-          "title": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
+          "title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
           "type": "SPECIAL",
-          "episodes": 1,
+          "episodes": 2,
           "start_date": "2026-12-31",
           "essential": true
         }
@@ -78316,7 +78317,7 @@
           "mal_id": 63818,
           "title": "Battle Spirits [Re] Zekkai No Ku",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-06",
           "essential": false
         }
@@ -114902,7 +114903,7 @@
           "title": "Haikyuu!!: VS Chiisana Kyojin",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "2027-01-01",
+          "start_date": "2027-06-04",
           "essential": true
         },
         {
@@ -114985,7 +114986,7 @@
           "title": "Haikyuu!!: VS Chiisana Kyojin",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "2027-01-01",
+          "start_date": "2027-06-04",
           "essential": true
         }
       ]
@@ -118157,10 +118158,10 @@
         {
           "anilist_id": 203448,
           "mal_id": 63048,
-          "title": "World Trigger REBOOT Project (Provisional Title)",
+          "title": "World Trigger: 1st SEASON",
           "type": "SPECIAL",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-10-01",
           "essential": false
         }
       ],
@@ -131165,8 +131166,8 @@
           "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-08",
-          "essential": false
+          "start_date": "2027-01-09",
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -131231,6 +131232,15 @@
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2026-10-16",
+          "essential": true
+        },
+        {
+          "anilist_id": 189121,
+          "mal_id": 61324,
+          "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2027-01-09",
           "essential": true
         }
       ]
@@ -131758,7 +131768,7 @@
           "mal_id": 61967,
           "title": "Black Clover Season 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 13,
           "start_date": "2026-10-03",
           "essential": false
         }
@@ -135152,7 +135162,7 @@
           "title": "Quanzhi Gaoshou 4",
           "type": "ONA",
           "episodes": null,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ],
@@ -135208,7 +135218,7 @@
           "title": "Quanzhi Gaoshou 4",
           "type": "ONA",
           "episodes": null,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ]
@@ -138811,7 +138821,7 @@
         },
         {
           "anilist_id": 179872,
-          "mal_id": 58630,
+          "mal_id": null,
           "title": "Oshiri Tantei 7 Part 2",
           "type": "TV",
           "episodes": 7,
@@ -138868,7 +138878,7 @@
           "mal_id": null,
           "title": "Oshiri Dandy the Young",
           "type": "TV",
-          "episodes": null,
+          "episodes": 15,
           "start_date": "2026-04-04",
           "essential": false
         }
@@ -143360,7 +143370,7 @@
           "title": "Mang Wasteland Period",
           "type": "ONA",
           "episodes": 26,
-          "start_date": "2026-01-01",
+          "start_date": "2027-01-01",
           "essential": false
         }
       ],
@@ -144355,7 +144365,7 @@
         },
         {
           "anilist_id": 206244,
-          "mal_id": null,
+          "mal_id": 65072,
           "title": "Luo Xiaohei Zhan Ji: Xue Qian Pian",
           "type": "ONA",
           "episodes": 6,
@@ -144411,7 +144421,7 @@
         },
         {
           "anilist_id": 206244,
-          "mal_id": null,
+          "mal_id": 65072,
           "title": "Luo Xiaohei Zhan Ji: Xue Qian Pian",
           "type": "ONA",
           "episodes": 6,
@@ -157541,7 +157551,7 @@
         {
           "anilist_id": 185834,
           "mal_id": 60562,
-          "title": "Bai Yao Pu: Luoyang Pian",
+          "title": "Fairies Albums Luoyang Arc",
           "type": "ONA",
           "episodes": 12,
           "start_date": "2025-08-08",
@@ -157588,7 +157598,7 @@
         {
           "anilist_id": 185834,
           "mal_id": 60562,
-          "title": "Bai Yao Pu: Luoyang Pian",
+          "title": "Fairies Albums Luoyang Arc",
           "type": "ONA",
           "episodes": 12,
           "start_date": "2025-08-08",
@@ -161843,7 +161853,7 @@
         {
           "anilist_id": 199353,
           "mal_id": 60597,
-          "title": "Dawang Raoming 3",
+          "title": "Master's Mercy 3",
           "type": "ONA",
           "episodes": 16,
           "start_date": "2026-10-03",
@@ -161872,7 +161882,7 @@
         {
           "anilist_id": 199353,
           "mal_id": 60597,
-          "title": "Dawang Raoming 3",
+          "title": "Master's Mercy 3",
           "type": "ONA",
           "episodes": 16,
           "start_date": "2026-10-03",
@@ -166220,7 +166230,7 @@
           "title": "Chainsaw Man: Shikaku-hen",
           "type": "SPECIAL",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ],
@@ -166249,7 +166259,7 @@
           "title": "Chainsaw Man: Shikaku-hen",
           "type": "SPECIAL",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ]
@@ -166535,7 +166545,7 @@
           "title": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "2026-12-01",
+          "start_date": "2027-01-01",
           "essential": true
         }
       ],
@@ -166564,7 +166574,7 @@
           "title": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
           "type": "MOVIE",
           "episodes": 1,
-          "start_date": "2026-12-01",
+          "start_date": "2027-01-01",
           "essential": true
         }
       ]
@@ -171215,7 +171225,7 @@
           "title": "Zuoshou Shanglan 3",
           "type": "ONA",
           "episodes": null,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ],
@@ -171244,7 +171254,7 @@
           "title": "Zuoshou Shanglan 3",
           "type": "ONA",
           "episodes": null,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ]
@@ -172319,7 +172329,7 @@
         {
           "anilist_id": 179807,
           "mal_id": 58711,
-          "title": "Jueshi Zhan Hun",
+          "title": "Super Heroic Spirit",
           "type": "ONA",
           "episodes": 180,
           "start_date": "2024-04-27",
@@ -173419,7 +173429,7 @@
           "mal_id": 61603,
           "title": "Aoashi Season 2",
           "type": "TV",
-          "episodes": 24,
+          "episodes": 12,
           "start_date": "2026-10-04",
           "essential": true
         }
@@ -173439,7 +173449,7 @@
           "mal_id": 61603,
           "title": "Aoashi Season 2",
           "type": "TV",
-          "episodes": 24,
+          "episodes": 12,
           "start_date": "2026-10-04",
           "essential": true
         }
@@ -173897,7 +173907,7 @@
           "title": "Emo Faze 2",
           "type": "ONA",
           "episodes": 30,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ],
@@ -173917,7 +173927,7 @@
           "title": "Emo Faze 2",
           "type": "ONA",
           "episodes": 30,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ]
@@ -174536,7 +174546,7 @@
           "title": "The Wrong Way to Use Healing Magic Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-07-01",
           "essential": true
         }
       ],
@@ -174556,7 +174566,7 @@
           "title": "The Wrong Way to Use Healing Magic Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-07-01",
           "essential": true
         }
       ]
@@ -175487,7 +175497,7 @@
         {
           "anilist_id": 202282,
           "mal_id": 60348,
-          "title": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
+          "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
           "type": "ONA",
           "episodes": 8,
           "start_date": "2026-12-23",
@@ -175507,7 +175517,7 @@
         {
           "anilist_id": 202282,
           "mal_id": 60348,
-          "title": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
+          "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
           "type": "ONA",
           "episodes": 8,
           "start_date": "2026-12-23",
@@ -175820,7 +175830,7 @@
         {
           "anilist_id": 202717,
           "mal_id": 63011,
-          "title": "Chiikawa: Ningyo no Shima no Himitsu",
+          "title": "CHIIKAWA THE MOVIE: THE SECRET OF THE MERMAID ISLAND",
           "type": "MOVIE",
           "episodes": 1,
           "start_date": "2026-07-24",
@@ -178532,7 +178542,7 @@
           "title": "Nozomanu Fushi no Boukensha 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-04-01",
           "essential": true
         }
       ],
@@ -178552,7 +178562,7 @@
           "title": "Nozomanu Fushi no Boukensha 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-04-01",
           "essential": true
         }
       ]
@@ -180026,7 +180036,7 @@
           "title": "Dark Gathering 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-07-01",
           "essential": true
         }
       ],
@@ -180046,7 +180056,7 @@
           "title": "Dark Gathering 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-07-01",
           "essential": true
         }
       ]
@@ -180530,7 +180540,7 @@
           "title": "Undead Unluck 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2028-01-01",
           "essential": true
         }
       ],
@@ -180559,7 +180569,7 @@
           "title": "Undead Unluck 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2028-01-01",
           "essential": true
         }
       ]
@@ -181076,7 +181086,7 @@
         {
           "anilist_id": 185719,
           "mal_id": 60420,
-          "title": "Cang Yuan Tu 2",
+          "title": "The Demon Hunter S2",
           "type": "ONA",
           "episodes": 29,
           "start_date": "2024-12-06",
@@ -181132,7 +181142,7 @@
         {
           "anilist_id": 185719,
           "mal_id": 60420,
-          "title": "Cang Yuan Tu 2",
+          "title": "The Demon Hunter S2",
           "type": "ONA",
           "episodes": 29,
           "start_date": "2024-12-06",
@@ -182957,7 +182967,7 @@
         {
           "anilist_id": 179991,
           "mal_id": 59465,
-          "title": "You’ve Lost Ritsuka Fujimaru Season 2",
+          "title": "Fate/Grand Order: You’ve Lost Ritsuka Fujimaru Season 2",
           "type": "ONA",
           "episodes": 26,
           "start_date": "2024-08-03",
@@ -183031,7 +183041,7 @@
         {
           "anilist_id": 179991,
           "mal_id": 59465,
-          "title": "You’ve Lost Ritsuka Fujimaru Season 2",
+          "title": "Fate/Grand Order: You’ve Lost Ritsuka Fujimaru Season 2",
           "type": "ONA",
           "episodes": 26,
           "start_date": "2024-08-03",
@@ -183177,7 +183187,7 @@
           "type": "SPECIAL",
           "episodes": 1,
           "start_date": "2026-12-11",
-          "essential": false
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -183206,6 +183216,15 @@
           "type": "SPECIAL",
           "episodes": 1,
           "start_date": "2025-03-18",
+          "essential": true
+        },
+        {
+          "anilist_id": 220855,
+          "mal_id": null,
+          "title": "Tirori Mix (2026)",
+          "type": "SPECIAL",
+          "episodes": 1,
+          "start_date": "2026-12-11",
           "essential": true
         }
       ]
@@ -183416,10 +183435,10 @@
         {
           "anilist_id": 200927,
           "mal_id": 62841,
-          "title": "Kusuriya no Hitorigoto 3rd Season Part 2",
+          "title": "The Apothecary Diaries Season 3 Cour 2",
           "type": "TV",
           "episodes": 12,
-          "start_date": "2027-04-01",
+          "start_date": "2027-04-02",
           "essential": true
         }
       ],
@@ -183454,10 +183473,10 @@
         {
           "anilist_id": 200927,
           "mal_id": 62841,
-          "title": "Kusuriya no Hitorigoto 3rd Season Part 2",
+          "title": "The Apothecary Diaries Season 3 Cour 2",
           "type": "TV",
           "episodes": 12,
-          "start_date": "2027-04-01",
+          "start_date": "2027-04-02",
           "essential": true
         }
       ]
@@ -184427,7 +184446,7 @@
           "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
           "type": "TV",
           "episodes": 12,
-          "start_date": "2026-09-27",
+          "start_date": "2026-09-28",
           "essential": true
         }
       ],
@@ -184456,7 +184475,7 @@
           "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
           "type": "TV",
           "episodes": 12,
-          "start_date": "2026-09-27",
+          "start_date": "2026-09-28",
           "essential": true
         }
       ]
@@ -185972,10 +185991,10 @@
         {
           "anilist_id": 198966,
           "mal_id": 62516,
-          "title": "Dandadan 3rd Season",
+          "title": "DAN DA DAN Season 3",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-07-01",
           "essential": true
         }
       ],
@@ -186001,10 +186020,10 @@
         {
           "anilist_id": 198966,
           "mal_id": 62516,
-          "title": "Dandadan 3rd Season",
+          "title": "DAN DA DAN Season 3",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-07-01",
           "essential": true
         }
       ]
@@ -187403,7 +187422,7 @@
         {
           "anilist_id": 188892,
           "mal_id": 61304,
-          "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season",
+          "title": "Medaka Kuroiwa is Impervious to My Charms Season 2",
           "type": "TV",
           "episodes": null,
           "start_date": "2027-01-06",
@@ -187423,7 +187442,7 @@
         {
           "anilist_id": 188892,
           "mal_id": 61304,
-          "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season",
+          "title": "Medaka Kuroiwa is Impervious to My Charms Season 2",
           "type": "TV",
           "episodes": null,
           "start_date": "2027-01-06",
@@ -187829,7 +187848,7 @@
           "title": "Gachiakuta Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ],
@@ -187849,7 +187868,7 @@
           "title": "Gachiakuta Season 2",
           "type": "TV",
           "episodes": null,
-          "start_date": null,
+          "start_date": "2027-01-01",
           "essential": true
         }
       ]
@@ -188441,7 +188460,7 @@
           "title": "Witch Watch 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-10-01",
           "essential": true
         }
       ],
@@ -188461,7 +188480,7 @@
           "title": "Witch Watch 2nd Season",
           "type": "TV",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-10-01",
           "essential": true
         }
       ]
@@ -188485,7 +188504,7 @@
           "mal_id": 63140,
           "title": "A Wild Last Boss Appeared! Season 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-09-26",
           "essential": true
         }
@@ -188505,7 +188524,7 @@
           "mal_id": 63140,
           "title": "A Wild Last Boss Appeared! Season 2",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-09-26",
           "essential": true
         }
@@ -189428,10 +189447,10 @@
         {
           "anilist_id": 203141,
           "mal_id": 63035,
-          "title": "Everyday Host (Zoku-hen)",
+          "title": "Everyday Host Season 2",
           "type": "SPECIAL",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-14",
           "essential": true
         }
       ],
@@ -189448,10 +189467,10 @@
         {
           "anilist_id": 203141,
           "mal_id": 63035,
-          "title": "Everyday Host (Zoku-hen)",
+          "title": "Everyday Host Season 2",
           "type": "SPECIAL",
           "episodes": null,
-          "start_date": "2027-01-01",
+          "start_date": "2027-01-14",
           "essential": true
         }
       ]
@@ -191239,7 +191258,7 @@
           "mal_id": 61999,
           "title": "The Vermilion Mask",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-10",
           "essential": true
         },
@@ -191250,7 +191269,7 @@
           "type": "TV",
           "episodes": null,
           "start_date": "2027-04-01",
-          "essential": false
+          "essential": true
         }
       ],
       "chronological_order": [
@@ -191259,8 +191278,17 @@
           "mal_id": 61999,
           "title": "The Vermilion Mask",
           "type": "TV",
-          "episodes": null,
+          "episodes": 12,
           "start_date": "2026-10-10",
+          "essential": true
+        },
+        {
+          "anilist_id": 221650,
+          "mal_id": 63811,
+          "title": "Shuiro no Kamen Part 2",
+          "type": "TV",
+          "episodes": null,
+          "start_date": "2027-04-01",
           "essential": true
         }
       ]
@@ -191330,7 +191358,7 @@
           "title": "Shenguo Zhi Shang 2",
           "type": "ONA",
           "episodes": 24,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ],
@@ -191350,7 +191378,7 @@
           "title": "Shenguo Zhi Shang 2",
           "type": "ONA",
           "episodes": 24,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ]
@@ -191609,7 +191637,7 @@
           "title": "Yun Shen Buzhi Meng 2",
           "type": "ONA",
           "episodes": 26,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ],
@@ -191629,7 +191657,7 @@
           "title": "Yun Shen Buzhi Meng 2",
           "type": "ONA",
           "episodes": 26,
-          "start_date": "2026-01-01",
+          "start_date": null,
           "essential": true
         }
       ]
@@ -191726,13 +191754,13 @@
     },
     "franchise-60566": {
       "franchise_id": "franchise-60566",
-      "franchise_name": "Nan Hong",
+      "franchise_name": "First Frost",
       "curated": false,
       "release_order": [
         {
           "anilist_id": 199449,
           "mal_id": 60566,
-          "title": "Nan Hong",
+          "title": "First Frost",
           "type": "ONA",
           "episodes": null,
           "start_date": "2027-01-01",
@@ -191752,7 +191780,7 @@
         {
           "anilist_id": 199449,
           "mal_id": 60566,
-          "title": "Nan Hong",
+          "title": "First Frost",
           "type": "ONA",
           "episodes": null,
           "start_date": "2027-01-01",
